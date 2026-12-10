@@ -1,0 +1,31 @@
+{
+  "recordedUtc": "2026-12-10T06:23:35.761042+00:00",
+  "preservedSourceAssetsAndResources": [
+    "src\\com\\ty\\questbrowser\\LocalMediaActivity.java",
+    "src\\com\\ty\\questbrowser\\NavigationPolicy.java",
+    "src\\com\\ty\\questbrowser\\PasswordCipher.java",
+    "src\\com\\ty\\questbrowser\\PasswordData.java",
+    "src\\com\\ty\\questbrowser\\PasswordManager.java",
+    "src\\com\\ty\\questbrowser\\PasswordVault.java",
+    "src\\com\\ty\\questbrowser\\VrBridgeService.java",
+    "assets\\home.html",
+    "assets\\password-forms.js",
+    "assets\\vr\\index.html",
+    "assets\\vr\\VrMovies.js",
+    "res\\drawable\\ic_ty.xml",
+    "res\\values\\styles.xml"
+  ],
+  "intentionallyChangedExistingSource": [
+    "src\\com\\ty\\questbrowser\\BrowserActivity.java"
+  ],
+  "deletedSourceAssetsAndResources": [],
+  "newSource": [
+    "src\\com\\ty\\questbrowser\\ProtectedMediaPolicy.java",
+    "src\\com\\ty\\questbrowser\\PlaybackEvidencePolicy.java",
+    "assets\\PlaybackWatch.js"
+  ],
+  "previousApkUnchanged": true,
+  "permissionsUnchanged": true,
+  "privateAppDataTouched": false,
+  "scope": "Local source/resource preservation and package permission comparison. No connected headset or Android private state inspected."
+}

@@ -1,0 +1,24 @@
+{
+  "result": "passed",
+  "version": "2.23.0.0",
+  "helper_sha256": "68e1afe2b268d3cabde1bef311ea5f1bce26a3dd365e9ada68f92dd34df9601b",
+  "converter_sha256": "2fbe8523f0c8fb6022fc014e1b00a0ac402beb3e98c7a79ed108e1e14793932f",
+  "checks": [
+    "x64 PE",
+    "AppContainer binary flag",
+    "UWP manifest entry point",
+    "exact capability allowlist: internetClient + graphicsCapture + runFullTrust",
+    "exactly one full-trust helper",
+    "MSIX payload byte match",
+    "experimental NVIDIA SDK excluded after display incident"
+  ],
+  "files_checked": 44,
+  "exe_sha256": "dc510b09df64b8759cee707c9fe501b29bd7fe85bec17783fccd25e0a023b819",
+  "source_sha256": "85ad1800d1b97244d8f7c1329c15d0ab5a07bafc91d09e6d20c2202994d3bc19",
+  "limitations": "Static package validation; does not verify startup, playback, DRM, HDR output or fullscreen.",
+  "payload_files": 44,
+  "msix_sha256": "485f584247f3638584d71a4b4dbc46a4f2b0d4889a27f104760faa744ebe980b",
+  "installed_verified": true,
+  "scope": "Staged and installed payload hashes, registration, build receipt and package checks. No user data, commercial playback or physical HDR verification.",
+  "installed_status": "Ok"
+}

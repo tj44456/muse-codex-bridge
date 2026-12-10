@@ -1,0 +1,27 @@
+﻿[
+    {
+        "Test":  "playback_probe_test.js",
+        "ExitCode":  0,
+        "Output":  "PASS: real probe script handles video replacement, source changes, inaccessible frames, missing counters and bounded scans; excludes private values and playback mutation."
+    },
+    {
+        "Test":  "drm_probe_test.js",
+        "ExitCode":  0,
+        "Output":  "PASS: DRM probe preserves EME without MediaCapabilities, modern key systems, two-request bound through timeouts, partial budget results, cancellation, late-result isolation and privacy."
+    },
+    {
+        "Test":  "web_playback_test.js",
+        "ExitCode":  0,
+        "Output":  "PASS: real test-page script separates Widevine binary/PlayReady SOAP licenses, requires frame/time proof, diagnoses license/CDM/output failures, and safely cancels late IO."
+    },
+    {
+        "Test":  "shared_media_controls_test.js",
+        "ExitCode":  0,
+        "Output":  "PASS: 22 actual shared-controls async checks, with delayed native responses and no browser or user data."
+    },
+    {
+        "Test":  "shared_media_page_test.js",
+        "ExitCode":  0,
+        "Output":  "PASS: 28 actual shared-page lifecycle checks; neutral is observer-free and protected playback exclusions remain."
+    }
+]

@@ -1,0 +1,32 @@
+{
+    "schema":  1,
+    "recorded_utc":  "2026-12-10T06:15:15.2534987Z",
+    "command":  "node tests\\playback_watch_test.js",
+    "exit_code":  0,
+    "tests_passed":  20,
+    "kind":  "pure simulated DOM and timers",
+    "proves":  [
+                   "fixed report schema with numeric media states and allowlisted event/reason labels",
+                   "passive event observation without event payload or source URL reads",
+                   "bounded duration/listeners/events/frame traversal",
+                   "stop/navigation/expiry teardown and stale-callback protection",
+                   "invalid-parameter rejection and private-value exclusion"
+               ],
+    "does_not_prove":  [
+                           "commercial service playback or license grants",
+                           "protected renderer or HDR output",
+                           "Quest or Windows runtime behavior",
+                           "every event before media discovery",
+                           "exhaustive source continuity"
+                       ],
+    "files":  [
+                  {
+                      "sha256":  "86149f411a32bc93415571db6c86c9f2bcc039854433c2a80792fc9fb16bdde4",
+                      "path":  "package/PlaybackWatch.js"
+                  },
+                  {
+                      "sha256":  "a2fbbcaaa3751ad7e491e7eef26de105934ca125173e3f751ef1f04d85dc9cd6",
+                      "path":  "tests/playback_watch_test.js"
+                  }
+              ]
+}

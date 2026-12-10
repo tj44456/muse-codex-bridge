@@ -1,0 +1,95 @@
+TY 2.23 PLAYBACK WATCH - HUMAN AND AI GUIDE
+Date: 2026-12-09 (America/Anchorage)
+
+What this update does
+Watch playback is a passive observer for up to two minutes. It keeps a small
+event timeline and numeric video readings. It helps catch a wait for a key,
+media error or player replacement around an ad-to-movie transition that the
+existing four-second Playback check could miss. It does not change playback.
+
+Use on Windows
+1. Open the intended service in Ty and use your own sign-in and included title.
+2. Before the advertisement ends or before the problem occurs, select Watch
+   playback in the top toolbar. You can continue using the page's own controls.
+3. After the error or stable movie playback, select Stop watch. A report opens.
+   Otherwise the observer stops automatically after 120 seconds.
+4. Use Save a copy if you want to share the report. A local copy is already in
+   Ty's LocalState folder as playback-watch-<unique number>.txt.
+5. Note separately which service/title you tested, whether it was an ad or the
+   movie, and the visible general error code. Keep unique support IDs private.
+6. Playback check still provides the shorter frame/time and display summary.
+   DRM check reports capabilities; neither alone proves the service licensed
+   the intended movie or that the display is receiving that movie in HDR.
+
+Navigation, a different selected tab or native Movies mode ends this watch.
+The last valid sample is retained. A runtime failure or an inaccessible frame
+is reported as missing evidence, not as successful or unsupported playback.
+The observer discovers newly added video elements on the next host sample.
+Events before discovery can be missed. Source continuity is not exhaustive.
+
+Bounds and privacy
+- At most 120 seconds, 8 lifetime video slots and 128 retained events.
+- One host sample per second; no screenshots, video copies or frame processing.
+- No URLs, titles, page text, DOM IDs, cookies, credentials, license messages,
+  encrypted event payloads or content keys in the watch report.
+- Native validation accepts only the numeric, boolean and fixed-enum schema.
+  Page-provided readings are still untrusted observations, not independent proof.
+- Start is explicit. Stop works while the watch runs. No automatic service
+  tests, license requests, paid submissions or permanent background recorder.
+
+Supported recovery already available
+Browser engine shows the running and locally installed WebView2 versions.
+If an update is available, finish your work before choosing Restart Ty.
+Fresh reload bypasses the page cache. Repair site cache is a separate explicit
+action that clears only that origin's service workers and Cache Storage while
+retaining cookies, local storage, IndexedDB and stored media licenses.
+Open in Edge is a supported fallback; Edge keeps its own sign-ins. The owner's
+same-title Hulu comparison worked there, but that does not identify Ty's cause.
+Do not expand the narrow version/hash-pinned Widevine repair without matching
+evidence. No DRM replacement or codec purchase is part of this update.
+
+HDR and protected playback
+The browser/service license, decoder/profile, protected output requirements
+and display chain must all support the actual stream. An HDR desktop, title
+badge, attached CDM or successful public sample is insufficient. The separate
+HDR converter does not grant DRM rights or turn captured SDR into original HDR.
+Native Movies and website playback use different media paths.
+
+AI/test entry points
+- node tests/playback_watch_test.js : pure lifecycle/privacy regressions.
+- python tests/playback_watch_browser_test.py : isolated owned SDR file in a
+  disposable Edge profile; no commercial accounts or external page requests.
+- tests/Invoke-PlaybackWatchCheck.ps1 : activates the installed app's bounded
+  --playback-watch-check. It opens and cleans up an owned packaged fixture,
+  exercises the native collector, and restores the original tab selection.
+  Synthetic encrypted/key-wait events are NOT a test of license acquisition.
+- tests/Verify-Release223.py --installed : version, payload hashes, registration
+  and MSIX/build-receipt consistency. This is not a movie/HDR acceptance test.
+
+Quest
+The separately signed Ty Quest 1.2 APK uses the headset's Android WebView and
+DRM facilities. See its PLAYBACK-WATCH.txt. Windows PlayReady, HEVC tools,
+drivers and converter components cannot simply be installed in the Quest APK.
+The same package/signing identity preserves app data during an in-place update.
+Do not uninstall first or clear storage if you want to preserve the vault.
+
+Rollback
+The Windows installer keeps its previous registered payload and registration
+record under LocalAppData/TyUwpBrowser/Backups/install-*. It does not clear the
+application's LocalState or browser profile. Original sources and the previous
+2.22 payload are separately backed up under maintenance/ty-playback-update-
+20261209/windows-backup. Use the previous verified installer/package or the
+saved registration manifest for a controlled rollback; do not delete app data.
+Quest's earlier signed1.1 APK is preserved; Android may reject a downgrade or
+require a versionCode update. Do not force an uninstall just to downgrade.
+
+Primary references
+https://www.w3.org/TR/encrypted-media/
+https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/threading-model
+https://chromedevtools.github.io/devtools-protocol/tot/Media/
+https://learn.microsoft.com/en-us/windows/uwp/audio-video-camera/hardware-drm
+https://learn.microsoft.com/en-us/playready/overview/output-protection-levels
+
+See CURRENT-TEST-RESULTS.txt for what actually passed in this batch. Commercial
+Hulu/Prime playback and actual headset/display HDR must not be inferred from a
+successful build or diagnostic test.

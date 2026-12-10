@@ -1,0 +1,25 @@
+PASS: installation is passive; start/sample/report expose the fixed schema and measured numeric states
+PASS: encrypted and media events never inspect payload, page data, source URLs, keys or DOM identifiers
+PASS: options reject unknown fields, invalid bounds, accessors, symbols and arrays without disturbing running work
+PASS: duplicate start preserves current events, deadline and listeners
+PASS: event history retains only its bounded prefix and counts omitted events
+PASS: eight lifetime slots cap listeners and replacement churn; slots do not get reused for another element
+PASS: a removed element detaches then can reappear under its same local slot
+PASS: newly discovered media gets a new slot and source boundary events remain visible
+PASS: same-origin frames are read but inaccessible frames are counted without details
+PASS: frame scans have depth, document and frame-visit bounds even with cycles
+PASS: numeric values are bounded or unknown and page error text cannot enter a report
+PASS: numeric HTML media error codes are recorded without interpreting them as DRM diagnosis
+PASS: manual stop removes all listeners/timers, retains evidence and does not read the page again
+PASS: 120-second expiry tears down even without a host poll
+PASS: a delayed expiry timer cannot keep a watch active beyond a polling/event deadline
+PASS: navigation and pagehide tear down; stale callbacks cannot stop the next run
+PASS: returned objects cannot mutate stored evidence
+PASS: unknown stop reason is normalized; reinjection preserves an existing run and restores its API
+PASS: listener setup failure is bounded and tears down already registered lifecycle handlers
+PASS: nonmonotonic clock readings do not make elapsed time negative or decrease it
+PASS: 20 PlaybackWatch tests. Pure simulated DOM/timers only; no service playback, license, HDR, or device result is established.
+
+STDERR:
+
+EXIT: 0

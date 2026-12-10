@@ -1,0 +1,6 @@
+{
+  "refusedBeforeActivation": true,
+  "evidenceUnchanged": true,
+  "exitCode": 1,
+  "scope": "No app activation. Process-only script execution policy; no system policy change."
+}

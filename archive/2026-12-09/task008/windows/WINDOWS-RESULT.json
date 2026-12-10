@@ -1,0 +1,24 @@
+{
+  "version": "2.23.0.0",
+  "installed": true,
+  "cppSuites": 24,
+  "pureWatchChecks": 20,
+  "isolatedBrowserChecks": 11,
+  "installedWatchChecks": 8,
+  "installedRetainedBrowserToolsChecks": 13,
+  "retainedJsSuites": 5,
+  "payloadFiles": 44,
+  "exeSha256": "dc510b09df64b8759cee707c9fe501b29bd7fe85bec17783fccd25e0a023b819",
+  "commercialPlaybackVerified": false,
+  "physicalHdrVerified": false,
+  "osRebootPerformed": false,
+  "preservation": {
+    "PackageFamilyUnchanged": true,
+    "BrowserProfileStillPresent": true,
+    "EncryptedVaultPresenceAndHashUnchanged": true,
+    "DefaultBrowserSettingsUnchanged": true,
+    "PreviousPayloadBackupPresent": true,
+    "PreviousVersionStillPresent": true,
+    "Scope": "No credential contents read; retained files do not independently prove service sign-in works."
+  }
+}

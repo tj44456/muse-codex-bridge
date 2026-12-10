@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "Observer starts on a playing owned SDR file",
+      "passed": true
+    },
+    {
+      "name": "Real video timeline advances during passive watch",
+      "passed": true
+    },
+    {
+      "name": "Decoded frame count advances during passive watch",
+      "passed": true
+    },
+    {
+      "name": "Observation keeps video playing",
+      "passed": true
+    },
+    {
+      "name": "Synthetic key-wait event is recorded",
+      "passed": true
+    },
+    {
+      "name": "Manual stop completes",
+      "passed": true
+    },
+    {
+      "name": "Stopped watch retains snapshot without new events",
+      "passed": true
+    },
+    {
+      "name": "No DOM ID or source URL in reports",
+      "passed": true
+    },
+    {
+      "name": "Watch expires without host polling",
+      "passed": true
+    },
+    {
+      "name": "Same-document navigation stops the watch",
+      "passed": true
+    },
+    {
+      "name": "All page requests used owned local fixtures",
+      "passed": true
+    }
+  ],
+  "scope": "Isolated Edge DOM and actual owned SDR decode with software rendering; synthetic key-wait event, not protected playback or HDR."
+}

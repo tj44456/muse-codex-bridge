@@ -1,0 +1,13 @@
+{
+  "windowsVersion": "2.23.0.0",
+  "windowsInstalled": true,
+  "windowsZipSha256": "fa7b099e4fb1bf05178f05f391eced1eba7d23969a58d9621f607d1fe3a6dbc1",
+  "windowsZipBytes": 129638014,
+  "questVersion": "1.2.0",
+  "questInstalled": false,
+  "questApkSha256": "1aeeaa9dc149ef8c4a2edc87addf7b57c1f466eaf35f0fe04769582460b4e86d",
+  "questApkBytes": 103205,
+  "questZipSha256": "320973b9c1b0433316ed0301842ce9a723a92cd1f043e482eeefd0f3534df345",
+  "questZipBytes": 189404,
+  "scope": "Binaries remain delivered locally; source patches and bounded evidence are in this public handoff."
+}

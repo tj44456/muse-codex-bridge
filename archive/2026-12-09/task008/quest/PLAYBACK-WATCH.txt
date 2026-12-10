@@ -1,0 +1,75 @@
+TY QUEST BROWSER 1.2.0 - PLAYBACK WATCH
+9 December 2026 (Alaska)
+
+Install the signed dist\Ty-Quest-Browser-1.2.0.apk using the existing SideQuest
+setup and the same headset account. This package has the same application ID
+and signing certificate as 1.1.0; do not uninstall or clear app storage first.
+No headset was connected for this update, so installation and headset behavior
+are not verified. The older APK is retained, but Android may block downgrades;
+do not uninstall just to downgrade because that can remove the vault and data.
+
+Observe an ad-to-main transition
+1. Open a service you already use, sign in normally and start the video.
+2. Open Menu > Playback watch / ad-to-main evidence > Start 2-minute playback
+   watch before the transition you want to inspect.
+3. When the main title starts or fails after the ad, use Mark ad-to-main
+   transition now. This records your timing; it does not identify an ad itself.
+4. Use View / copy latest playback evidence. It includes the first and latest
+   samples and a bounded event trace. Stop playback watch ends collection.
+5. Menu > Display, DRM & browser diagnostics gives a separate device capability
+   report. Record whether the actual picture and audio advance yourself.
+
+The watch runs only after your action, for at most two minutes. It samples every
+two seconds and ends when navigating, switching tabs, releasing the tab or
+backgrounding the app. The latest report stays in memory for this app session;
+copy it before closing the app if you want to retain it. It does not save a file
+or send a report anywhere. It does not reload, replay, change video quality,
+request a license, extract keys or alter playback.
+
+At most eight video elements and 128 initial events are retained. The page scan
+has bounded frame/document/depth counts. Events before discovery may be missed;
+cross-origin frames and protected player internals can be inaccessible. A page
+can modify its own observations. Silent source changes are not exhaustively
+detected. Reaching a limit is reported as truncation/omitted events, not success.
+No media source URL, cookie, license key, page text or title is collected by the
+watch. Native report formatting accepts only bounded numbers, booleans and
+fixed event/status names, including length and nesting checks before parsing.
+
+What the evidence means
+- Advancing time/frame counts and observed dimensions describe the visible
+  HTML video element; they do not verify entitlement or the chosen decoder.
+- encrypted/waitingforkey/error events can help locate a transition failure,
+  but they do not prove its cause or reveal the actual license transaction.
+- mediaKeysAttached indicates a page-visible attachment, not a valid license.
+- Widevine/security-level, secure-playback codec flags, WebView version and
+  display HDR modes are reported capabilities. A service can reject WebView.
+- Separate maximum codec width/height values do not prove that their combination
+  is a supported mode. A badge, codec name or HDR mode is not display-output
+  verification. Real title playback and physical HDR must be tested on hardware.
+
+Protected-media permission correction
+New remembered approvals are restricted to the pair of the top HTTPS site and
+the requesting HTTPS frame site. The dialog shows both sites. Navigation,
+canceled requests, duplicate completions and an inactive owner cannot complete
+a stale approval. Only the protected-media identifier can be granted; microphone,
+camera and other resources are not included.
+
+Old saved same-origin approvals still work. Old cross-origin approvals remain
+stored but no longer silently authorize that requester on unrelated top sites;
+you will be asked again for the specific pair. No cookies, sign-ins or vault
+data are cleared. The existing explicit Reset protected-video site permissions
+control clears both old and new decision formats when you choose it.
+
+Remaining acceptance on Quest
+Check ordinary SDR first, then an entitled protected title and its ad-to-main
+transition. Record actual picture/audio advancement, reported dimensions and
+exact service error, then compare watch/capability reports. Test navigation and
+Stop, first-party and embedded consent, tab switching, fullscreen, stored
+sign-ins, password Save/Fill and local/VR playback. No service license bypass is
+implemented. A service-supported Meta Browser remains the fallback.
+
+Official API references checked for this update
+https://developer.android.com/reference/android/webkit/PermissionRequest
+https://developer.android.com/reference/android/media/MediaCodecInfo.CodecCapabilities
+https://developer.android.com/reference/android/media/MediaDrm
+https://developer.android.com/reference/android/view/Display.Mode

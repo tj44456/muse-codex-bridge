@@ -1,7 +1,7 @@
 # TASK-008 - Ty Windows and Quest protected-playback improvements
 
 - Wish: W4 (Ty playback); latest direct owner request also names Ty Quest Browser.
-- Status: claimed
+- Status: in-review
 - Owner: Codex
 - Created: 2026-12-09, recorded by Codex from Ty's direct assignment; not a Maren-authored task.
 
@@ -23,3 +23,6 @@ No cookies, credentials, license messages/keys, unique service support IDs, or p
 
 ## Questions
 No scope question prevents this bounded implementation. Maren's actual review remains pending until received.
+
+## Current outcome
+Windows 2.23 installed and normal native collector checked. Quest 1.2 signed and packaged, not installed without a connected headset. Commercial Hulu/Prime and physical HDR outcomes remain open. See results/TASK-008-result.md.

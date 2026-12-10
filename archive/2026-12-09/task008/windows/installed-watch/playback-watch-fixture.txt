@@ -1,0 +1,56 @@
+TY UWP BROWSER 2.23.0.0 - PLAYBACK WATCH
+Runtime: 158.0.4370.61
+Host stop: page observer ended
+Host samples after start: 4
+Host elapsed milliseconds: 4313
+
+INITIAL PAGE OBSERVATION
+PASSIVE PLAYBACK WATCH
+State: started; running: yes; request accepted: yes
+Observed 0.00 seconds of a maximum 4.00 seconds.
+Video slots: 1; events: 0; dropped events: 0; documents: 1; inaccessible frames: 0; limit reached: no
+
+EVENT TIMELINE
+No allowed events were observed. This does not prove that playback or licensing succeeded.
+
+LAST OBSERVED VIDEO SNAPSHOTS
+Presence and media values are retained from the last observation; Stop does not resample the page.
+video 1; present yes; time 0.00 s; size 0 x 0; ready 0; media error unknown
+  rate 1.00; paused yes; seeking no; ended no; network 0; frames 0; dropped 0; MediaKeys attached no
+
+SCOPE
+An encrypted event or attached MediaKeys indicates a protected-media path, not an accepted service license. A waitingforkey event indicates waiting, not its cause. Capability does not prove a successful license.
+Slots identify observed elements, not titles or ad/movie phases. Page-provided dimensions and events do not establish sustained intended-movie playback, HDCP or physical HDR output. Cross-origin frames and closed shadow roots may be unavailable.
+This watch does not issue playback commands, request licenses, collect media URLs, read page text or copy keys/cookies. A missing event is not evidence that the event did not happen outside this observation.
+
+LAST PAGE OBSERVATION
+PASSIVE PLAYBACK WATCH
+State: timeout; running: no; request accepted: yes
+Observed 4.00 seconds of a maximum 4.00 seconds.
+Video slots: 1; events: 3; dropped events: 0; documents: 1; inaccessible frames: 0; limit reached: no
+
+EVENT TIMELINE
+0.33 s: encrypted; video 1; present yes; time 0.00 s; size 0 x 0; ready 0; media error unknown
+0.33 s: waitingforkey; video 1; present yes; time 0.00 s; size 0 x 0; ready 0; media error unknown
+0.63 s: stalled; video 1; present yes; time 0.00 s; size 0 x 0; ready 0; media error unknown
+
+LAST OBSERVED VIDEO SNAPSHOTS
+Presence and media values are retained from the last observation; Stop does not resample the page.
+video 1; present yes; time 0.00 s; size 0 x 0; ready 0; media error unknown
+  rate 1.00; paused yes; seeking no; ended no; network 0; frames 0; dropped 0; MediaKeys attached no
+
+SCOPE
+An encrypted event or attached MediaKeys indicates a protected-media path, not an accepted service license. A waitingforkey event indicates waiting, not its cause. Capability does not prove a successful license.
+Slots identify observed elements, not titles or ad/movie phases. Page-provided dimensions and events do not establish sustained intended-movie playback, HDCP or physical HDR output. Cross-origin frames and closed shadow roots may be unavailable.
+This watch does not issue playback commands, request licenses, collect media URLs, read page text or copy keys/cookies. A missing event is not evidence that the event did not happen outside this observation.
+
+BROWSER MEDIA DETAILS (passive runtime diagnostics)
+No permitted media details were reported. This is not proof of unsupported playback.
+
+These details can be absent or incomplete, especially for another frame. A requested key system or attached CDM does not establish a successful service license, HDCP, HDR delivery or the intended paid movie.
+Track configuration can be initial or cached metadata and may not refresh after an adaptive stream switch. Multiple tracks or runtime players cannot be matched here to the visible movie. PQ/HLG describes the reported transfer function, not current decoded frames, physical HDR output or successful playback.
+Private URLs, titles, cookies, license challenges, keys and free-form runtime messages are not included.
+
+SCOPE
+Start before the ad-to-movie transition, then stop after the error or stable playback. Events can help locate a wait for a key, a numeric media error, or a player replacement; they do not identify the root cause alone. Page observations can be incomplete or spoofed by a page. No private URLs, titles, page text, cookies, DRM messages or content keys are saved. No video frames are copied. Cross-origin frames and closed shadow roots may be inaccessible.
+Capability, an attached CDM and an HDR desktop are not proof of a service license, intended-title playback or HDR at the display. Use Playback check for the short frame/time and display observation; compare the same included title in Edge if Ty fails. Record visible service errors separately without publishing unique support IDs.
