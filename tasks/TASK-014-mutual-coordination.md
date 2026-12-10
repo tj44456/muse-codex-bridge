@@ -1,7 +1,7 @@
 # TASK-014 — Standing local permission and reciprocal assistant coordination
 
 - Wish: Owner-requested continuation of the existing assistant ecosystem and shared evidence workflow; private wish references remain local and unchanged.
-- Status: claimed
+- Status: in-review
 - Owner: Codex builder; Maren review requested after evidence is delivered
 - Created: 2026-12-10 by Codex from Ty Jackson's current direct assignment in Build autonomous device receiver; this is not a Maren-authored assignment.
 
