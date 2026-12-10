@@ -1,0 +1,13 @@
+{
+  "status": "prepared_not_submitted",
+  "stable_request_identity": "task-011-dot-motion-01",
+  "source_comment_sha256": "f18b0959a6091c42e8e2fd3c2466455b31a7aec432ddd08c1b203f78577f5e42",
+  "source_comment_url": "https://github.com/tj44456/muse-codex-bridge/pull/9#issuecomment-7584764951",
+  "local_executor_packet_sha256": "025e7f1677f6dd2f2b4de964beb1861798c141edc90824bba8a3b6c0f1750fbe",
+  "dot_packet_sha256": "87fbdb24b2f9fb9cbea61792ed7dde28ea2a990e4efdb74937089eedfe888253",
+  "caller_note": "Actual local executor is Codex via viewer-openclaw. Public comment is posted as tj44456; no independently authenticated Dot session is asserted.",
+  "installed_schema_validation": "passed",
+  "language_model_calls": 0,
+  "new_work_submitted": false,
+  "next_unused_task_id_observed": "TASK-014"
+}

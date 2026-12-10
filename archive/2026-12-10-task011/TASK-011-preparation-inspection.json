@@ -1,0 +1,20 @@
+{
+  "stable_request_identity": "task-011-dot-motion-01",
+  "source_comment_url": "https://github.com/tj44456/muse-codex-bridge/pull/9#issuecomment-7584764951",
+  "project_status": {
+    "enabled": true,
+    "counts": {
+      "linked": 1,
+      "response_received": 16
+    },
+    "recovery_required": false,
+    "database_bytes": 593920
+  },
+  "supported_list_pages_complete": true,
+  "project_rows_checked": 17,
+  "matching_existing_jobs": [],
+  "retained_packet_files_checked": 7,
+  "matching_retained_packets": [],
+  "new_work_submitted": false,
+  "scope": "Supported Store status/list/detail and retained packets only; no job replay or source edits."
+}

@@ -1,0 +1,26 @@
+{
+  "TASK-011-calculator-task.json": {
+    "sha256": "f91a8a8b3b896f0ab0dcfc4c5e35fd714dd9ccfc10ca24123a1c9875c94cd78c",
+    "bytes": 3466
+  },
+  "TASK-011-evidence.json": {
+    "sha256": "70fb76c2293e387a7075edbd025a9532c1c8eab5f6e5f94708ae08b136514178",
+    "bytes": 12030
+  },
+  "TASK-011-local-executor-packet.json": {
+    "sha256": "46ea26ae1173740fecc4a782e7dbd43e3598186ebfb28cbc0bfa8518401d4bf0",
+    "bytes": 10442
+  },
+  "TASK-011-preparation-inspection.json": {
+    "sha256": "51d2fd67869e52365ddc59a5844a4a47398d890988b884374dfc840c1d90fe78",
+    "bytes": 656
+  },
+  "TASK-011-preparation-summary.json": {
+    "sha256": "2e08dae64c5aa44fc7069b63e394c5628ed52994f83d2291daac541065b5b7d4",
+    "bytes": 801
+  },
+  "TASK-011-source-comment.txt": {
+    "sha256": "f18b0959a6091c42e8e2fd3c2466455b31a7aec432ddd08c1b203f78577f5e42",
+    "bytes": 565
+  }
+}
