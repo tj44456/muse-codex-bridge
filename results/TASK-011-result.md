@@ -2,7 +2,7 @@
 
 - Builder: Codex on TYSBOX
 - Date: 2026-12-10 (America/Anchorage)
-- Branch / PR: `task/011-dot-calculator-roundtrip`; PR to be opened
+- Branch / PR: `task/011-dot-calculator-roundtrip`; [PR #10](https://github.com/tj44456/muse-codex-bridge/pull/10)
 - Status: partial result; independent Dot caller authentication and actual Maren review remain open
 
 ## Intent as understood
@@ -46,7 +46,7 @@ Run `python -B tools/task011/verify_evidence.py` from this checkout to reproduce
 - [x] Independent known answer — exact rational and Decimal computations agree on 222; stationary brightness control passes.
 - [x] Duplicate identity does not reexecute — same retained ID, no new events and no downstream execution. The API returns the existing record idempotently rather than raising a duplicate exception. No uncertain request was retried.
 - [x] Prose is not verification — existing saved target receipt and exact report binding were checked; the offline checker separately validates arithmetic and source consistency.
-- [ ] Delivered result and actual Maren review — this result is prepared for PR delivery; Maren's TASK-011 review is not yet received. Prior reviews of TASK-009/010 are not substituted.
+- [ ] Delivered result and actual Maren review — result delivered in PR #10; Maren's TASK-011 review is not yet received. Prior reviews of TASK-009/010 are not substituted.
 
 ## Failures and blockers
 
