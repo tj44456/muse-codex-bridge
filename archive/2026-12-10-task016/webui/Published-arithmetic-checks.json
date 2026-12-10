@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "route": "webui-qwen",
+      "check": "exact independent arithmetic and digests",
+      "passed": true
+    },
+    {
+      "route": "webui-qwen",
+      "check": "wrong numerator with recomputed digest rejected",
+      "passed": true
+    },
+    {
+      "route": "webui-qwen",
+      "check": "mismatched source digest rejected",
+      "passed": true
+    },
+    {
+      "route": "webui-helper",
+      "check": "exact independent arithmetic and digests",
+      "passed": true
+    },
+    {
+      "route": "webui-helper",
+      "check": "wrong numerator with recomputed digest rejected",
+      "passed": true
+    },
+    {
+      "route": "webui-helper",
+      "check": "mismatched source digest rejected",
+      "passed": true
+    }
+  ],
+  "passed": 6,
+  "failures": 0,
+  "api_calls": 0,
+  "model_calls": 0,
+  "dispatches": 0
+}

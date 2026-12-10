@@ -1,0 +1,143 @@
+{
+  "schema": "task016.synthetic-omega-observation/v1",
+  "source": {
+    "key": "task016-omega-02",
+    "task_id": "TASK-16006",
+    "calculation": {
+      "conditions": {
+        "entity": "H2O molecules",
+        "pressure": "Assumed fixed.",
+        "purity": "Assumed pure.",
+        "temperature": "Assumed fixed."
+      },
+      "density": {
+        "lower": 1,
+        "unit": "g/mL",
+        "upper": 1,
+        "value": 1
+      },
+      "molar_mass": {
+        "lower": 18,
+        "unit": "g/mol",
+        "upper": 18,
+        "value": 18
+      },
+      "operation": "molecule_count",
+      "provenance": {
+        "description": "Known test data only.",
+        "origin": "synthetic"
+      },
+      "question": "Synthetic water count.",
+      "volume": {
+        "lower": 6,
+        "unit": "mL",
+        "upper": 6,
+        "value": 6
+      }
+    }
+  },
+  "observation": {
+    "key": "task016-omega-02",
+    "task_id": "TASK-16006",
+    "state": "result_observed",
+    "exchange_id": "4d3379769c201f1c299e2d72e4f00e18",
+    "receipt_sha256": "8e3dfafa235fc0cff8908ce6c8622701dabac456e31d7f0de26df46c3fa36372",
+    "mathematical_evidence": {
+      "execution_environment": "ubuntu-wsl2",
+      "independent_mathematics_checked_here": false,
+      "input_sha256": "eeddcb37267dbc2d2741aaa5083e95c3e0b0649d1fa0f9ed1dc994c67db617e2",
+      "language_model_used": false,
+      "physical_application_verified": false,
+      "report": {
+        "data_origin": "synthetic",
+        "external_change_applied": false,
+        "general_scientific_discovery": false,
+        "input_provenance_verified": false,
+        "input_sha256": "eeddcb37267dbc2d2741aaa5083e95c3e0b0649d1fa0f9ed1dc994c67db617e2",
+        "limitations": [
+          "Supplied values, provenance, group labels, calibration and sample conditions are not independently verified.",
+          "This computation is not a new physical measurement, individual-molecule observation or an independent scientific replication.",
+          "Synthetic examples remain synthetic. Numerical agreement or a lower held-out error does not establish a general scientific law.",
+          "No arbitrary code, device, network, shell command, assistant-model change, or external action is applied.",
+          "The count assumes the stated bulk water composition. Purity, isotopic composition, density and volume must be appropriate for the sample.",
+          "Bounds are supplied bounds, not estimated probability distributions, Gaussian standard uncertainties, or 95 percent coverage limits. Unknown model bias is not bounded by this calculation.",
+          "A rectangular interval may be conservative when inputs are correlated; correlations do not invalidate containment if all supplied marginal bounds truly apply."
+        ],
+        "physical_outcome_established": false,
+        "protocol_sha256": "c4ab642f832cd12e066c98b2ea8d93f6d886f2e66606e8a292dd2193d89f7d6b",
+        "question": "Synthetic water count.",
+        "report_kind": "molecule_count",
+        "results": {
+          "avogadro_per_mol_exact": "602214076000000000000000",
+          "central_count": {
+            "decimal": "200738025333333333333333",
+            "decimal_is_rounded": true,
+            "denominator": "3",
+            "numerator": "602214076000000000000000"
+          },
+          "entity": "H2O molecules",
+          "formula": "N = density_kg_per_m3 * volume_m3 / molar_mass_kg_per_mol * Avogadro_per_mol",
+          "individual_molecular_positions_observed": false,
+          "input_bound_count_interval": {
+            "correlation_information_used": false,
+            "coverage_probability": null,
+            "input_independence_required_for_enclosure": false,
+            "interpretation": "Conditional enclosure if the true inputs lie in all supplied bounds and the bulk-composition model applies.",
+            "is_95_percent_interval": false,
+            "lower": {
+              "decimal": "200738025333333333333333",
+              "decimal_is_rounded": true,
+              "denominator": "3",
+              "numerator": "602214076000000000000000"
+            },
+            "standard_uncertainty_computed": false,
+            "upper": {
+              "decimal": "200738025333333333333333",
+              "decimal_is_rounded": true,
+              "denominator": "3",
+              "numerator": "602214076000000000000000"
+            }
+          },
+          "method": "Exact rational bulk count with a monotone rectangular input-bound enclosure",
+          "normalized_central_inputs": {
+            "density_kg_per_m3": {
+              "decimal": "1000",
+              "decimal_is_rounded": false,
+              "denominator": "1",
+              "numerator": "1000"
+            },
+            "molar_mass_kg_per_mol": {
+              "decimal": "0.018",
+              "decimal_is_rounded": false,
+              "denominator": "500",
+              "numerator": "9"
+            },
+            "volume_m3": {
+              "decimal": "0.000006",
+              "decimal_is_rounded": false,
+              "denominator": "500000",
+              "numerator": "3"
+            }
+          },
+          "provided_conditions": {
+            "entity": "H2O molecules",
+            "pressure": "Assumed fixed.",
+            "purity": "Assumed pure.",
+            "temperature": "Assumed fixed."
+          },
+          "provided_provenance": {
+            "description": "Known test data only.",
+            "origin": "synthetic"
+          },
+          "purity_or_composition_verified": false
+        },
+        "status": "scientific_report"
+      },
+      "result_sha256": "96f49ee97e6c165dc91f7463b79532862afd52f18c9ef4e0fabd1e7bfe6b1fa0",
+      "reviewed_by_maren": false,
+      "same_implementation_recheck_passed": true,
+      "science_receipt": "27131825fb9ac0f551ffab04baa6716d",
+      "status": "observed_guest_computation"
+    }
+  }
+}

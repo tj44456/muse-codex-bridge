@@ -1,0 +1,111 @@
+--- a/assistant-viewer/transport.py
++++ b/assistant-viewer/transport.py
+@@ -53,0 +54,3 @@
++COORDINATION_PLUGIN = 'mutual-assistant-coordination'
++COORDINATION_TOOL = 'execution_kiosk_coordination'
++COORDINATION_PATH = '/opt/execution-kiosk-agents/coordination-plugin'
+@@ -349,0 +353,35 @@
++def _coordination_record(value, command_json):
++    """Retain a bound actual tool acknowledgement, not model prose or a proof."""
++    if (type(command_json) is not str or len(command_json.encode('utf8')) >= 65536
++            or type(value) is not dict or set(value) != {'ok', 'caller', 'input_sha256', 'result'}
++            or value['ok'] is not True or value['caller'] != 'openclaw'
++            or value['input_sha256'] != hashlib.sha256((command_json+'\n').encode('utf8')).hexdigest()):
++        return None
++    request = _parse(command_json)
++    result = value['result']
++    if (type(request) is not dict or request.get('action') not in {'submit', 'inspect'}
++            or type(result) is not dict or result.get('schema') != 'mutual-coordination.connector-result/v1'
++            or result.get('action') != request['action']
++            or type(request.get('key')) is not str or not re.fullmatch(r'[A-Za-z0-9_.:-]{1,96}', request['key'])
++            or type(result.get('key')) is not str or not re.fullmatch(r'[A-Za-z0-9_.:-]{1,96}', result['key'])
++            or (result['key'] != request['key'] and result.get('duplicate') is not True)
++            or type(result.get('state')) is not str or not 1 <= len(result['state']) <= 80
++            or type(result.get('accepted')) is not bool or type(result.get('result_observed')) is not bool
++            or result.get('automatic_replay_allowed') is not False):
++        return None
++    ident = result.get('exchange_id')
++    if ident is not None and (type(ident) is not str or not IDENT.fullmatch(ident)):
++        return None
++    raw = json.dumps(result, sort_keys=True, separators=(',', ':'), ensure_ascii=True, allow_nan=False).encode()
++    if len(raw) > 262144:
++        return None
++    return {'coordination_exchange_id': ident, 'coordination_key': result['key'],
++            'coordination_request_key': request['key'], 'duplicate': result.get('duplicate') is True,
++            'coordination_action': request['action'], 'status': result['state'],
++            'input_sha256': value['input_sha256'], 'result_sha256': hashlib.sha256(raw).hexdigest(),
++            'accepted': result['accepted'], 'reported_result_observed': result['result_observed'],
++            'evidence_kind': 'bound_coordination_tool_acknowledgement',
++            'mathematical_result_independently_checked_here': False,
++            'physical_outcome_established': False, 'automatic_replay_allowed': False}
++
++
+@@ -359,0 +398 @@
++    coordination_calls, coordination_receipts = {}, []
+@@ -387 +426 @@
+-                if type(name) is not str or name not in SCIENCE_TOOLS:
++                if type(name) is not str or name not in SCIENCE_TOOLS | {COORDINATION_TOOL}:
+@@ -389,0 +429,8 @@
++                if name == COORDINATION_TOOL:
++                    call_id, arguments = block.get('id'), block.get('arguments')
++                    if (type(call_id) is str and 1 <= len(call_id) <= 200
++                            and type(arguments) is dict and set(arguments) == {'command_json'}
++                            and type(arguments['command_json']) is str):
++                        if call_id in coordination_calls:
++                            raise TransportError('Duplicate coordination tool-call identity')
++                        coordination_calls[call_id] = arguments['command_json']
+@@ -402,0 +450,6 @@
++                    if tool_name == COORDINATION_TOOL:
++                        expected = coordination_calls.get(message.get('toolCallId'))
++                        coordination = _coordination_record(payload, expected)
++                        receipt = coordination or {}
++                        if coordination is not None:
++                            coordination_receipts.append(coordination)
+@@ -429,0 +483,5 @@
++    if coordination_receipts:
++        text = _display(text + '\n\nRecorded local coordination acknowledgements '
++            '(queued intake is not completion; these checks do not independently verify the mathematics or physical effects):\n'
++            + '\n'.join(json.dumps(item, ensure_ascii=True, sort_keys=True)
++                        for item in coordination_receipts[:2]), maximum)
+@@ -430,0 +489 @@
++            "coordination_receipts": coordination_receipts[:8],
+@@ -444,0 +504,21 @@
++    entries = config.get('plugins', {}).get('entries', {})
++    coordination = entries.get(COORDINATION_PLUGIN) if type(entries) is dict else None
++    if coordination is not None:
++        paths = config.get('plugins', {}).get('load', {}).get('paths')
++        plugin_allow = config.get('plugins', {}).get('allow')
++        retained_openai = entries.get('openai')
++        if (revision != 'adaptive-science-v7'
++                or type(coordination) is not dict or set(coordination) != {'enabled', 'config'}
++                or coordination['enabled'] is not True
++                or coordination['config'] != {'schemaRevision': 'mutual-coordination-v1'}
++                or set(entries) - {'execution-kiosk-agents', COORDINATION_PLUGIN, 'openai'}
++                or ('openai' in entries and (type(retained_openai) is not dict
++                    or set(retained_openai) != {'enabled'} or retained_openai['enabled'] is not False))
++                or type(plugin_allow) is not list or len(plugin_allow) != 2
++                or any(type(name) is not str for name in plugin_allow)
++                or set(plugin_allow) != {'execution-kiosk-agents', COORDINATION_PLUGIN}
++                or type(paths) is not list or len(paths) != 2
++                or any(type(path) is not str for path in paths)
++                or set(paths) != {'/opt/execution-kiosk-agents/plugin', COORDINATION_PATH}):
++            raise TransportError('The exact separate coordination plugin configuration changed')
++        expected_tools = SCIENCE_TOOLS | {COORDINATION_TOOL}
+@@ -934,0 +1015,17 @@
++        coordination_command = re.match(r'^\s*/coordinate(?:\s|$)', text, re.I)
++        if coordination_command:
++            try:
++                command = _parse(text[coordination_command.end():].strip())
++                path = ROOT / 'coordination-connectors-20261210' / 'viewer_coordination.py'
++                if path.is_symlink(): raise ValueError('Fixed coordination helper was redirected')
++                spec = importlib.util.spec_from_file_location('_viewer_coordination_entry', path)
++                if spec is None or spec.loader is None: raise ValueError('Coordination helper unavailable')
++                helper = importlib.util.module_from_spec(spec)
++                spec.loader.exec_module(helper)
++                with _slot(self.home / 'submit.lock'):
++                    if cancellation_event is not None and cancellation_event.is_set():
++                        return {"status": "not_sent", "text": "Waiting was stopped before coordination intake.",
++                                "session_id": session_id, "tool_calls": 0, "receipts": [], "uncertain": False, "mode": mode}
++                    return helper.call(self, mode, command, session_id, engine, learning_profile)
++            except (ValueError, TypeError, UnicodeError, RecursionError) as error:
++                raise TransportError('Coordination input or current foreground gate was rejected: ' + str(error)) from error

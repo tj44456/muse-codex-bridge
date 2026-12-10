@@ -1,0 +1,70 @@
+{
+  "schema": "task016.webui-independent-mathematics/v1",
+  "results": [
+    {
+      "route": "webui-qwen",
+      "state": "result_observed",
+      "task_id": "TASK-16003",
+      "stable_key": "task016-webui-qwen-01",
+      "exchange_id": "961ded8e9298d7c33f4e2a23f3f88077",
+      "receipt_sha256": "7587d3de84744c538a41cfa83a2f6a9e1ae0a0fb94358af24c0b4476fc653b7e",
+      "science_receipt": "704f003de8bd940d8dff6b483825b023",
+      "input_sha256": "df2e62ec05613d16cb5ce439c985ed365d6e2dfb7a14279a8fa7e3e20c7e7c5e",
+      "result_sha256": "d442af585035d60ab12cc6dbf772a69c9278280634b961773abb6dee850dc5f3",
+      "volume_ml": 3,
+      "density_g_per_ml": 1,
+      "molar_mass_g_per_mol": 18,
+      "avogadro_exact": "602214076000000000000000",
+      "expected_numerator": "301107038000000000000000",
+      "expected_denominator": "3",
+      "central_and_lower_upper_exactly_equal": true,
+      "independently_verified": true,
+      "method": "Python fractions.Fraction(volume * exact Avogadro, 18); independent of installed science implementation",
+      "assumptions": [
+        "Synthetic supplied volume/density/molar mass and bulk-composition model; not a physical measurement",
+        "Reported decimal is rounded; exact rational numerator/denominator were compared"
+      ],
+      "guest_computation_language_model_used": false,
+      "new_model_calls": 0,
+      "new_tool_dispatches": 0,
+      "external_or_physical_application_verified": false,
+      "maren_review_received": false,
+      "automatic_replay_allowed": false,
+      "saved_observation_sha256": "04d533316fc20f1b1546ae6510b6ebc6f32525b8eac091fe09bde8ccbaf03bed"
+    },
+    {
+      "route": "webui-helper",
+      "state": "result_observed",
+      "task_id": "TASK-16004",
+      "stable_key": "task016-webui-helper-01",
+      "exchange_id": "9573ed259cb4a5898e1175b381706813",
+      "receipt_sha256": "c178b176fbbf887e4a4fcf0127d0ea68270435332e0d91da1967cf9a5c917f54",
+      "science_receipt": "11e1188bcedaf189b4e9d771ad409aba",
+      "input_sha256": "87fce4ffe923ec4c7d0f06f6204c253a4551890bdfdc978058d5d24c47e25ce6",
+      "result_sha256": "863cd27c5d4441eb08fe5ba938d713018c0104819c786e205c26d3c3d89f31f8",
+      "volume_ml": 4,
+      "density_g_per_ml": 1,
+      "molar_mass_g_per_mol": 18,
+      "avogadro_exact": "602214076000000000000000",
+      "expected_numerator": "1204428152000000000000000",
+      "expected_denominator": "9",
+      "central_and_lower_upper_exactly_equal": true,
+      "independently_verified": true,
+      "method": "Python fractions.Fraction(volume * exact Avogadro, 18); independent of installed science implementation",
+      "assumptions": [
+        "Synthetic supplied volume/density/molar mass and bulk-composition model; not a physical measurement",
+        "Reported decimal is rounded; exact rational numerator/denominator were compared"
+      ],
+      "guest_computation_language_model_used": false,
+      "new_model_calls": 0,
+      "new_tool_dispatches": 0,
+      "external_or_physical_application_verified": false,
+      "maren_review_received": false,
+      "automatic_replay_allowed": false,
+      "saved_observation_sha256": "ada1046e5f716d1f7d775a28086636358d5820b0d0af5689a282f78fffaabdd5"
+    }
+  ],
+  "api_calls": 0,
+  "model_calls": 0,
+  "dispatches": 0
+}

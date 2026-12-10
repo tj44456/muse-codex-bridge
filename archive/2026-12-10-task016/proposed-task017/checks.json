@@ -1,0 +1,20 @@
+{
+  "schema": "pre-admission.isolated-checks/v1",
+  "checked_utc": "2026-12-10T14:32:14.845681+00:00",
+  "tests_run": 29,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "installed": false,
+  "production_state_changed": false,
+  "actual_provider_or_guest_called": false,
+  "old_unknown_replayed": false,
+  "evidence_scope": "Real Windows lock and temporary durable stores; synthetic injected calculation workbench. Not a live model or guest test.",
+  "files_sha256": {
+    "transport.py": "998bb27518f89a31ac1afad98101508687d61943b431b56a6a3b33205e6661ae",
+    "adapters.py": "b72f0b465f2f1565b50c6c62e18c4ec76f061fd9dee50259393a77b1b41f1ecd",
+    "test_pre_admission.py": "797561fd194e6181f52e5e76e312f4abe0771b03b915a0ab2157446652022d16",
+    "run_checks.py": "1d4e5058fe696d554d70a651c8b5e13a1bd388a1b5d5f57cac67035061de94c5"
+  },
+  "existing_science_tests_sha256": "c375c76fa3eb7c4aa12ec53eab0ca4df87aa506de1f1fdc3ef42f6ab22e6f5d9"
+}

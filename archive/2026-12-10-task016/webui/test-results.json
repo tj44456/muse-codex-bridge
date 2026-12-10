@@ -1,0 +1,13 @@
+{
+  "tests": 40,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "live_api_calls": 0,
+  "model_calls": 0,
+  "source_sha256": {
+    "webui/shared_coordination_tool.py": "88c646436ef84d111912592a9797599962387980bdd6a723b079902487f14905",
+    "webui/install_webui.py": "8102153a52b08a64aa57d338353bfc221d917aca30015f663e6c3e3398d4f9a9",
+    "coordination_client.py": "3c3f39dd7457b8709397ed19434ec01fbd35519bbfb0421a86e413900d17264c"
+  }
+}

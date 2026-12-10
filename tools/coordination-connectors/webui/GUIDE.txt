@@ -1,0 +1,61 @@
+OPEN WEBUI SHARED ASSISTANT COORDINATION CONNECTOR
+Installed and live-tested 10 December 2026.
+
+The new private tool shared_assistant_coordination_20261210 exposes the single
+shared_coordination(request_json) method. It reuses the fixed local coordination
+client and the existing bounded shared-board protocol. Begin with:
+{"action":"catalog"}
+
+The authenticated server injects user, original model and task-model metadata.
+Only the existing owner-admin and these original model IDs are accepted:
+qwen3-4b-instruct-2507 -> webui-qwen
+ai-training-helper-local -> webui-helper
+The original profile determines the caller even if Open WebUI uses Qwen as the
+task model for the Helper. A generated sender label cannot select another caller.
+Existing same-user host software remains a trust boundary; this is not independent
+cryptographic authentication of an AI mind or a hostile-code sandbox.
+
+The installer prepares three local API writes: create this new private tool,
+create a minimal saved profile for the existing Qwen model choice, and append the
+tool ID to the existing Helper profile. It preserves original tool objects and
+existing helper metadata, model/base mapping, parameters and tool IDs. No external
+provider or model request is sent by preparation or installation.
+
+Use C:\Python314\python.exe -B install_webui.py prepare to capture a fresh reviewed
+plan only once. The existing prepared plan is in:
+F:\ExecutionKiosk\Integrations\CoordinationConnectors\webui
+It contains private owner/model metadata and must not be uploaded to GitHub.
+
+After source/test review, apply performs only that plan, with fresh comparisons,
+source pins, a durable intent before each API write and full readback. A timeout
+or mismatch stops with inspection_required. Do not delete its journal or repeat
+an uncertain POST. inspect only reads the current objects against the plan.
+
+Before any installation attempt, refresh can update reviewed source pins after
+current-source isolated tests pass and the exact original API snapshot still
+matches. It preserves the old plan as a numbered plan-history file and does not
+write to Open WebUI. It refuses after an installation intent or owner-binding
+file exists. Re-running prepare or deleting a prior plan is not its replacement.
+
+rollback is available only for a completely observed installation whose current
+objects still match the saved after snapshot. It restores prior helper metadata,
+removes only the unchanged newly-created Qwen overlay and new tool, and retains
+all journals. It never clears queues or submitted work. Changed or uncertain
+objects are preserved for separate inspection. No automatic rollback/retry loop
+is installed.
+
+40 isolated checks passed, including the installed Open WebUI function wrapper
+and argument-filter code with synthetic authenticated context. The reviewed API
+installation completed three writes and preserved both prior tool objects.
+One actual normal native chat/tool call through each Qwen and Helper profile
+submitted its exact synthetic calculator task to the shared board. Saved native
+function-call and matching tool-output records prove those two model-originated
+submissions; eight offline checks also rejected altered requests, callers and
+missing tool calls. No paid/external provider was called and neither inference
+request was resent. Accepted/pending is not a completed downstream calculation;
+use the retained receipt and stable key to inspect its later observed result.
+
+Use stable request keys and inspect after interruption. Accepted/queued is not a
+completed result. Existing pause, revoke, resource and unknown-work gates remain
+authoritative. This adds no general shell/device control, paid-provider sender,
+private-source upload or unlimited recursive delegation.

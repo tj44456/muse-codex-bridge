@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "route": "webui-qwen",
+      "check": "actual saved input/tool/output identity",
+      "passed": true
+    },
+    {
+      "route": "webui-qwen",
+      "check": "altered_request rejected",
+      "passed": true
+    },
+    {
+      "route": "webui-qwen",
+      "check": "wrong_caller rejected",
+      "passed": true
+    },
+    {
+      "route": "webui-qwen",
+      "check": "missing_call rejected",
+      "passed": true
+    },
+    {
+      "route": "webui-helper",
+      "check": "actual saved input/tool/output identity",
+      "passed": true
+    },
+    {
+      "route": "webui-helper",
+      "check": "altered_request rejected",
+      "passed": true
+    },
+    {
+      "route": "webui-helper",
+      "check": "wrong_caller rejected",
+      "passed": true
+    },
+    {
+      "route": "webui-helper",
+      "check": "missing_call rejected",
+      "passed": true
+    }
+  ],
+  "passed": 8,
+  "failures": 0,
+  "model_calls": 0,
+  "api_calls": 0,
+  "scope": "Offline verification of retained native-call provenance; no new dispatch"
+}

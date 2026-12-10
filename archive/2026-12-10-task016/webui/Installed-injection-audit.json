@@ -1,0 +1,80 @@
+{
+  "observed_utc": "2026-12-10T13:59:05.385213+00:00",
+  "source_observations": [
+    {
+      "file": "main.py",
+      "sha256": "41c74fcd6bfd82a6323fb226030101ebbbf2be539426da199a740761d77b3fa9",
+      "lines": [
+        1315,
+        1320,
+        1351
+      ],
+      "purpose": "Construct original model_id, authenticated user_id and original model metadata server-side"
+    },
+    {
+      "file": "utils/middleware.py",
+      "sha256": "919b4dc69c6356d65ed1198467710f00933de3b08825f5c5b96a5f3d5f066f7d",
+      "lines": [
+        2315,
+        2324,
+        2807,
+        2818,
+        3249,
+        3251
+      ],
+      "purpose": "Inject reserved server metadata; task model may differ; filter model arguments to declared schema"
+    },
+    {
+      "file": "utils/tools.py",
+      "sha256": "70f0516a75e56725246d5131d410bc6e62d9d83b01d06358778fe962518e8d88",
+      "lines": [
+        331,
+        360,
+        464,
+        478
+      ],
+      "purpose": "Bind reserved parameters and remove them from exposed tool schema"
+    },
+    {
+      "file": "utils/task.py",
+      "sha256": "f0ec4b38039efd5c462ac0e38212a0a8f0999340d5782bc1ccceb1cbc2248aee",
+      "lines": [
+        17,
+        37
+      ],
+      "purpose": "Task-model override resolution"
+    }
+  ],
+  "binding": "Exact private owner ID + admin role; server metadata user_id and original model_id; injected task model restricted to two local supported IDs. No public caller identity argument.",
+  "isolated_installed_functions_exercised": [
+    "get_async_tool_function_and_apply_extra_params",
+    "get_updated_tool_function",
+    "execute_tool_call",
+    "_is_tool_result_error"
+  ],
+  "mocked_test_components": [
+    "model planning",
+    "tool approval decision",
+    "API transport and durable state in temporary test folders"
+  ],
+  "actual_live_reads": [
+    "Authenticated owner context",
+    "Selectable models",
+    "Stored model profiles",
+    "Existing tools",
+    "Task-model configuration"
+  ],
+  "profile_state_before": {
+    "qwen3-4b-instruct-2507": "Visible base model; no saved workspace profile",
+    "ai-training-helper-local": "Saved owner profile based on Qwen; existing ai_training_helper_local tool binding retained"
+  },
+  "preparation": "New private tool plus minimal Qwen overlay and one helper toolIds addition; prepared only",
+  "live_mutations": 0,
+  "model_calls": 0,
+  "provider_requests": 0,
+  "limitations": [
+    "This is installed-source/isolated evidence, not a live model tool call",
+    "Same-user host processes remain trusted; caller labels are not independent assistant identity",
+    "API updates use readback and durable intent, not an atomic multi-object transaction"
+  ]
+}

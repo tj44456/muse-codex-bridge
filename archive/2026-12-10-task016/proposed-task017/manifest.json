@@ -1,0 +1,15 @@
+{
+  "schema": "coordination.pre-admission-stage/v1",
+  "installed": false,
+  "live_state_changed": false,
+  "old_unknown_jobs_reinterpreted": false,
+  "before_sha256": {
+    "transport.py": "e6deb3b66bdb8763ff864e64be7aa953848eb077b32631297f0fba0c2820e301",
+    "adapters.py": "10e32f6264a40f8e963eb97a5b162f8e4f9a0f586cba0b1b2c637068e3872b1d"
+  },
+  "candidate_sha256": {
+    "transport.py": "998bb27518f89a31ac1afad98101508687d61943b431b56a6a3b33205e6661ae",
+    "adapters.py": "b72f0b465f2f1565b50c6c62e18c4ec76f061fd9dee50259393a77b1b41f1ecd"
+  },
+  "scope": "Defer only exact typed Viewer-slot refusal before the durable callback; retain existing 120-second queue backoff."
+}

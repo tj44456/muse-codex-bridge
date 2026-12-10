@@ -1,0 +1,144 @@
+{
+  "at_utc": "2026-12-10T14:27:51Z",
+  "all_expected_installed_files_match": true,
+  "all_protected_files_unchanged": true,
+  "automation_control": {
+    "enabled": true,
+    "interval_seconds": 3600,
+    "revision": 9,
+    "updated": 1796912503.9107816,
+    "version": 1
+  },
+  "complete_gateway_quiescence_claimed": false,
+  "coordination_counts": {
+    "inspection_required": 1,
+    "queued": 1,
+    "result_observed": 8
+  },
+  "coordination_enabled": true,
+  "coordination_policy_unchanged": true,
+  "coordination_revoked": false,
+  "guardian_source_pins_valid": true,
+  "paid_provider_enabled_by_this_update": false,
+  "plugin_allowlist": [
+    "execution-kiosk-agents",
+    "mutual-assistant-coordination"
+  ],
+  "private_sources_uploaded": false,
+  "unknown_work_replayed": false,
+  "installed_files": [
+    {
+      "component": "viewer-transport",
+      "sha256": "e6deb3b66bdb8763ff864e64be7aa953848eb077b32631297f0fba0c2820e301",
+      "matches": true
+    },
+    {
+      "component": "omega-sdk-host",
+      "sha256": "23b14b6f445fcf4354d2b8d40d2f5fc815b42695fde9e412452901d2ac4ae9d1",
+      "matches": true
+    },
+    {
+      "component": "omega-sdk-owner-copy",
+      "sha256": "23b14b6f445fcf4354d2b8d40d2f5fc815b42695fde9e412452901d2ac4ae9d1",
+      "matches": true
+    },
+    {
+      "component": "omega-sdk-ubuntu",
+      "sha256": "23b14b6f445fcf4354d2b8d40d2f5fc815b42695fde9e412452901d2ac4ae9d1",
+      "matches": true
+    },
+    {
+      "component": "omega-local-ai-host",
+      "sha256": "c1cb116fc958600b856264549e520044fbee4372c2571999edef0c0c91ce0afa",
+      "matches": true
+    },
+    {
+      "component": "omega-local-ai-owner-copy",
+      "sha256": "c1cb116fc958600b856264549e520044fbee4372c2571999edef0c0c91ce0afa",
+      "matches": true
+    },
+    {
+      "component": "omega-local-ai-ubuntu",
+      "sha256": "c1cb116fc958600b856264549e520044fbee4372c2571999edef0c0c91ce0afa",
+      "matches": true
+    },
+    {
+      "component": "gateway-private-configuration",
+      "sha256": "584a027315ae40c66ba1d1a34c8dc1e5944cfb773ce61be4fed1068a0e5d5354",
+      "matches": true
+    },
+    {
+      "component": "coordination-plugin-main",
+      "sha256": "4d4fa6a902ec1bcb3d7f874f6e5cdc735d359b42c3cfcac0eaa7524a52e2e8df",
+      "matches": true
+    },
+    {
+      "component": "coordination-plugin-package",
+      "sha256": "558ae2f807c83e7028f8689bc147bb801345cc483f5e48874ecf345a6125ace7",
+      "matches": true
+    },
+    {
+      "component": "coordination-plugin-manifest",
+      "sha256": "e3e82608c79a493a4125adda8af85816fa13177420b7503f87ec3d969bdd3065",
+      "matches": true
+    },
+    {
+      "component": "guardian-local-adapter",
+      "sha256": "03d48b9e5c3c970065ff061b93ee388bbc1a5e66cfe304a01da6fc6ef4ca909f",
+      "matches": true
+    },
+    {
+      "component": "guardian-source-pins",
+      "sha256": "f882e495451544e326c56738db9e9dae2bcf8f0fd2f3751a09323d6f0acbd1ab",
+      "matches": true
+    },
+    {
+      "component": "guardian-peer-deployment",
+      "sha256": "5f6f28d8abde1ba75a66b00d34441ab1cf7a29cbdb35686cb02fdbd3e7f49cc2",
+      "matches": true
+    }
+  ],
+  "protected_files": [
+    {
+      "component": "existing-bridge",
+      "sha256": "62f11c546db0074991cf297b2cf3cb1e9e26fe653b3b8a6c8bf2a20f617ebce4",
+      "unchanged": true
+    },
+    {
+      "component": "existing-science-workbench",
+      "sha256": "d76c67195d570f0cc5578c3dd575e05177f2f46c0711ad836f59c6daadb67fa9",
+      "unchanged": true
+    },
+    {
+      "component": "adaptive-resource-policy",
+      "sha256": "6a7b0501894c30f4316cbe3a20fc34b1f8dce9b1f7c1a85427aa8a6485a6a9a7",
+      "unchanged": true
+    },
+    {
+      "component": "ubuntu-HEARTBEAT",
+      "sha256": "20163845df31940bded6c603e1f17a84972c6c70c2c3e584773b50c5a06b0a6e",
+      "unchanged": true
+    },
+    {
+      "component": "windows-HEARTBEAT",
+      "sha256": "20163845df31940bded6c603e1f17a84972c6c70c2c3e584773b50c5a06b0a6e",
+      "unchanged": true
+    }
+  ],
+  "services": {
+    "execution-kiosk-model.service": {
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "execution-kiosk-openclaw.service": {
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "execution-kiosk-wishes-model.service": {
+      "ActiveState": "active",
+      "SubState": "running"
+    }
+  },
+  "original_audit_sha256": "570750073d5ddec743a63e3f9be7c5475d62f518bfcd3a5a83f5eff627b59acf",
+  "scope": "Dated pre-final-control audit; retained unknown work and temporary queued counts remain explicit. Raw configuration and paths are excluded."
+}
