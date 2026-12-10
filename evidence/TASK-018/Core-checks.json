@@ -1,0 +1,335 @@
+{
+  "four": {
+    "application_status": "not_applied_to_a_device",
+    "assumptions": [
+      "Fixed synthetic two-patch objective, domain [0,1], valid Lipschitz bound 1.",
+      "No display measurements, hardware control, learned weights or external services."
+    ],
+    "best_error": "3/20",
+    "best_gain": "1/2",
+    "calculation_id": "synthetic-brightness-piyavskii-shubert-v1",
+    "certified_gap": "3/40",
+    "checkpoint_body_sha256": "dd9d6040d59e8d21a27ecf38ee1b9e389a07b63fb49a59ba195e35130b3fa9da",
+    "checkpoint_state": {
+      "body": {
+        "calculation_id": "synthetic-brightness-piyavskii-shubert-v1",
+        "evaluated": [
+          {
+            "error": "1/2",
+            "gain": "0/1"
+          },
+          {
+            "error": "1/2",
+            "gain": "1/1"
+          },
+          {
+            "error": "3/20",
+            "gain": "1/2"
+          },
+          {
+            "error": "3/16",
+            "gain": "17/40"
+          }
+        ],
+        "evaluation_count": 4,
+        "input": {
+          "brightnesses": [
+            "1/2",
+            "1/1"
+          ],
+          "domain": [
+            "0/1",
+            "1/1"
+          ],
+          "lipschitz": "1/1",
+          "objective": "maximum_absolute_error",
+          "targets": [
+            "2/5",
+            "1/2"
+          ],
+          "tie_break": "smallest_next_gain"
+        },
+        "input_sha256": "54703a21a680bf2fbd286f903453e6a55a582c4c23bd8c932ee58e9f63385de8",
+        "job_key": "brightness-demo",
+        "revision": 4,
+        "version": 1
+      },
+      "sha256": "dd9d6040d59e8d21a27ecf38ee1b9e389a07b63fb49a59ba195e35130b3fa9da"
+    },
+    "evaluated": [
+      {
+        "error": "1/2",
+        "gain": "0/1"
+      },
+      {
+        "error": "1/2",
+        "gain": "1/1"
+      },
+      {
+        "error": "3/20",
+        "gain": "1/2"
+      },
+      {
+        "error": "3/16",
+        "gain": "17/40"
+      }
+    ],
+    "evaluation_count": 4,
+    "independent_check": {
+      "all_affine_slopes_at_most_lipschitz": true,
+      "bound_contains_optimum": true,
+      "candidate_count": 6,
+      "error": "1/10",
+      "gain": "3/5",
+      "method": "exact_affine_envelope_intersections"
+    },
+    "job_key": "brightness-demo",
+    "lower_bound": "3/40",
+    "new_evaluations": 1,
+    "observation_count": 0,
+    "revision": 4,
+    "scope": "synthetic_cpu_demonstration",
+    "status": "computed",
+    "stop_reason": "total_evaluation_budget",
+    "strict_best_error_improvement_this_call": false,
+    "strict_gap_improvement_this_call": false
+  },
+  "gap_ratio": "64/1",
+  "known_limitations": [
+    "Synthetic only; no actual display measurement or application.",
+    "Exact checkpoint integrity is not sender authentication.",
+    "Finite total and per-slice budgets.",
+    "Power-loss and hardware durability are not guaranteed."
+  ],
+  "nine_resumed": {
+    "application_status": "not_applied_to_a_device",
+    "assumptions": [
+      "Fixed synthetic two-patch objective, domain [0,1], valid Lipschitz bound 1.",
+      "No display measurements, hardware control, learned weights or external services."
+    ],
+    "best_error": "129/1280",
+    "best_gain": "383/640",
+    "calculation_id": "synthetic-brightness-piyavskii-shubert-v1",
+    "certified_gap": "3/2560",
+    "checkpoint_body_sha256": "dad31daf08d20e8dc4a068d6769d534968fa2ae353a2cd1c4449be73c5a89416",
+    "checkpoint_state": {
+      "body": {
+        "calculation_id": "synthetic-brightness-piyavskii-shubert-v1",
+        "evaluated": [
+          {
+            "error": "1/2",
+            "gain": "0/1"
+          },
+          {
+            "error": "1/2",
+            "gain": "1/1"
+          },
+          {
+            "error": "3/20",
+            "gain": "1/2"
+          },
+          {
+            "error": "3/16",
+            "gain": "17/40"
+          },
+          {
+            "error": "9/80",
+            "gain": "23/40"
+          },
+          {
+            "error": "39/320",
+            "gain": "89/160"
+          },
+          {
+            "error": "33/320",
+            "gain": "19/32"
+          },
+          {
+            "error": "27/256",
+            "gain": "377/640"
+          },
+          {
+            "error": "129/1280",
+            "gain": "383/640"
+          }
+        ],
+        "evaluation_count": 9,
+        "input": {
+          "brightnesses": [
+            "1/2",
+            "1/1"
+          ],
+          "domain": [
+            "0/1",
+            "1/1"
+          ],
+          "lipschitz": "1/1",
+          "objective": "maximum_absolute_error",
+          "targets": [
+            "2/5",
+            "1/2"
+          ],
+          "tie_break": "smallest_next_gain"
+        },
+        "input_sha256": "54703a21a680bf2fbd286f903453e6a55a582c4c23bd8c932ee58e9f63385de8",
+        "job_key": "brightness-demo",
+        "revision": 9,
+        "version": 1
+      },
+      "sha256": "dad31daf08d20e8dc4a068d6769d534968fa2ae353a2cd1c4449be73c5a89416"
+    },
+    "evaluated": [
+      {
+        "error": "1/2",
+        "gain": "0/1"
+      },
+      {
+        "error": "1/2",
+        "gain": "1/1"
+      },
+      {
+        "error": "3/20",
+        "gain": "1/2"
+      },
+      {
+        "error": "3/16",
+        "gain": "17/40"
+      },
+      {
+        "error": "9/80",
+        "gain": "23/40"
+      },
+      {
+        "error": "39/320",
+        "gain": "89/160"
+      },
+      {
+        "error": "33/320",
+        "gain": "19/32"
+      },
+      {
+        "error": "27/256",
+        "gain": "377/640"
+      },
+      {
+        "error": "129/1280",
+        "gain": "383/640"
+      }
+    ],
+    "evaluation_count": 9,
+    "independent_check": {
+      "all_affine_slopes_at_most_lipschitz": true,
+      "bound_contains_optimum": true,
+      "candidate_count": 6,
+      "error": "1/10",
+      "gain": "3/5",
+      "method": "exact_affine_envelope_intersections"
+    },
+    "job_key": "brightness-demo",
+    "lower_bound": "51/512",
+    "new_evaluations": 6,
+    "observation_count": 0,
+    "revision": 9,
+    "scope": "synthetic_cpu_demonstration",
+    "status": "computed",
+    "stop_reason": "total_evaluation_budget",
+    "strict_best_error_improvement_this_call": true,
+    "strict_gap_improvement_this_call": true
+  },
+  "recorded_utc": "2026-12-10T17:59:05.827571+00:00",
+  "resume_equals_uninterrupted": true,
+  "three": {
+    "application_status": "not_applied_to_a_device",
+    "assumptions": [
+      "Fixed synthetic two-patch objective, domain [0,1], valid Lipschitz bound 1.",
+      "No display measurements, hardware control, learned weights or external services."
+    ],
+    "best_error": "3/20",
+    "best_gain": "1/2",
+    "calculation_id": "synthetic-brightness-piyavskii-shubert-v1",
+    "certified_gap": "3/40",
+    "checkpoint_body_sha256": "679e9751fe5da7252e1838273d1cd75a7e102a11a505a93f880f0a7e1e94d949",
+    "checkpoint_state": {
+      "body": {
+        "calculation_id": "synthetic-brightness-piyavskii-shubert-v1",
+        "evaluated": [
+          {
+            "error": "1/2",
+            "gain": "0/1"
+          },
+          {
+            "error": "1/2",
+            "gain": "1/1"
+          },
+          {
+            "error": "3/20",
+            "gain": "1/2"
+          }
+        ],
+        "evaluation_count": 3,
+        "input": {
+          "brightnesses": [
+            "1/2",
+            "1/1"
+          ],
+          "domain": [
+            "0/1",
+            "1/1"
+          ],
+          "lipschitz": "1/1",
+          "objective": "maximum_absolute_error",
+          "targets": [
+            "2/5",
+            "1/2"
+          ],
+          "tie_break": "smallest_next_gain"
+        },
+        "input_sha256": "54703a21a680bf2fbd286f903453e6a55a582c4c23bd8c932ee58e9f63385de8",
+        "job_key": "brightness-demo",
+        "revision": 3,
+        "version": 1
+      },
+      "sha256": "679e9751fe5da7252e1838273d1cd75a7e102a11a505a93f880f0a7e1e94d949"
+    },
+    "evaluated": [
+      {
+        "error": "1/2",
+        "gain": "0/1"
+      },
+      {
+        "error": "1/2",
+        "gain": "1/1"
+      },
+      {
+        "error": "3/20",
+        "gain": "1/2"
+      }
+    ],
+    "evaluation_count": 3,
+    "independent_check": {
+      "all_affine_slopes_at_most_lipschitz": true,
+      "bound_contains_optimum": true,
+      "candidate_count": 6,
+      "error": "1/10",
+      "gain": "3/5",
+      "method": "exact_affine_envelope_intersections"
+    },
+    "job_key": "brightness-demo",
+    "lower_bound": "3/40",
+    "new_evaluations": 3,
+    "observation_count": 0,
+    "revision": 3,
+    "scope": "synthetic_cpu_demonstration",
+    "status": "computed",
+    "stop_reason": "total_evaluation_budget",
+    "strict_best_error_improvement_this_call": true,
+    "strict_gap_improvement_this_call": true
+  },
+  "unit_tests": {
+    "command": "python -m unittest -v test_anytime_core.py",
+    "count": 29,
+    "failed": 0,
+    "passed": 29,
+    "record_basis": "Actual preceding local unittest run; output reported 29 tests, OK."
+  }
+}

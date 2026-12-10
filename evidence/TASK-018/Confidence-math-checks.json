@@ -1,0 +1,529 @@
+{
+  "status": "passed",
+  "module_sha256": "0db2357d40fabbc8d5c8f83fc4ade0ea2c6bdf3bee6330e170f26b55d6dd3777",
+  "checks": {
+    "independent_polynomial_integral_identities": 325,
+    "exact_martingale_recursion_checks": 234,
+    "conservative_grid_membership_checks": 17820,
+    "exhaustive_path_coverage": {
+      "horizon": 10,
+      "paths_per_setting": 1024,
+      "settings": 66,
+      "all_passed": true
+    },
+    "public_confidence_result_running_intersections": 64,
+    "maximum_sample_boundary_cases": 2,
+    "corrected_bisection_counter_and_resume_cases": 6
+  },
+  "coverage_values": [
+    {
+      "alpha": "1/20",
+      "bits": 4,
+      "p": "0",
+      "miss_probability": "0"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 4,
+      "p": "1/10",
+      "miss_probability": "34645201/2500000000"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 4,
+      "p": "1/5",
+      "miss_probability": "9317/1953125"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 4,
+      "p": "3/10",
+      "miss_probability": "53599401/5000000000"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 4,
+      "p": "2/5",
+      "miss_probability": "49216/9765625"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 4,
+      "p": "1/2",
+      "miss_probability": "1/512"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 4,
+      "p": "3/5",
+      "miss_probability": "49216/9765625"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 4,
+      "p": "7/10",
+      "miss_probability": "53599401/5000000000"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 4,
+      "p": "4/5",
+      "miss_probability": "9317/1953125"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 4,
+      "p": "9/10",
+      "miss_probability": "34645201/2500000000"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 4,
+      "p": "1",
+      "miss_probability": "0"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 10,
+      "p": "0",
+      "miss_probability": "0"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 10,
+      "p": "1/10",
+      "miss_probability": "182690407/10000000000"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 10,
+      "p": "1/5",
+      "miss_probability": "28517/1953125"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 10,
+      "p": "3/10",
+      "miss_probability": "6035067/500000000"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 10,
+      "p": "2/5",
+      "miss_probability": "12608/1953125"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 10,
+      "p": "1/2",
+      "miss_probability": "1/128"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 10,
+      "p": "3/5",
+      "miss_probability": "12608/1953125"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 10,
+      "p": "7/10",
+      "miss_probability": "6035067/500000000"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 10,
+      "p": "4/5",
+      "miss_probability": "28517/1953125"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 10,
+      "p": "9/10",
+      "miss_probability": "182690407/10000000000"
+    },
+    {
+      "alpha": "1/20",
+      "bits": 10,
+      "p": "1",
+      "miss_probability": "0"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 4,
+      "p": "0",
+      "miss_probability": "0"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 4,
+      "p": "1/10",
+      "miss_probability": "3809179/100000000"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 4,
+      "p": "1/5",
+      "miss_probability": "128357/1953125"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 4,
+      "p": "3/10",
+      "miss_probability": "396151263/10000000000"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 4,
+      "p": "2/5",
+      "miss_probability": "88883/1953125"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 4,
+      "p": "1/2",
+      "miss_probability": "15/512"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 4,
+      "p": "3/5",
+      "miss_probability": "88883/1953125"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 4,
+      "p": "7/10",
+      "miss_probability": "396151263/10000000000"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 4,
+      "p": "4/5",
+      "miss_probability": "128357/1953125"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 4,
+      "p": "9/10",
+      "miss_probability": "3809179/100000000"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 4,
+      "p": "1",
+      "miss_probability": "0"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 10,
+      "p": "0",
+      "miss_probability": "0"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 10,
+      "p": "1/10",
+      "miss_probability": "467542783/10000000000"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 10,
+      "p": "1/5",
+      "miss_probability": "128357/1953125"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 10,
+      "p": "3/10",
+      "miss_probability": "500004117/10000000000"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 10,
+      "p": "2/5",
+      "miss_probability": "551497/9765625"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 10,
+      "p": "1/2",
+      "miss_probability": "21/256"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 10,
+      "p": "3/5",
+      "miss_probability": "551497/9765625"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 10,
+      "p": "7/10",
+      "miss_probability": "500004117/10000000000"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 10,
+      "p": "4/5",
+      "miss_probability": "128357/1953125"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 10,
+      "p": "9/10",
+      "miss_probability": "467542783/10000000000"
+    },
+    {
+      "alpha": "1/5",
+      "bits": 10,
+      "p": "1",
+      "miss_probability": "0"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 4,
+      "p": "0",
+      "miss_probability": "0"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 4,
+      "p": "1/10",
+      "miss_probability": "74315759/500000000"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 4,
+      "p": "1/5",
+      "miss_probability": "1303289/9765625"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 4,
+      "p": "3/10",
+      "miss_probability": "14958981/100000000"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 4,
+      "p": "2/5",
+      "miss_probability": "57337/390625"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 4,
+      "p": "1/2",
+      "miss_probability": "13/128"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 4,
+      "p": "3/5",
+      "miss_probability": "57337/390625"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 4,
+      "p": "7/10",
+      "miss_probability": "14958981/100000000"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 4,
+      "p": "4/5",
+      "miss_probability": "1303289/9765625"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 4,
+      "p": "9/10",
+      "miss_probability": "74315759/500000000"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 4,
+      "p": "1",
+      "miss_probability": "0"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 10,
+      "p": "0",
+      "miss_probability": "0"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 10,
+      "p": "1/10",
+      "miss_probability": "6519217/40000000"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 10,
+      "p": "1/5",
+      "miss_probability": "2523897/9765625"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 10,
+      "p": "3/10",
+      "miss_probability": "258773561/1250000000"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 10,
+      "p": "2/5",
+      "miss_probability": "604637/1953125"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 10,
+      "p": "1/2",
+      "miss_probability": "57/256"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 10,
+      "p": "3/5",
+      "miss_probability": "604637/1953125"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 10,
+      "p": "7/10",
+      "miss_probability": "258773561/1250000000"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 10,
+      "p": "4/5",
+      "miss_probability": "2523897/9765625"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 10,
+      "p": "9/10",
+      "miss_probability": "6519217/40000000"
+    },
+    {
+      "alpha": "1/2",
+      "bits": 10,
+      "p": "1",
+      "miss_probability": "0"
+    }
+  ],
+  "bisection_counter_observations": [
+    {
+      "radicand": "0",
+      "bound_verified": true,
+      "result": {
+        "method": "exact_bisection_for_nonnegative_square_root",
+        "checkpoint": {
+          "schema": "anytime-sqrt/v1",
+          "radicand": "0",
+          "iterations": 0,
+          "lower": "0/1",
+          "upper": "0/1"
+        },
+        "lower": "0/1",
+        "upper": "0/1",
+        "width": "0/1",
+        "midpoint": "0/1",
+        "requested_total_iteration_budget": 128,
+        "completed_iterations": 0,
+        "new_iterations": 0,
+        "validation_reconstruction_iterations": 0,
+        "validation_reconstruction_work_is_not_new_evidence": true,
+        "exact_root_found": true,
+        "bound_contains_root": true,
+        "independent_method": "exact endpoint squaring and nonnegative-root ordering",
+        "observed_device_application": false
+      }
+    },
+    {
+      "radicand": "1",
+      "bound_verified": true,
+      "result": {
+        "method": "exact_bisection_for_nonnegative_square_root",
+        "checkpoint": {
+          "schema": "anytime-sqrt/v1",
+          "radicand": "1",
+          "iterations": 0,
+          "lower": "1/1",
+          "upper": "1/1"
+        },
+        "lower": "1/1",
+        "upper": "1/1",
+        "width": "0/1",
+        "midpoint": "1/1",
+        "requested_total_iteration_budget": 128,
+        "completed_iterations": 0,
+        "new_iterations": 0,
+        "validation_reconstruction_iterations": 0,
+        "validation_reconstruction_work_is_not_new_evidence": true,
+        "exact_root_found": true,
+        "bound_contains_root": true,
+        "independent_method": "exact endpoint squaring and nonnegative-root ordering",
+        "observed_device_application": false
+      }
+    },
+    {
+      "radicand": "4",
+      "bound_verified": true,
+      "result": {
+        "method": "exact_bisection_for_nonnegative_square_root",
+        "checkpoint": {
+          "schema": "anytime-sqrt/v1",
+          "radicand": "4",
+          "iterations": 1,
+          "lower": "2/1",
+          "upper": "2/1"
+        },
+        "lower": "2/1",
+        "upper": "2/1",
+        "width": "0/1",
+        "midpoint": "2/1",
+        "requested_total_iteration_budget": 128,
+        "completed_iterations": 1,
+        "new_iterations": 1,
+        "validation_reconstruction_iterations": 0,
+        "validation_reconstruction_work_is_not_new_evidence": true,
+        "exact_root_found": true,
+        "bound_contains_root": true,
+        "independent_method": "exact endpoint squaring and nonnegative-root ordering",
+        "observed_device_application": false
+      }
+    },
+    {
+      "radicand": "2",
+      "bound_verified": true,
+      "result": {
+        "method": "exact_bisection_for_nonnegative_square_root",
+        "checkpoint": {
+          "schema": "anytime-sqrt/v1",
+          "radicand": "2",
+          "iterations": 128,
+          "lower": "240615969168004511545033772477625056927/170141183460469231731687303715884105728",
+          "upper": "7519249036500140985782305389925783029/5316911983139663491615228241121378304"
+        },
+        "lower": "240615969168004511545033772477625056927/170141183460469231731687303715884105728",
+        "upper": "7519249036500140985782305389925783029/5316911983139663491615228241121378304",
+        "width": "1/170141183460469231731687303715884105728",
+        "midpoint": "481231938336009023090067544955250113855/340282366920938463463374607431768211456",
+        "requested_total_iteration_budget": 128,
+        "completed_iterations": 128,
+        "new_iterations": 128,
+        "validation_reconstruction_iterations": 0,
+        "validation_reconstruction_work_is_not_new_evidence": true,
+        "exact_root_found": false,
+        "bound_contains_root": true,
+        "independent_method": "exact endpoint squaring and nonnegative-root ordering",
+        "observed_device_application": false
+      }
+    }
+  ],
+  "source": "https://arxiv.org/pdf/2002.03658 Example 3; uniform Beta(1,1) mixture.",
+  "scope": "Finite exact regression evidence and algebraic review. Not a proof of coverage for every parameter/horizon, not real-trial independence or physical application.",
+  "mathematical_argument": "For fixed iid Bernoulli p in (0,1), the integrated likelihood ratio is a nonnegative mean-one martingale. Ville bounds ever crossing 1/alpha. Outward intervals include the exact acceptance set, and their running intersection retains coverage. At p=0 or1 the sole positive-probability path always retains that endpoint."
+}

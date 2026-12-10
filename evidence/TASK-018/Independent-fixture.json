@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "method": "Independent exact affine-envelope candidate enumeration; no PS solver import.",
+  "candidate_count": 6,
+  "candidates": [
+    {
+      "gain": "0",
+      "error": "1/2"
+    },
+    {
+      "gain": "1/5",
+      "error": "3/10"
+    },
+    {
+      "gain": "1/2",
+      "error": "3/20"
+    },
+    {
+      "gain": "3/5",
+      "error": "1/10"
+    },
+    {
+      "gain": "4/5",
+      "error": "3/10"
+    },
+    {
+      "gain": "1",
+      "error": "1/2"
+    }
+  ],
+  "optimum_gain": "3/5",
+  "optimum_error": "1/10",
+  "rows": [
+    {
+      "evaluations": 3,
+      "gain": "1/2",
+      "upper": "3/20",
+      "lower": "3/40",
+      "gap": "3/40"
+    },
+    {
+      "evaluations": 9,
+      "gain": "383/640",
+      "upper": "129/1280",
+      "lower": "51/512",
+      "gap": "3/2560"
+    }
+  ],
+  "gap_ratio": 64,
+  "scope": "Confirms the mathematical optimum and supplied checkpoint arithmetic; does not itself reproduce PS evaluations or verify display calibration.",
+  "script_sha256": "1bc61c23541d7f47e797d10a47d68c2ee224c5b33f5ddbcc4006d2362d43070f"
+}

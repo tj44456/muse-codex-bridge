@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "assertions": 62,
+  "registered_tools": 19,
+  "fixed_fixture_child_calls": 21,
+  "normal_route_checks": [
+    {
+      "route": "OpenClaw registered execution_kiosk_science",
+      "fixture": 0,
+      "operation": "anytime_brightness",
+      "status": "passed",
+      "live_model_used": false,
+      "live_gateway_used": false,
+      "production_authority_used": false
+    },
+    {
+      "route": "OpenClaw registered execution_kiosk_science",
+      "fixture": 1,
+      "operation": "anytime_brightness",
+      "status": "passed",
+      "live_model_used": false,
+      "live_gateway_used": false,
+      "production_authority_used": false
+    },
+    {
+      "route": "OpenClaw registered execution_kiosk_science",
+      "fixture": 2,
+      "operation": "anytime_bisection",
+      "status": "passed",
+      "live_model_used": false,
+      "live_gateway_used": false,
+      "production_authority_used": false
+    },
+    {
+      "route": "OpenClaw registered execution_kiosk_science",
+      "fixture": 3,
+      "operation": "bernoulli_confidence_sequence",
+      "status": "passed",
+      "live_model_used": false,
+      "live_gateway_used": false,
+      "production_authority_used": false
+    }
+  ],
+  "legacy_example_count": 14,
+  "live_models_tested": false,
+  "live_gateway_tested": false,
+  "production_state_changed": false,
+  "limits": "Actual JavaScript plugin registration, validation and reply checks; execFile injected to a disposable local computation handler. Not production authorization or model selection."
+}
