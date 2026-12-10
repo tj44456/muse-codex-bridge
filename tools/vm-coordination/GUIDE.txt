@@ -1,0 +1,113 @@
+ASSISTANT VM AND MODEL RESOURCE UPDATE
+10 December 2026, TYSBOX
+
+WHAT THIS UPDATE APPLIES TO
+This is the setup you identified as the one with the high RAM-ceiling controls:
+Assistant Viewer's shared resource policy and its existing Ubuntu-backed local
+assistant routes. The saved ceiling remains exactly 637,050,000,000 MiB, revision
+10, with automatic portable sizing enabled, 8,192 MiB reserve and four owner CPU
+threads. No VM was resized or replaced. Merlin's separate browser VM is unchanged.
+
+The same existing standing local coordination permission and resource controls
+cover both OpenClaw and Omega, their six response engines, and default/male/female
+learning-memory choices: 36 selections. The two existing local Open WebUI choices
+remain qwen3-4b-instruct-2507 and ai-training-helper-local. Future or other models
+need a supported concrete adapter and verified capability information; merely
+adding a model name is not a working integration.
+
+USE IT
+Open the existing Mutual Assistant Coordination desktop shortcut and choose
+"VM and model resources". It shows a fresh, read-only resource overview. It does
+not submit a task or change a permission. Existing task preparation and submission
+continue through the same desk, CLI and Python interfaces.
+
+For a complete machine-readable report:
+C:\Python314\python.exe -B F:\logic-theorist\execution-kiosk-agents\mutual-coordination-20261210\exchange_cli.py resources
+
+The automatic worker and actual runtimes already recheck their shared resource
+policy before work. They do not depend on you opening this view. The view is a
+preview, not a memory reservation or a command to start training. Existing Pause,
+Stop, unknown-work and duplicate protections remain in force. No additional
+routine local approval is introduced by this update.
+
+CONFIGURED CEILING VERSUS REAL CAPACITY
+The saved ceiling is a maximum permitted setting, not installed memory. At the
+recorded live check, Windows had about 65,175 MiB total RAM and Ubuntu's WSL2 guest
+had about 31,917 MiB total. Available memory changes as applications run. Current
+memory allowances are rounded down and constrained by the owner ceiling, measured
+available memory minus the reserve, and the measured total minus the reserve.
+The stored large integer remains exact; it is not converted into a floating-point
+allocation request. It can permit larger allowances on suitable future hardware,
+but model architectures, loaded contexts, OS limits and actual runtime checks
+continue to apply.
+
+WHAT RUNS WHERE
+Qwen inference for local_ai and math_first is served by Windows LM Studio. Its
+loaded context was 32,768 tokens at this check. Ubuntu performs the corresponding
+agent/tool work and supported typed calculations. Gemma and the compact learner
+or solver stages use the Ubuntu route. The overview therefore does not wrongly
+apply Ubuntu RAM as though Qwen inference ran there. Guest work previews combine
+host and guest headroom; host Qwen inference retains its host-side plan.
+
+The low-memory Gemma, Gemma abliterated, brain_learning and symbolic_math choices
+are preserved. Male/female/default are learning-memory banks, not independent
+physical machines or biological brains. Selecting each does not allocate the
+full reported allowance simultaneously.
+
+TRAINING
+The overview maps local_ai/math_first to the existing shared Qwen chat training,
+symbolic_math to support training, brain_learning to brain training, both Gemma
+choices to their existing training paths, and includes the neural-tracks preview.
+The Open WebUI profiles reference the shared local base model; they do not each
+become independently trained provider models.
+
+Training steps and rows are finite work allowances. Training-sequence tokens are
+shown where a language-model training sequence applies. Selector/compact-learner
+fields are marked inapplicable instead of being advertised as language-model
+context. Qwen training still needs a separate fresh GPU-memory check and its
+normal data/deadline/evaluation controls. RAM preview success does not establish
+GPU readiness or successful training. No training or model inference was started
+by this update, and no weights were changed.
+
+TELEMETRY AND DESKTOP SEPARATION
+On demand the view reads Windows memory, fixed local model metadata, and Ubuntu
+memory/CPU telemetry. It first checks that ExecutionKiosk-Ubuntu is already in
+the running list. It sends only fixed read-only commands and rejects malformed,
+oversized or stale observations. A stopped/missing guest is reported unavailable.
+The running check and guest probe are not atomic: a concurrent shutdown can cause
+WSL to start the guest again during the probe. There is no explicit start/restart
+control here. No mouse, keyboard, clipboard or browser automation is performed.
+Shared hardware can still contend with movies and games.
+
+WHAT REMAINS INCOMPLETE
+The prior mutual desk can call existing local assistant routes, but the normal
+model tool catalogs still cannot submit back into the new board. That separate
+authenticated model-tool integration remains open. Direct Dot/Muse/Merlin
+connections are not installed by this resource update. Their hosted model RAM,
+tokens, weights and training are not controlled by a browser VM's local ceiling.
+Provider sign-in and approval requirements remain those of the actual service.
+This resource view does not claim full autonomous cross-assistant cooperation.
+
+VERIFICATION
+35 focused automated tests passed. A real installed CLI invocation read the host,
+already-running Ubuntu and local model capabilities successfully. All 38 current
+selections and six inference/six training resource paths were represented. Budget
+comparisons were checked independently. This was not a fresh inference or training
+run through every model. The earlier calculator evidence remains a separate batch.
+Five Lean integer-bound theorems were accepted using the standard propext axiom;
+Logic Theorist accepted conditional implication composition. Exact checked proof
+and assumptions are saved in Formal-checks.json and VMResourceBounds.lean. These
+are not whole-program, empirical hardware or perpetual-safety proofs.
+
+PRESERVATION AND ROLLBACK
+Only two mutual desk entry-point files changed and a fixed resource-view loader
+was added, together with this new helper directory. Existing resource policy,
+board permissions/receipts, queue behavior, model code, weights and wish sources
+were not altered. No gateway restart, VM migration or service reload was needed.
+The new view appears the next time the desk is opened; existing workers continue.
+
+The backup and installation journal are in:
+F:\logic-theorist\maintenance\vm-coordination-20261210
+rollback_desk_view.py restores only the two recorded prior desk files if the
+installed hashes still match. It leaves records and helper files intact. It never
+clears jobs, changes permission settings or changes a model.

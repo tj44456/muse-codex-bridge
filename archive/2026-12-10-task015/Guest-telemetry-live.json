@@ -1,0 +1,15 @@
+{
+  "caveat": "Running-state observation and telemetry are not transactional. Concurrent shutdown may allow WSL to start the guest during the probe; no explicit start or restart is requested.",
+  "distribution": "ExecutionKiosk-Ubuntu",
+  "explicit_start_requested": false,
+  "reason": "Read-only guest memory and logical CPU sample",
+  "running_observed": true,
+  "snapshot": {
+    "available_mib": 30638,
+    "logical_cpus": 8,
+    "sampled_at": 1796908991.5334346,
+    "source": "linux_proc_meminfo",
+    "total_mib": 31917
+  },
+  "status": "observed"
+}

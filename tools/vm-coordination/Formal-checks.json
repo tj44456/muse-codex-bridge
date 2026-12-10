@@ -1,0 +1,27 @@
+{
+  "scope": "Abstract integer budget bounds and conditional implication composition only. Assumes measured inputs and enforcement are correct; does not prove hardware readings, the entire runtime, or safety forever.",
+  "lean": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"accepted\",\n  \"exit_code\": 0,\n  \"diagnostics\": [\n    {\n      \"caption\": \"\",\n      \"data\": \"'VMResourceBounds.below_ceiling' depends on axioms: [propext]\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 12\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 12\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'VMResourceBounds.below_host' depends on axioms: [propext]\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 13\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 13\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'VMResourceBounds.below_guest' depends on axioms: [propext]\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 14\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 14\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'VMResourceBounds.larger_ceiling_does_not_create_capacity' depends on axioms: [propext]\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 15\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 15\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'VMResourceBounds.guest_floor_rounding' depends on axioms: [propext]\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 16\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 16\n      },\n      \"severity\": \"information\"\n    }\n  ],\n  \"other_output\": \"\",\n  \"requested_axiom_audits\": [\n    \"VMResourceBounds.below_ceiling\",\n    \"VMResourceBounds.below_host\",\n    \"VMResourceBounds.below_guest\",\n    \"VMResourceBounds.larger_ceiling_does_not_create_capacity\",\n    \"VMResourceBounds.guest_floor_rounding\"\n  ],\n  \"output_truncated\": false,\n  \"note\": \"Acceptance is relative to declared/imported axioms. Inspect #print axioms results for each theorem; sorryAx is an unfinished proof. No requested audit means no axiom audit.\"\n}"
+      }
+    ],
+    "isError": false
+  },
+  "logic_theorist": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"formula\": \"( ( p -> q ) -> ( ( q -> r ) -> ( p -> r ) ) )\",\n  \"axioms\": \"Only the five axioms in pm-axioms.txt\",\n  \"status\": \"proven\",\n  \"checked_proof\": \"Proven: ( ( p -> q ) -> ( ( q -> r ) -> ( p -> r ) ) )\\nProof:\\n     detachment using axiom or theorem ( ( A \\\\/ ( B \\\\/ C ) ) -> ( B \\\\/ ( A \\\\/ C ) ) )\\n     substitution using axiom or theorem ( ( B -> C ) -> ( ( A \\\\/ B ) -> ( A \\\\/ C ) ) )\\nResult: 1 problems 1 proven 0 not proven\",\n  \"search_statistics\": \"Work done 2 instructions executed 9959\",\n  \"note\": \"Failure to find a proof does not establish falsity.\"\n}"
+      }
+    ],
+    "isError": false
+  },
+  "logical_interpretation": {
+    "p": "A job was admitted through the current route",
+    "q": "The actual executor enforced its finite resource constraints",
+    "r": "Its resource allowance stayed inside those constraints",
+    "assumptions": "The two implications are premises to be established by runtime tests, not facts proved by propositional syntax."
+  }
+}

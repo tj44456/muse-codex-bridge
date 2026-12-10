@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "scope": "Additive read-only resource overview for the existing high-ceiling assistant setup.",
+  "observed_test_batches": [
+    {"name": "Resource, telemetry, view and CLI/UI integration", "passed": 35, "failed": 0, "evidence": "Focused-tests.json and Focused-tests.log"},
+    {"name": "Disposable rollback preservation and changed-file rejection", "passed": 3, "failed": 0, "seconds": 0.099},
+    {"name": "Installed busy Pause regression", "passed": 1, "failed": 0, "seconds": 0.006}
+  ],
+  "total_passed": 39,
+  "actual_read_only_checks": ["Installed CLI resources command", "Current shared policy", "Host memory/CPU snapshot", "Already-running Ubuntu memory/CPU sample", "Fixed local model capability metadata", "Mutual worker last task result 0 after installation", "Existing board policy and five receipts unchanged"],
+  "not_performed": ["New model inference", "New model training", "VM resizing", "Gateway restart", "New authenticated model-to-board connector", "Paid provider requests", "Private source uploads"],
+  "formal": "Five Lean integer-bound theorems accepted using standard propext; Logic Theorist conditional implication composition proven. Exact proofs and scope are retained separately.",
+  "status_terms": "Available means resource preview observations are available. It does not mean training is admitted, memory is reserved, model cooperation is complete or a physical wish is achieved."
+}
