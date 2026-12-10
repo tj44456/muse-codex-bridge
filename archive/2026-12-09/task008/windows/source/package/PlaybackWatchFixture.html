@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Ty playback watch owned fixture</title>
+<p>Local diagnostic fixture. Synthetic events do not test a DRM license.</p>
+<video muted playsinline preload="none" id="TY_PRIVATE_WATCH_SENTINEL"></video>
+<script>
+window.tyScheduleWatchFixture=function(){
+  const v=document.querySelector('video');
+  let attempts=0;
+  const awaitObserver=setInterval(()=>{
+    if(++attempts>100){clearInterval(awaitObserver);return;}
+    if(!window.__tyPlaybackWatch||!window.__tyPlaybackWatch.report().running)return;
+    clearInterval(awaitObserver);
+    setTimeout(()=>{v.dispatchEvent(new Event('encrypted'));v.dispatchEvent(new Event('waitingforkey'));},300);
+    setTimeout(()=>v.dispatchEvent(new Event('stalled')),600);
+  },100);
+  addEventListener('pagehide',()=>clearInterval(awaitObserver),{once:true});
+  return true;
+};
+</script>

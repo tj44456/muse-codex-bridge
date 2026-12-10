@@ -1,0 +1,61 @@
+TY UWP BROWSER 2.23 - CURRENT TEST RESULTS
+9 December 2026 (America/Anchorage)
+
+Installed 2.23.0.0 for the existing Windows user, Status Ok. All 44 installed
+payload files exactly match the verified MSIX/build receipt. Executable SHA256:
+dc510b09df64b8759cee707c9fe501b29bd7fe85bec17783fccd25e0a023b819
+
+Completed checks
+- Guarded optimized build passed: 24 C++ regression executables and 20 new
+  passive-watch JavaScript lifecycle/privacy checks. No timeout/cancellation;
+  temporary build power requests and handles were released.
+- 11 isolated Edge checks passed, including actual owned SDR video time
+  and decoded-frame progress while observing, explicit Stop, expiry, navigation
+  and no private IDs/URLs in reports. This used software rendering and no
+  commercial account or external page requests. Key-wait event was synthetic.
+- 8 installed-app checks passed through --playback-watch-check on the
+  actual 2.23 executable: native collection, exact synthetic event timeline,
+  bounded completion, privacy marker omission and stale-document rejection.
+- 13 existing installed browser-tools checks passed: isolated cache repair,
+  retained synthetic cookie/storage markers, other-origin preservation, fresh
+  navigation, stale-page rejection and owned PDF header. No real site cache
+  or sign-in was cleared by these tests.
+- Five retained JS suites passed: playback probe, DRM probe, web playback,
+  shared-media controls and shared-media page behavior.
+- Reuse of existing evidence is refused before app activation; sentinel kept.
+  The release verifier refuses Python -O before it can bypass assertions.
+- Package identity, previous app payload, browser profile and default-browser
+  settings were preserved. No encrypted vault existed on this installed profile
+  before or after; no credentials were read. Retained profile files do not prove
+  a particular service's sign-in still works.
+
+Corrections made during verification
+The first candidate's release receipt was correctly refused after a test-harness
+source correction during compilation. A full fresh build then passed. Review
+also corrected synthetic event timing and assertions that could otherwise match
+explanatory text. No rejected candidate was installed. An initial direct test
+script invocation hit the local execution policy; verified scripts were invoked
+with process-only execution policy. System policy was not changed.
+
+Installed changes
+Watch playback / Stop watch add a passive two-minute observation with bounded
+video slots and event count, native schema validation, and partial-result retention.
+Existing short checks, media paths, resource controls and recovery tools remain.
+No Windows update/reboot, framework install, driver/codec/CDM replacement,
+account change, default-browser change or paid service request was performed.
+The installer closed only Ty's verified app process and reopened it for checks;
+regular Edge was not closed. Prior version and verified payload backups remain.
+
+Unverified / still open
+Commercial Hulu/Prime playback after this update, their exact earlier failure
+causes, and HDR at the physical display remain unverified. The owner was invited
+to use the new watch on the same included Hulu movie. Test clips, synthetic DRM
+events, attached CDM flags and an HDR desktop are not proof of intended-title
+licensed playback or original HDR. No universal or forever-safety claim is made.
+Save-a-copy picker interaction and long-duration user playback were not tested.
+Quest 1.2 has separate host/APK evidence and was not installed on a headset.
+
+Evidence
+This folder contains the exact installed native-check reports, isolated browser
+and JS results, guarded build log/cleanup record, package validation, preservation
+checks and independent source review. Read PLAYBACK-WATCH-GUIDE.txt for use.

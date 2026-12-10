@@ -1,0 +1,9 @@
+﻿{
+    "PackageFamilyUnchanged":  true,
+    "BrowserProfileStillPresent":  true,
+    "EncryptedVaultPresenceAndHashUnchanged":  true,
+    "DefaultBrowserSettingsUnchanged":  true,
+    "PreviousPayloadBackupPresent":  true,
+    "PreviousVersionStillPresent":  true,
+    "Scope":  "No credential contents read; retained files do not independently prove service sign-in works."
+}

@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-10T06:28:20.186231+00:00",
+  "scope": "Source-only Windows playback observer additions and integration patch. No browser profile, customer page report, account data, binaries or private archive.",
+  "baseline": "Local preserved Ty UWP Browser 2.22.0 source; existing-file mapping is explicit in entries.",
+  "patch_line_endings": "UTF-8 LF; semantic text round trip checked against normalized originals/current source. Added source copies preserve exact original bytes.",
+  "patch_sha256": "9562dabcf38443ad2cd950c7627c0b211abf6b206f2cb05eb3d664ef08a1a787",
+  "patch_git_apply_check": true,
+  "patch_applied_text_comparisons": 15,
+  "source_files": [
+    {
+      "path": "src/App.cpp",
+      "kind": "modified",
+      "before_sha256": "a8af1804f27bda3d5173ad808548c3552d8260aba93a9e4f30205c1ebfe69fcc",
+      "after_sha256": "85ad1800d1b97244d8f7c1329c15d0ab5a07bafc91d09e6d20c2202994d3bc19"
+    },
+    {
+      "path": "src/BrowserTools.inl",
+      "kind": "modified",
+      "before_sha256": "357ad8ef3c6a244f04dfd040c591743d5eeda16f8156b6d27f702a34f58003be",
+      "after_sha256": "f1f34c3e3daa2e888ca6aea76074992053bfdafe8e4d1c0d9c96160e7436e30d"
+    },
+    {
+      "path": "package/AppxManifest.xml",
+      "kind": "modified",
+      "before_sha256": "4015d181dbf42b8870faab74c8e3b3bd59036838f4fb8377520f0a303dbba893",
+      "after_sha256": "b4bb7252b4c989960112836d0119f431121ab406d077923d2519a058587fafbb"
+    },
+    {
+      "path": "build.cmd",
+      "kind": "modified",
+      "before_sha256": "9d61198a10fcc467b9ee3148d2d87119f6ca155885c86d81d9f7db6a532e43af",
+      "after_sha256": "9093a5a5810b8a4b8f8ccdd6ce787fd82b22838f8841b989610f0e28873b06eb"
+    },
+    {
+      "path": "tools/Test-BuildReceipt.ps1",
+      "kind": "modified",
+      "before_sha256": "8bbedb575df2f442d0d95464a80ef914aaf68e1aa92506f4bd71766a1b356062",
+      "after_sha256": "ef3006c5b1c2ab79413feaee3750f52a78b5a02c59d8c48a54e99cc40e593928"
+    },
+    {
+      "path": "tools/Package-Release.py",
+      "kind": "modified",
+      "before_sha256": "3f35585006493182496f4c76ea2dbe5617c4762fc11da3fe5a22c6362032e444",
+      "after_sha256": "83e6ec42af3c7fbb3a22c441d7174b383a760f14c4125190d9363196ef15f0bd"
+    },
+    {
+      "path": "src/PlaybackWatchReport.h",
+      "kind": "added",
+      "after_sha256": "c201ff067bcf6a165c538f769b393179d6f78c9ce8291326543438ca2b06d05a",
+      "length": 10902
+    },
+    {
+      "path": "src/PlaybackWatchTools.inl",
+      "kind": "added",
+      "after_sha256": "da794b5e955b38d123c2a23a3596af28fd318857094a11a1c4f66fff7db775de",
+      "length": 13545
+    },
+    {
+      "path": "package/PlaybackWatch.js",
+      "kind": "added",
+      "after_sha256": "86149f411a32bc93415571db6c86c9f2bcc039854433c2a80792fc9fb16bdde4",
+      "length": 10463
+    },
+    {
+      "path": "package/PlaybackWatchFixture.html",
+      "kind": "added",
+      "after_sha256": "001e44a43e003c765b3295b1a7a27b716a3e186954bab8b895c21ff395297727",
+      "length": 863
+    },
+    {
+      "path": "tests/playback_watch_test.js",
+      "kind": "added",
+      "after_sha256": "a2fbbcaaa3751ad7e491e7eef26de105934ca125173e3f751ef1f04d85dc9cd6",
+      "length": 15973
+    },
+    {
+      "path": "tests/playback_watch_report_test.cpp",
+      "kind": "added",
+      "after_sha256": "556683b4e6b8c640bcae2b857c6c4a559a3b4697774ac005dab3eae088bc06d1",
+      "length": 7471
+    },
+    {
+      "path": "tests/playback_watch_browser_test.py",
+      "kind": "added",
+      "after_sha256": "603b026115e97c75a032abf350d210f21452d0625e8126a25e14d6f556319cf7",
+      "length": 3757
+    },
+    {
+      "path": "tests/Invoke-PlaybackWatchCheck.ps1",
+      "kind": "added",
+      "after_sha256": "06cbc724e0a964b399fa1fcb0cb525cd48ddaeb1227c8783e3bb607882ec0e56",
+      "length": 5430
+    },
+    {
+      "path": "tests/Verify-Release223.py",
+      "kind": "added",
+      "after_sha256": "897e7cb373a70cfa63ccf95f276fe9c4a7644901b5cc3dfd3926a2a11c249020",
+      "length": 2722
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+    "ChildPid":  14716,
+    "ExitCode":  0,
+    "TimedOut":  false,
+    "Cancelled":  false,
+    "DisplayRequested":  true,
+    "SystemRequested":  true,
+    "DisplayCleared":  true,
+    "SystemCleared":  true,
+    "PowerHandleClosed":  true,
+    "JobHandleClosed":  true,
+    "Error":  "",
+    "ElapsedMilliseconds":  465835
+}

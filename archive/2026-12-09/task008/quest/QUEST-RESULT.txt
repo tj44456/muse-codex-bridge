@@ -1,0 +1,74 @@
+TY UWP BROWSER - QUEST 1.2.0
+Build and verification record - 9 December 2026 (Alaska)
+
+Delivered application
+File: dist\Ty-Quest-Browser-1.2.0.apk
+Package: com.ty.questbrowser
+Version: 1.2.0 / version code 3
+Size: 103,205 bytes
+SHA-256: 1aeeaa9dc149ef8c4a2edc87addf7b57c1f466eaf35f0fe04769582460b4e86d
+Signer certificate SHA-256: 60c6048b4b2a785aff7a75e2ea1a0ee5fdc872c4018eb1fd35da6fed6048d4ba
+
+Completed checks
+- All Java sources including new menu/permission/watch integration compiled
+  against API34; resources linked, D8 DEX conversion and zipalign passed.
+- The APK verified with signature v3 and with the older-platform v2 check.
+  Same signer as retained 1.1.0; no app identifier or permission changes.
+- 272 Java host checks passed: 32 navigation, 39 media bridge, 152 password
+  data/encryption and 49 new playback/permission policy checks.
+- 20 shared playback-watch regressions passed using this APK's exact asset.
+  These simulate DOM/events/timers; they do not run Android WebView.
+- 56 isolated desktop Chromium password-form checks passed with generated
+  test credentials. No real profile, sign-in or password vault was read.
+- Final APK checks: ZIP CRC, unique entries, manifest/components, no packaged
+  signing secrets/vault/CSV, preserved permissions, same prior signing identity,
+  new policy classes, exact shared JS asset, DEX SHA-1/Adler32 and 411
+  class references checked against API34/framework or APK-defined classes.
+- Build receipt hashes match frozen sources/assets/resources. Existing C: SDK/JDK
+  used read-only for compilation; outputs are on F:. D: was avoided.
+- Thirteen unchanged preexisting source/asset/resource files verified by hash;
+  BrowserActivity is the only changed preexisting Java/asset/resource file.
+  Two new Java policies and one new shared JavaScript asset were added.
+  Old 1.1.0 APK, local-media/VR code, password vault/form code and resources
+  remain unchanged. No source file or headset/private sign-in state was deleted.
+
+Behavior added
+The explicit two-minute playback watch retains first/latest observations and
+up to eight HTML videos/128 events. It supports a manual ad-to-main marker,
+Stop and copyable sanitized evidence, and stops on navigation/background/tab
+changes. It never retries titles or alters quality/licenses. Decoder capability
+report adds secure-playback and separate dimension bounds without claiming
+service authorization or physical HDR. Protected-media permissions are now
+partitioned by top HTTPS site and requesting HTTPS site, with stale/canceled/
+duplicate completion refusal, including delayed callbacks from replaced
+WebViews. Old same-origin grants remain usable; cross-origin
+ones need fresh explicit consent per pair. See PLAYBACK-WATCH.txt.
+
+Not established
+No authorized Quest was listed. No APK was installed, no headset storage was
+read, and no physical Quest UI, Keystore, protected-title playback, DRM license,
+HDR output, controller, WebXR, thermals or performance was tested in this batch.
+The normal SDK `adb devices -l` check unexpectedly restarted a preexisting host
+ADB server because client version 41 differed from server version 40. It listed
+no devices. No installation, device command or further ADB call followed.
+Native UI compilation and pure policy tests do not replace a headset test.
+A DOM report remains page-observable, untrusted evidence; it does not establish
+license validity, selected protected decoder or physical display output.
+
+Retained historical evidence
+The unchanged local VR renderer's earlier desktop synthetic decode/projection/
+control tests remain under tests/results. They were not rerun or relabeled as
+Quest tests. The earlier 1.1.0 record is preserved in the maintenance backup.
+
+Evidence directory
+F:\logic-theorist\maintenance\ty-playback-update-20261209\quest-evidence
+Contains build-final-1.2.0.txt, host-checks-final.txt, shared-playback-tests.txt,
+password-form-smoke.txt, final-apk-validation.json, preservation.json,
+device-availability.txt and the release manifest. Build inputs are also recorded
+in dist\build-receipt.json. See tools\BUILDING.txt for supported build commands.
+
+Independent static review found and corrected navigation cleanup targeting a
+replacement document. Cleanup now skips JavaScript on navigation; other stop
+reasons require the original view/navigation. Five new policy cases passed.
+Review found no further blocking issue within this bounded source review; it
+does not certify Android/Quest runtime behavior.

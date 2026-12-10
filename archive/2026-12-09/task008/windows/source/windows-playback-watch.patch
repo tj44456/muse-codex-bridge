@@ -1,0 +1,1254 @@
+--- a/src/App.cpp
++++ b/src/App.cpp
+@@ -51,6 +51,7 @@
+ #include "StreamingSupport.h"
+ #include "PlaybackDiagnostics.h"
+ #include "BrowserMediaDiagnostics.h"
++#include "PlaybackWatchReport.h"
+ #include "WidevineCompatibility.h"
+ #include "ProtectedPath.h"
+ #include "NvidiaVideo.h"
+@@ -142,6 +143,7 @@
+     Button exitFull{nullptr}, backButton{nullptr}, forwardButton{nullptr}, reloadButton{nullptr};
+     ProgressBar pageProgress{nullptr};
+     bool efficientBackground=true, performanceOpen=false, streamingSetupOpen=false, playbackCheckOpen=false, appVisible=true, runtimeDialogOpen=false;
++    bool playbackWatchOpen=false,playbackWatchStop=false;
+     ty::tabs::Profile performanceProfile=ty::tabs::Profile::Balanced;
+     DispatcherTimer resourceTimer{nullptr};
+     std::wstring tabActivityScript;
+@@ -231,6 +233,7 @@
+         if(e.Arguments()==L"--workspace-check") WorkspaceCheck();
+         if(e.Arguments()==L"--resources-check") ResourcesCheck();
+         if(e.Arguments()==L"--browser-tools-check") BrowserToolsCheck();
++        if(e.Arguments()==L"--playback-watch-check") PlaybackWatchCheck();
+         if(e.Arguments()==L"--password-check") PasswordCheck();
+         if(e.Arguments()==L"--native-player-tools-check") NativePlayerToolsCheck();
+         if(e.Arguments()==L"--converter-check") ConverterLifecycleCheck();
+@@ -282,6 +285,8 @@
+         header.Children().Append(button(L"RTX video",[this]{RtxVideo(false);}));
+         header.Children().Append(button(L"App workspace",[this]{Companions();}));
+         header.Children().Append(button(L"Playback check",[this]{PlaybackCheck();}));
++        header.Children().Append(button(L"Watch playback",[this]{PlaybackWatch();}));
++        header.Children().Append(button(L"Stop watch",[this]{if(playbackWatchOpen){playbackWatchStop=true;SetStatus(L"Stopping playback watch; collected evidence will be retained.");}}));
+         header.Children().Append(button(L"Test clips",[this]{if(!browserToolsBusy&&!inSelfTest&&NewTab())WebSelfTest();}));
+         header.Children().Append(button(L"Open in Edge",[this]{OpenInEdge();}));
+         header.Children().Append(button(L"VR",[this]{VrTools();}));
+@@ -514,7 +519,7 @@
+             for(auto domain:{L"netflix.com",L"primevideo.com",L"amazon.com",L"amazonvideo.com",L"disneyplus.com",L"hulu.com",L"youtube.com",L"youtu.be",L"fandango.com",L"vudu.com",L"moviesanywhere.com",L"tubitv.com",L"tubi.tv"})
+                 if(ty::HostIs(host,domain)){s.keepAwake=true;break;}
+         }catch(hresult_error const&){s.keepAwake=true;}
+-        s.diagnosticActive=inSelfTest||drmCheckOpen||playbackCheckOpen||rtxCheckOpen||browserToolsBusy;
++        s.diagnosticActive=inSelfTest||drmCheckOpen||playbackCheckOpen||playbackWatchOpen||rtxCheckOpen||browserToolsBusy;
+         s.navigationId=t->navigationId;s.generation=t->resourceEpoch;
+         auto now=GetTickCount64();
+         if(s.foreground)t->inactiveSince=0;else if(!t->inactiveSince)t->inactiveSince=now;
+@@ -880,7 +885,7 @@
+         co_return hstring(ty::EngineGpuSummary(webgl,std::wstring(page.c_str())));
+     }
+     fire_and_forget RtxVideo(bool silent){
+-        auto lifetime=get_strong();if(browserToolsBusy||rtxCheckOpen||(inSelfTest&&!silent))co_return;rtxCheckOpen=true;rtxCheckSilent=silent;
++        auto lifetime=get_strong();if(browserToolsBusy||playbackWatchOpen||rtxCheckOpen||(inSelfTest&&!silent))co_return;rtxCheckOpen=true;rtxCheckSilent=silent;
+         try{
+             if(silent)for(int wait=0;wait<80&&!(Active()&&Active()->ready&&!Active()->loading);wait++){co_await resume_after(500ms);co_await resume_foreground(dispatcher);}
+             SetStatus(L"Reading GPU inventory, display state and browser details...");
+@@ -950,7 +955,7 @@
+         return out.str();
+     }
+     fire_and_forget BrowserEngine(){
+-        auto lifetime=get_strong();if(browserToolsBusy||runtimeDialogOpen||inSelfTest)co_return;runtimeDialogOpen=true;
++        auto lifetime=get_strong();if(browserToolsBusy||playbackWatchOpen||runtimeDialogOpen||inSelfTest)co_return;runtimeDialogOpen=true;
+         try{ContentDialog dialog;Themed(dialog);dialog.Title(box_value(L"Browser engine"));
+             auto text=label(hstring(RuntimeReport()+L"\nTy uses Microsoft's installed Evergreen WebView2 runtime. The Runtime download button opens Microsoft's updater page. Installation may need Windows administrator approval.\n\nRestart Ty closes its tabs and playback, then opens Home. Save page input first. Your stored sign-ins, favorites and app settings are retained. A newer engine does not guarantee a streaming service will authorize playback."),14);
+             StackPanel panel;panel.Children().Append(text);
+@@ -966,7 +971,7 @@
+         runtimeDialogOpen=false;
+     }
+     fire_and_forget DrmCheck(){
+-        auto lifetime=get_strong();if(browserToolsBusy||drmCheckOpen||inSelfTest)co_return;
++        auto lifetime=get_strong();if(browserToolsBusy||drmCheckOpen||playbackWatchOpen||inSelfTest)co_return;
+         auto tab=Active();if(movie||!tab||!tab->ready||tab->loading){SetStatus(L"Open a streaming site in a browser tab, then choose DRM check.");co_return;}
+         drmCheckOpen=true;auto navigation=tab->navigationId;
+         try{
+@@ -1068,7 +1073,7 @@
+     }
+ 
+     fire_and_forget PlaybackCheck(){
+-        auto lifetime=get_strong();if(browserToolsBusy||playbackCheckOpen||inSelfTest)co_return;
++        auto lifetime=get_strong();if(browserToolsBusy||playbackCheckOpen||playbackWatchOpen||inSelfTest)co_return;
+         auto tab=Active();if(movie||!tab||!tab->ready||tab->loading){SetStatus(L"Start a video in a browser tab, then choose Playback check. Native Movies details are in Info.");co_return;}
+         playbackCheckOpen=true;auto navigation=tab->navigationId;
+         auto diagnostics=std::make_shared<ty::BrowserMediaDiagnostics>();
+@@ -1126,6 +1131,7 @@
+         }catch(hresult_error const&e){SetStatus(L"Cannot open Edge: "+message(e));}
+     }
+     #include "BrowserTools.inl"
++    #include "PlaybackWatchTools.inl"
+     #include "PasswordTools.inl"
+     #include "VrTools.inl"
+     #include "NativePlayerTools.inl"
+--- a/src/BrowserTools.inl
++++ b/src/BrowserTools.inl
+@@ -12,7 +12,7 @@
+     bool active=true;
+ };
+ bool BrowserToolAvailable(){
+-    return !browserToolsBusy&&!nativeSubtitleBusy&&!inSelfTest&&!resourcesCheckOpen&&!drmCheckOpen&&!playbackCheckOpen&&
++    return !browserToolsBusy&&!nativeSubtitleBusy&&!inSelfTest&&!resourcesCheckOpen&&!drmCheckOpen&&!playbackCheckOpen&&!playbackWatchOpen&&
+         !rtxCheckOpen&&!runtimeDialogOpen&&!companionsOpen;
+ }
+ BrowserToolPage BrowserToolCapture(std::shared_ptr<Tab> const& tab,bool active=true){
+--- a/package/AppxManifest.xml
++++ b/package/AppxManifest.xml
+@@ -1,6 +1,6 @@
+ <?xml version="1.0" encoding="utf-8"?>
+ <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" xmlns:uap5="http://schemas.microsoft.com/appx/manifest/uap/windows10/5" xmlns:uap6="http://schemas.microsoft.com/appx/manifest/uap/windows10/6" xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10" xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities" IgnorableNamespaces="uap uap5 uap6">
+-  <Identity Name="Ty.HDR.UwpBrowser" Publisher="CN=Ty UWP Browser" Version="2.22.0.0" ProcessorArchitecture="x64" />
++  <Identity Name="Ty.HDR.UwpBrowser" Publisher="CN=Ty UWP Browser" Version="2.23.0.0" ProcessorArchitecture="x64" />
+   <Properties><DisplayName>Ty UWP Browser</DisplayName><PublisherDisplayName>Ty UWP Browser</PublisherDisplayName><Logo>Assets\StoreLogo.png</Logo></Properties>
+   <Dependencies>
+     <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" />
+--- a/build.cmd
++++ b/build.cmd
+@@ -175,9 +175,17 @@
+ if errorlevel 1 exit /b 1
+ obj\password_vault_test.exe
+ if errorlevel 1 exit /b 1
++call :check_resources "playback_watch_report_test.cpp compilation"
++if errorlevel 1 exit /b 1
++cl /nologo /utf-8 /std:c++20 /EHsc /W4 /DNOMINMAX /I"%WindowsSdkDir%Include\10.0.26100.0\cppwinrt" tests\playback_watch_report_test.cpp /Foobj\playback_watch_report_test.obj /Feobj\playback_watch_report_test.exe /link windowsapp.lib
++if errorlevel 1 exit /b 1
++obj\playback_watch_report_test.exe
++if errorlevel 1 exit /b 1
++node tests\playback_watch_test.js
++if errorlevel 1 exit /b 1
+ "%TY_POWERSHELL%" -NoProfile -ExecutionPolicy Bypass -File tools\Write-BuildReceipt.ps1
+ if errorlevel 1 exit /b 1
+-"%WindowsSdkDir%bin\10.0.26100.0\x64\makeappx.exe" pack /d package /p TyUwpBrowser-2.22.0-x64.msix /o
++"%WindowsSdkDir%bin\10.0.26100.0\x64\makeappx.exe" pack /d package /p TyUwpBrowser-2.23.0-x64.msix /o
+ exit /b %errorlevel%
+ 
+ :check_resources
+--- a/tools/Test-BuildReceipt.ps1
++++ b/tools/Test-BuildReceipt.ps1
+@@ -96,6 +96,11 @@
+     $identity.GetAttribute('Version') -notmatch '^\d+\.\d+\.\d+\.\d+$') { throw 'Unexpected package identity or version.' }
+ $version = [version]$identity.GetAttribute('Version')
+ $sourceFiles = @(
++    if ($version -ge [version]'2.23.0.0') {
++        foreach ($name in @('package/PlaybackWatch.js','package/PlaybackWatchFixture.html','tests/playback_watch_test.js')) {
++            Get-Entry (Join-Path $ProjectRoot $name) $ProjectRoot
++        }
++    }
+     if ($version -ge [version]'2.18.0.0') {
+         Get-Entry (Join-Path $ProjectRoot 'tools/BrowserRegistration.ps1') $ProjectRoot
+     }
+--- a/tools/Package-Release.py
++++ b/tools/Package-Release.py
+@@ -153,6 +153,8 @@
+     # Only this version's curated evidence is included. Never copy all evidence/.
+     if tuple(map(int, version.split('.'))) >= (2, 18, 0, 0):
+         add(root / 'tools/BrowserRegistration.ps1')
++    if tuple(map(int, version.split('.'))) >= (2, 23, 0, 0):
++        add(root / 'PLAYBACK-WATCH-GUIDE.txt')
+     if tuple(map(int, version.split('.'))) >= (2, 17, 0, 0):
+         for name in ('tools/Invoke-GuardedBuild.ps1',):
+             add(root / name)
+@@ -188,7 +190,9 @@
+ def main() -> None:
+     files, version, release, evidence = collect_files(ROOT)
+     destination_root = None
+-    for base in (Path('D:/TyBrowserDevelopment/releases'), Path('F:/TyBrowserDevelopment/releases'),
++    # D: is awaiting filesystem maintenance on the owner's current machine.
++    # Keep release output on F: or Downloads; never silently fall back to D:.
++    for base in (Path('F:/TyBrowserDevelopment/releases'),
+                  Path(os.environ['USERPROFILE']) / 'Downloads'):
+         try:
+             candidate = base / f'Windows-{release}'
+--- /dev/null
++++ b/src/PlaybackWatchReport.h
+@@ -0,0 +1,187 @@
++#pragma once
++#include <winrt/Windows.Data.Json.h>
++#include <winrt/Windows.Foundation.Collections.h>
++#include <cmath>
++#include <iomanip>
++#include <initializer_list>
++#include <locale>
++#include <optional>
++#include <set>
++#include <sstream>
++#include <string>
++#include <string_view>
++#include <vector>
++
++// Page observations are untrusted diagnostics. Never copy arbitrary strings,
++// URLs, titles, messages, DRM data or keys into the native report.
++namespace ty::watch {
++struct Parsed {
++    bool valid = false, running = false, ok = false;
++    std::wstring reason = L"invalid_report", text;
++    double elapsedMs = 0;
++    size_t eventCount = 0, videoCount = 0;
++};
++
++namespace detail {
++using namespace winrt::Windows::Data::Json;
++struct Invalid {};
++inline void Require(bool condition) { if (!condition) throw Invalid{}; }
++
++// At most 128 KiB of UTF-16 input, with shallow structure even for ignored
++// properties. This preflight does not interpret strings or replace JSON parsing.
++inline bool Bounded(std::wstring_view raw) {
++    if (raw.empty() || raw.size() > 65536) return false;
++    size_t depth = 0; bool quoted = false, escaped = false;
++    for (wchar_t ch : raw) {
++        if (quoted) {
++            if (escaped) escaped = false;
++            else if (ch == L'\\') escaped = true;
++            else if (ch == L'"') quoted = false;
++        } else if (ch == L'"') quoted = true;
++        else if (ch == L'{' || ch == L'[') { if (++depth > 12) return false; }
++        else if (ch == L'}' || ch == L']') { if (depth == 0) return false; --depth; }
++    }
++    return !quoted && depth == 0;
++}
++
++inline IJsonValue Field(JsonObject const& object, wchar_t const* name) {
++    Require(object.HasKey(name)); return object.GetNamedValue(name);
++}
++inline bool Boolean(JsonObject const& object, wchar_t const* name) {
++    auto value = Field(object,name); Require(value.ValueType() == JsonValueType::Boolean);
++    return value.GetBoolean();
++}
++inline std::optional<bool> NullableBoolean(JsonObject const& object, wchar_t const* name) {
++    auto value = Field(object,name);
++    if (value.ValueType() == JsonValueType::Null) return {};
++    Require(value.ValueType() == JsonValueType::Boolean); return value.GetBoolean();
++}
++inline std::optional<double> Number(JsonObject const& object, wchar_t const* name,
++        double low, double high, bool integer = false, bool nullable = false) {
++    auto value = Field(object,name);
++    if (nullable && value.ValueType() == JsonValueType::Null) return {};
++    Require(value.ValueType() == JsonValueType::Number);
++    auto number = value.GetNumber();
++    Require(std::isfinite(number) && number >= low && number <= high && (!integer || std::trunc(number) == number));
++    return number;
++}
++inline double RequiredNumber(JsonObject const& object, wchar_t const* name,
++        double low, double high, bool integer = false) {
++    return *Number(object,name,low,high,integer);
++}
++inline wchar_t const* Choice(JsonObject const& object, wchar_t const* field,
++        std::initializer_list<wchar_t const*> allowed) {
++    auto value = Field(object,field); Require(value.ValueType() == JsonValueType::String);
++    auto text = value.GetString(); Require(text.size() <= 32);
++    for (auto literal : allowed) if (text == literal) return literal;
++    throw Invalid{};
++}
++inline JsonArray Array(JsonObject const& object, wchar_t const* name, size_t maximum) {
++    auto value = Field(object,name); Require(value.ValueType() == JsonValueType::Array);
++    auto array = value.GetArray(); Require(array.Size() <= maximum); return array;
++}
++inline JsonObject Object(IJsonValue const& value) {
++    Require(value.ValueType() == JsonValueType::Object); return value.GetObject();
++}
++
++struct Video {
++    unsigned slot = 0; bool present = false;
++    std::optional<double> time, rate, width, height, ready, network, frames, dropped, error;
++    std::optional<bool> paused, seeking, ended, keys;
++};
++inline Video ReadVideo(JsonObject const& object, size_t maxVideos) {
++    Video video;
++    video.slot = static_cast<unsigned>(RequiredNumber(object,L"slot",1,static_cast<double>(maxVideos),true));
++    video.present = Boolean(object,L"present");
++    video.time = Number(object,L"time",0,1e12,false,true);
++    video.rate = Number(object,L"rate",-16,16,false,true);
++    video.width = Number(object,L"width",0,131072,true,true);
++    video.height = Number(object,L"height",0,131072,true,true);
++    video.ready = Number(object,L"readyState",0,4,true,true);
++    video.network = Number(object,L"networkState",0,3,true,true);
++    video.frames = Number(object,L"frames",0,9007199254740991.0,true,true);
++    video.dropped = Number(object,L"dropped",0,9007199254740991.0,true,true);
++    video.error = Number(object,L"errorCode",1,4,true,true);
++    video.paused = NullableBoolean(object,L"paused");
++    video.seeking = NullableBoolean(object,L"seeking");
++    video.ended = NullableBoolean(object,L"ended");
++    video.keys = NullableBoolean(object,L"mediaKeysAttached");
++    return video;
++}
++inline wchar_t const* Flag(std::optional<bool> value) {
++    return !value ? L"unknown" : *value ? L"yes" : L"no";
++}
++inline void Metric(std::wostringstream& out, std::optional<double> value, bool integer = false) {
++    if (!value) out << L"unknown";
++    else if (integer) out << std::fixed << std::setprecision(0) << *value << std::setprecision(2);
++    else out << std::fixed << std::setprecision(2) << *value;
++}
++inline void Brief(std::wostringstream& out, Video const& video) {
++    out << L"video " << video.slot << L"; present " << (video.present ? L"yes" : L"no") << L"; time ";
++    Metric(out,video.time); out << L" s; size "; Metric(out,video.width,true); out << L" x "; Metric(out,video.height,true);
++    out << L"; ready "; Metric(out,video.ready,true); out << L"; media error "; Metric(out,video.error,true);
++}
++} // namespace detail
++
++inline Parsed Parse(winrt::hstring const& json) noexcept {
++    Parsed result;
++    try {
++        using namespace detail;
++        Require(Bounded({json.c_str(),json.size()}));
++        auto object = JsonObject::Parse(json);
++        Require(RequiredNumber(object,L"schema",1,1,true) == 1);
++        auto ok = Boolean(object,L"ok"), running = Boolean(object,L"running");
++        auto reason = Choice(object,L"reason", {L"idle",L"started",L"sample",L"manual",L"navigation",L"pagehide",L"timeout",L"host-stop",L"invalid-options",L"already-running",L"unavailable"});
++        auto duration = RequiredNumber(object,L"durationMs",1000,120000,true);
++        auto elapsed = RequiredNumber(object,L"elapsedMs",0,duration);
++        auto maxVideos = static_cast<size_t>(RequiredNumber(object,L"maxVideos",1,8,true));
++        auto maxEvents = static_cast<size_t>(RequiredNumber(object,L"maxEvents",1,128,true));
++        auto documents = RequiredNumber(object,L"inspectedDocuments",0,16,true);
++        auto blocked = RequiredNumber(object,L"blockedFrames",0,32,true);
++        auto droppedEvents = RequiredNumber(object,L"droppedEvents",0,1000000,true);
++        auto truncated = Boolean(object,L"truncated");
++        auto videos = Array(object,L"videos",maxVideos), events = Array(object,L"events",maxEvents);
++        std::vector<Video> snapshots; std::set<unsigned> slots;
++        for (auto const& value : videos) {
++            auto video = ReadVideo(Object(value),maxVideos);
++            Require(slots.insert(video.slot).second); snapshots.push_back(video);
++        }
++        std::wostringstream out; out.imbue(std::locale::classic()); out << std::fixed << std::setprecision(2);
++        out << L"PASSIVE PLAYBACK WATCH\nState: " << reason << L"; running: " << (running ? L"yes" : L"no")
++            << L"; request accepted: " << (ok ? L"yes" : L"no") << L"\nObserved " << elapsed / 1000.0
++            << L" seconds of a maximum " << duration / 1000.0 << L" seconds.\n";
++        out << L"Video slots: " << snapshots.size() << L"; events: " << events.Size() << L"; dropped events: " << std::setprecision(0) << droppedEvents
++            << L"; documents: " << documents << L"; inaccessible frames: " << blocked << std::setprecision(2)
++            << L"; limit reached: " << (truncated ? L"yes" : L"no") << L"\n\nEVENT TIMELINE\n";
++        if (events.Size() == 0) out << L"No allowed events were observed. This does not prove that playback or licensing succeeded.\n";
++        double previous = -1;
++        for (auto const& value : events) {
++            auto event = Object(value);
++            auto name = Choice(event,L"type", {L"encrypted",L"waitingforkey",L"error",L"loadedmetadata",L"playing",L"waiting",L"stalled",L"emptied",L"loadstart",L"ended",L"pause",L"abort"});
++            auto at = RequiredNumber(event,L"elapsedMs",0,elapsed); Require(at >= previous); previous = at;
++            auto video = ReadVideo(Object(Field(event,L"video")),maxVideos);
++            out << at / 1000.0 << L" s: " << name << L"; "; Brief(out,video); out << L"\n";
++        }
++        out << L"\nLAST OBSERVED VIDEO SNAPSHOTS\nPresence and media values are retained from the last observation; Stop does not resample the page.\n";
++        if (snapshots.empty()) out << L"No accessible video element was observed; inaccessible frames or a different player can hide it.\n";
++        for (auto const& video : snapshots) {
++            Brief(out,video); out << L"\n  rate "; Metric(out,video.rate);
++            out << L"; paused " << Flag(video.paused) << L"; seeking " << Flag(video.seeking) << L"; ended " << Flag(video.ended)
++                << L"; network "; Metric(out,video.network,true);
++            out << L"; frames "; Metric(out,video.frames,true); out << L"; dropped "; Metric(out,video.dropped,true);
++            out << L"; MediaKeys attached " << Flag(video.keys) << L"\n";
++        }
++        out << L"\nSCOPE\nAn encrypted event or attached MediaKeys indicates a protected-media path, not an accepted service license. A waitingforkey event indicates waiting, not its cause. Capability does not prove a successful license.\n"
++            << L"Slots identify observed elements, not titles or ad/movie phases. Page-provided dimensions and events do not establish sustained intended-movie playback, HDCP or physical HDR output. Cross-origin frames and closed shadow roots may be unavailable.\n"
++            << L"This watch does not issue playback commands, request licenses, collect media URLs, read page text or copy keys/cookies. A missing event is not evidence that the event did not happen outside this observation.\n";
++        auto text = out.str(); Require(text.size() <= 65536);
++        result.valid = true; result.ok = ok; result.running = running;
++        result.reason = reason; result.elapsedMs = elapsed; result.eventCount = events.Size(); result.videoCount = snapshots.size();
++        result.text = std::move(text);
++    } catch (...) {
++        result = Parsed{};
++        result.text = L"Playback watch report was unavailable or invalid. No untrusted report strings were retained.\n";
++    }
++    return result;
++}
++} // namespace ty::watch
+--- /dev/null
++++ b/src/PlaybackWatchTools.inl
+@@ -0,0 +1,152 @@
++// Included inside App, after BrowserTools.inl. All operations are on the UI thread.
++// A watch is passive, explicit and bounded. It never starts or repairs playback.
++struct PlaybackWatchCapture {
++    bool valid=false, finished=false;
++    uint32_t polls=0;
++    std::wstring text;
++};
++bool PlaybackWatchCurrent(BrowserToolPage const& page) noexcept {
++    try{return BrowserToolCurrent(page);}catch(...){return false;}
++}
++IAsyncAction DisablePlaybackWatchMedia(CoreWebView2 core){
++    auto lifetime=get_strong();
++    auto operation=core.CallDevToolsProtocolMethodAsync(L"Media.disable",L"{}");
++    auto deadline=GetTickCount64()+2000;
++    while(operation.Status()==AsyncStatus::Started){
++        co_await resume_after(50ms);co_await resume_foreground(dispatcher);
++        if(GetTickCount64()>=deadline){try{operation.Cancel();}catch(hresult_error const&){}co_return;}
++    }
++    operation.GetResults();
++}
++IAsyncOperation<hstring> PlaybackWatchProtocol(BrowserToolPage page,hstring method){
++    auto lifetime=get_strong();
++    if(!BrowserToolCurrent(page))throw hresult_error(E_ABORT);
++    auto operation=page.tab->web.CoreWebView2().CallDevToolsProtocolMethodAsync(method,L"{}");
++    auto deadline=GetTickCount64()+2000;
++    while(operation.Status()==AsyncStatus::Started){
++        co_await resume_after(50ms);co_await resume_foreground(dispatcher);
++        if(!BrowserToolCurrent(page)||GetTickCount64()>=deadline){
++            try{operation.Cancel();}catch(hresult_error const&){}
++            throw hresult_error(E_ABORT);
++        }
++    }
++    if(!BrowserToolCurrent(page))throw hresult_error(E_ABORT);
++    co_return operation.GetResults();
++}
++IAsyncAction CollectPlaybackWatch(BrowserToolPage page,uint32_t durationMs,std::shared_ptr<PlaybackWatchCapture> result){
++    auto lifetime=get_strong();
++    if(durationMs<1000||durationMs>120000)throw hresult_error(E_INVALIDARG);
++    auto diagnostics=std::make_shared<ty::BrowserMediaDiagnostics>();
++    std::vector<std::pair<CoreWebView2DevToolsProtocolEventReceiver,event_token>> subscriptions;
++    std::wstring lastSnapshot,initialSnapshot,ending=L"not started";
++    bool mediaAttempted=false,mediaEnabled=false,scriptInstalled=false;
++    CoreWebView2 observedCore=page.tab->web.CoreWebView2();
++    auto clockStart=GetTickCount64();
++    std::wstring runtime=browserVersion; // Runtime belongs to this host; never from page JSON.
++    try{
++        auto file=co_await Package::Current().InstalledLocation().GetFileAsync(L"PlaybackWatch.js");
++        auto script=co_await FileIO::ReadTextAsync(file);
++        if(!BrowserToolCurrent(page))throw hresult_error(E_ABORT);
++        WakeTab(page.tab);
++        try{
++            std::weak_ptr<Tab> weak=page.tab;
++            for(auto method:{L"Media.playerErrorsRaised",L"Media.playerPropertiesChanged"}){
++                auto receiver=page.tab->web.CoreWebView2().GetDevToolsProtocolEventReceiver(method);
++                auto token=receiver.DevToolsProtocolEventReceived([diagnostics,weak,navigation=page.navigation,method](auto&&,CoreWebView2DevToolsProtocolEventReceivedEventArgs const& args){
++                    if(auto tab=weak.lock();tab&&!tab->closed&&tab->navigationId==navigation)diagnostics->Observe(method,args.ParameterObjectAsJson());
++                });subscriptions.emplace_back(receiver,token);
++            }
++            mediaAttempted=true;co_await PlaybackWatchProtocol(page,L"Media.enable");mediaEnabled=true;
++        }catch(hresult_error const&){}
++        co_await BrowserToolScript(page,script);scriptInstalled=true;
++        auto startScript=L"window.__tyPlaybackWatch.start({durationMs:"+std::to_wstring(durationMs)+L",maxVideos:8,maxEvents:128})";
++        auto first=ty::watch::Parse(co_await BrowserToolScript(page,hstring(startScript)));
++        if(!first.valid||!first.ok||!first.running)throw hresult_error(E_FAIL);
++        initialSnapshot=first.text;lastSnapshot=first.text;result->valid=true;
++        clockStart=GetTickCount64();ending=L"time limit reached";
++        while(GetTickCount64()-clockStart<durationMs){
++            if(playbackWatchStop){ending=L"stopped by user";break;}
++            if(!BrowserToolCurrent(page)){ending=L"page or selected tab changed; last valid sample retained";break;}
++            co_await resume_after(1s);co_await resume_foreground(dispatcher);
++            if(playbackWatchStop){ending=L"stopped by user";break;}
++            if(!BrowserToolCurrent(page)){ending=L"page or selected tab changed; last valid sample retained";break;}
++            auto parsed=ty::watch::Parse(co_await BrowserToolScript(page,L"window.__tyPlaybackWatch.sample()"));
++            if(!parsed.valid||!parsed.ok){ending=L"invalid page response; last valid sample retained";break;}
++            ++result->polls;lastSnapshot=parsed.text;
++            if(!parsed.running){ending=L"page observer ended";result->finished=true;break;}
++            if(!inSelfTest)SetStatus(L"Watching playback: "+std::to_wstring((GetTickCount64()-clockStart)/1000)+L" seconds. Use Stop watch after the error or transition; automatic stop after 120 seconds.");
++        }
++    }catch(hresult_error const&){ending=L"observer unavailable, page changed or response timed out; any last valid sample retained";}
++    // Stop only the original document. Never inject cleanup into a new page.
++    if(scriptInstalled&&PlaybackWatchCurrent(page))try{
++        auto final=ty::watch::Parse(co_await BrowserToolScript(page,L"window.__tyPlaybackWatch.stop('host-stop')"));
++        if(final.valid&&final.ok){lastSnapshot=final.text;result->finished=!final.running;result->valid=true;}
++    }catch(hresult_error const&){ending+=L"; observer cleanup unconfirmed (page timer remains capped at 120 seconds)";}
++    for(auto const& entry:subscriptions)try{entry.first.DevToolsProtocolEventReceived(entry.second);}catch(hresult_error const&){}
++    // The original CoreWebView2 owns Media.enable. Disabling its diagnostics is
++    // safe after navigation and does not evaluate code in the new document.
++    if(mediaAttempted)try{co_await DisablePlaybackWatchMedia(observedCore);}catch(hresult_error const&){}
++    std::wostringstream out;
++    out<<L"TY UWP BROWSER "<<AppVersion()<<L" - PLAYBACK WATCH\nRuntime: "<<runtime<<L"\nHost stop: "<<ending
++       <<L"\nHost samples after start: "<<result->polls<<L"\nHost elapsed milliseconds: "<<(GetTickCount64()-clockStart)<<L"\n";
++    if(!initialSnapshot.empty())out<<L"\nINITIAL PAGE OBSERVATION\n"<<initialSnapshot;
++    out<<L"\nLAST PAGE OBSERVATION\n"<<(lastSnapshot.empty()?L"No valid observation received.\n":lastSnapshot);
++    out<<L"\n"<<(mediaEnabled?diagnostics->Report():L"Optional runtime media details unavailable.\n");
++    out<<L"\nSCOPE\nStart before the ad-to-movie transition, then stop after the error or stable playback. Events can help locate a wait for a key, a numeric media error, or a player replacement; they do not identify the root cause alone. Page observations can be incomplete or spoofed by a page. No private URLs, titles, page text, cookies, DRM messages or content keys are saved. No video frames are copied. Cross-origin frames and closed shadow roots may be inaccessible.\n"
++       <<L"Capability, an attached CDM and an HDR desktop are not proof of a service license, intended-title playback or HDR at the display. Use Playback check for the short frame/time and display observation; compare the same included title in Edge if Ty fails. Record visible service errors separately without publishing unique support IDs.\n";
++    result->text=out.str();
++}
++fire_and_forget PlaybackWatch(){
++    auto lifetime=get_strong();
++    if(playbackWatchOpen){playbackWatchStop=true;SetStatus(L"Stopping the playback watch; retaining the collected observations.");co_return;}
++    if(!BrowserToolAvailable()){SetStatus(L"Finish the other browser diagnostic before starting a playback watch.");co_return;}
++    playbackWatchOpen=true;playbackWatchStop=false;
++    try{
++        auto page=BrowserToolCapture(Active());auto result=std::make_shared<PlaybackWatchCapture>();
++        SetStatus(L"Watching this page for up to 120 seconds. Start before the ad ends; Stop watch keeps the evidence.");
++        co_await CollectPlaybackWatch(page,120000,result);
++        auto name=L"playback-watch-"+std::to_wstring(winrt::clock::now().time_since_epoch().count())+L".txt";
++        auto saved=co_await ApplicationData::Current().LocalFolder().CreateFileAsync(name,CreationCollisionOption::GenerateUniqueName);
++        co_await FileIO::WriteTextAsync(saved,result->text);co_await resume_foreground(dispatcher);
++        ContentDialog dialog;Themed(dialog);dialog.Title(box_value(L"Playback watch report"));
++        TextBox details;details.IsReadOnly(true);details.AcceptsReturn(true);details.TextWrapping(TextWrapping::Wrap);details.Text(result->text);
++        ScrollViewer scroll;scroll.Content(details);scroll.MaxHeight(460);dialog.Content(scroll);dialog.PrimaryButtonText(L"Save a copy");dialog.CloseButtonText(L"Close");
++        SetStatus(result->valid?L"Playback watch saved. Its observations do not prove the movie or HDR works.":L"Playback watch saved with no valid page sample; see the report.");
++        if(co_await dialog.ShowAsync()==ContentDialogResult::Primary){FileSavePicker picker;picker.SuggestedFileName(L"Ty-playback-watch");picker.FileTypeChoices().Insert(L"Text report",single_threaded_vector<hstring>({L".txt"}));auto output=co_await picker.PickSaveFileAsync();if(output)co_await FileIO::WriteTextAsync(output,result->text);}
++    }catch(hresult_error const&){SetStatus(L"Playback watch could not finish. Wait for a loaded browser page and try again.");}
++    playbackWatchOpen=false;playbackWatchStop=false;
++}
++
++fire_and_forget PlaybackWatchCheck(){
++    auto lifetime=get_strong();if(!BrowserToolAvailable())co_return;
++    auto original=Active();auto originalMovie=movie;auto history=closedTabs;
++    inSelfTest=true;playbackWatchOpen=true;playbackWatchStop=false;
++    using namespace Windows::Data::Json;JsonArray checks;bool passed=true;std::wstring failure;
++    std::shared_ptr<Tab> fixture;std::shared_ptr<PlaybackWatchCapture> capture;
++    auto require=[&](wchar_t const* name,bool ok){JsonObject item;item.Insert(L"name",JsonValue::CreateStringValue(name));item.Insert(L"passed",JsonValue::CreateBooleanValue(ok));checks.Append(item);if(!ok)throw hresult_error(E_FAIL);};
++    try{
++        ShowMovie(false);fixture=NewTab(L"https://ty-browser.test/PlaybackWatchFixture.html");require(L"Owned fixture created",fixture!=nullptr);
++        co_await BrowserToolWaitPage(fixture,L"https://ty-browser.test/PlaybackWatchFixture.html");auto page=BrowserToolCapture(fixture);
++        require(L"Owned fixture loaded",BrowserToolCurrent(page));
++        // The fixture alone schedules synthetic events; the observer never does this on a website.
++        co_await BrowserToolScript(page,L"window.tyScheduleWatchFixture() ");
++        capture=std::make_shared<PlaybackWatchCapture>();co_await CollectPlaybackWatch(page,4000,capture);
++        require(L"Native collector accepted bounded report",capture->valid&&capture->polls>=2);
++        require(L"Observer stopped at end of bounded capture",capture->finished);
++        require(L"Synthetic encrypted and waitingforkey events recorded",capture->text.find(L" s: encrypted; ")!=std::wstring::npos&&capture->text.find(L" s: waitingforkey; ")!=std::wstring::npos);
++        require(L"Fixture private marker absent from saved report",capture->text.find(L"TY_PRIVATE_WATCH_SENTINEL")==std::wstring::npos);
++        auto before=fixture->navigationId;fixture->web.CoreWebView2().Navigate(L"https://ty-browser.test/Start.html");
++        co_await BrowserToolWaitPage(fixture,L"https://ty-browser.test/Start.html");require(L"Old page binding invalid after navigation",before!=fixture->navigationId&&!BrowserToolCurrent(page));
++        bool rejected=false;try{co_await BrowserToolScript(page,L"window.__tyPlaybackWatch.sample()");}catch(hresult_error const&){rejected=true;}
++        require(L"Stale page sample refused",rejected);
++    }catch(hresult_error const&){passed=false;failure=L"Owned fixture check failed; see individual checks.";}
++    if(fixture&&!fixture->closed)try{CloseSpecificTab(fixture);}catch(hresult_error const&){passed=false;}
++    if(original&&!original->closed){auto found=std::find(tabList.begin(),tabList.end(),original);if(found!=tabList.end()){tabs.SelectedIndex(static_cast<int>(found-tabList.begin()));ShowTab();}}
++    ShowMovie(originalMovie);closedTabs=std::move(history);inSelfTest=false;playbackWatchOpen=false;playbackWatchStop=false;
++    JsonObject report;report.Insert(L"passed",JsonValue::CreateBooleanValue(passed));report.Insert(L"checks",checks);report.Insert(L"error",JsonValue::CreateStringValue(failure));
++    report.Insert(L"scope",JsonValue::CreateStringValue(L"Installed native collector and owned packaged page with synthetic encrypted/waiting events. No service license, commercial movie or physical HDR proof."));
++    try{auto file=co_await ApplicationData::Current().LocalFolder().CreateFileAsync(L"playback-watch-check.json",CreationCollisionOption::ReplaceExisting);co_await FileIO::WriteTextAsync(file,report.Stringify());
++        if(capture){auto textFile=co_await ApplicationData::Current().LocalFolder().CreateFileAsync(L"playback-watch-fixture.txt",CreationCollisionOption::ReplaceExisting);co_await FileIO::WriteTextAsync(textFile,capture->text);}
++    }catch(hresult_error const&){}
++    SetStatus(passed?L"Playback watch fixture passed. See playback-watch-check.json.":L"Playback watch fixture failed. See playback-watch-check.json.");
++}
+--- /dev/null
++++ b/package/PlaybackWatch.js
+@@ -0,0 +1,186 @@
++(function () {
++    'use strict';
++    // Passive, explicitly started observation. Never requests media/license data,
++    // reads a URL/DOM id/text, hooks EME, or changes playback or browser settings.
++    // A page can falsify JavaScript results: hosts must validate this fixed schema
++    // and must not treat it as independent proof of a license or physical HDR.
++    const KEY = Symbol.for('ty.playback.watch.v1');
++    try { if (window[KEY]) {
++        Object.defineProperty(window, '__tyPlaybackWatch', { value: window[KEY], configurable: true });
++        return { schema: 1, installed: true };
++    } } catch (_) { return { schema: 1, installed: false }; }
++    const TYPES = ['encrypted', 'waitingforkey', 'error', 'loadedmetadata', 'playing',
++        'waiting', 'stalled', 'emptied', 'loadstart', 'ended', 'pause', 'abort'];
++    const STOP_REASONS = ['manual', 'navigation', 'pagehide', 'timeout', 'host-stop'];
++    const DEFAULTS = { durationMs: 120000, maxVideos: 8, maxEvents: 128 };
++    let options = { ...DEFAULTS }, running = false, reason = 'idle', began = 0,
++        elapsed = 0, timer = null, records = [], known = new WeakMap(), events = [],
++        inspectedDocuments = 0, blockedFrames = 0, truncated = false, droppedEvents = 0, generation = 0;
++    const life = [];
++    function clock() {
++        try { const n = performance.now(); return Number.isFinite(n) ? n : 0; } catch (_) { return 0; }
++    }
++    function tick() {
++        if (running) elapsed = Math.min(options.durationMs, Math.max(elapsed, clock() - began, 0));
++        return elapsed;
++    }
++    function number(get, min, max, integer = false) {
++        try { const n = get(); return typeof n === 'number' && Number.isFinite(n) &&
++            n >= min && n <= max && (!integer || Number.isInteger(n)) ? n : null; } catch (_) { return null; }
++    }
++    function boolean(get) {
++        try { const value = get(); return typeof value === 'boolean' ? value : null; } catch (_) { return null; }
++    }
++    function present(el) { try { return el.isConnected === true; } catch (_) { return false; } }
++    function snapshot(record) {
++        const el = record.element;
++        if (!el) return { ...record.last, present: false };
++        let quality = null;
++        try { if (typeof el.getVideoPlaybackQuality === 'function') quality = el.getVideoPlaybackQuality(); } catch (_) {}
++        return { slot: record.slot, present: present(el),
++            time: number(() => el.currentTime, 0, 1e12), rate: number(() => el.playbackRate, -16, 16),
++            width: number(() => el.videoWidth, 0, 131072, true), height: number(() => el.videoHeight, 0, 131072, true),
++            paused: boolean(() => el.paused), seeking: boolean(() => el.seeking), ended: boolean(() => el.ended),
++            readyState: number(() => el.readyState, 0, 4, true), networkState: number(() => el.networkState, 0, 3, true),
++            frames: number(() => quality && quality.totalVideoFrames, 0, Number.MAX_SAFE_INTEGER, true),
++            dropped: number(() => quality && quality.droppedVideoFrames, 0, Number.MAX_SAFE_INTEGER, true),
++            mediaKeysAttached: boolean(() => !!el.mediaKeys), errorCode: number(() => el.error && el.error.code, 1, 4, true) };
++    }
++    function detach(record) {
++        if (record.element) for (const [type, listener] of record.listeners) {
++            try { record.element.removeEventListener(type, listener); } catch (_) {}
++        }
++        record.listeners = [];
++        record.element = null;
++        if (record.last) record.last = { ...record.last, present: false };
++    }
++    function attach(record, el) {
++        if (record.element === el) return;
++        record.element = el;
++        record.listeners = [];
++        record.last = snapshot(record);
++        for (const type of TYPES) {
++            // Do not inspect the event object (including encrypted initData).
++            const listener = () => {
++                if (!running || record.element !== el) return;
++                if (tick() >= options.durationMs) { finish('timeout'); return; }
++                if (!present(el)) { detach(record); return; }
++                if (events.length >= options.maxEvents) {
++                    droppedEvents = Math.min(1000000, droppedEvents + 1); truncated = true; return;
++                }
++                record.last = snapshot(record);
++                events.push({ type, elapsedMs: elapsed, video: { ...record.last } });
++            };
++            try { el.addEventListener(type, listener, { passive: true }); record.listeners.push([type, listener]); }
++            catch (_) { truncated = true; }
++        }
++    }
++    function scan() {
++        const seen = new Set(), visited = new Set();
++        let docs = 0, inaccessible = 0, frameVisits = 0;
++        function inspect(doc, depth) {
++            if (!doc || visited.has(doc)) return;
++            if (docs >= 16) { truncated = true; return; }
++            visited.add(doc); docs++;
++            try {
++                const videos = doc.querySelectorAll('video');
++                // Only 8 lifetime slots; never enumerate an unbounded node list.
++                const count = Math.min(videos.length, 9);
++                if (videos.length > 8) truncated = true;
++                for (let i = 0; i < count; i++) {
++                    const el = videos[i];
++                    if (!present(el)) continue;
++                    let record = known.get(el);
++                    if (!record) {
++                        if (records.length >= options.maxVideos) { truncated = true; continue; }
++                        record = { slot: records.length + 1, element: null, listeners: [], last: null };
++                        known.set(el, record); records.push(record);
++                    }
++                    attach(record, el); record.last = snapshot(record); seen.add(record);
++                }
++                const frames = doc.querySelectorAll('iframe,frame');
++                for (let i = 0; i < frames.length; i++) {
++                    if (depth >= 3 || frameVisits >= 32) { truncated = true; break; }
++                    frameVisits++;
++                    try { const child = frames[i].contentDocument; if (child) inspect(child, depth + 1); else inaccessible++; }
++                    catch (_) { inaccessible++; }
++                }
++            } catch (_) { truncated = true; }
++        }
++        inspect(document, 0);
++        for (const record of records) if (!seen.has(record)) detach(record);
++        inspectedDocuments = docs; blockedFrames = Math.min(32, inaccessible);
++    }
++    function output(ok = reason !== 'unavailable', override = null) {
++        return { schema: 1, ok, running, reason: override || reason, elapsedMs: elapsed,
++            durationMs: options.durationMs, maxVideos: options.maxVideos, maxEvents: options.maxEvents,
++            inspectedDocuments, blockedFrames, truncated, droppedEvents,
++            videos: records.map(record => ({ ...record.last })),
++            events: events.map(event => ({ type: event.type, elapsedMs: event.elapsedMs, video: { ...event.video } })) };
++    }
++    function finish(why) {
++        if (!running) return output();
++        tick();
++        // Keep the last observed media state. Teardown must not query unloading
++        // pages or turn a stop operation into another page observation.
++        running = false; reason = why;
++        if (timer !== null) { try { clearTimeout(timer); } catch (_) {} timer = null; }
++        for (const [type, listener] of life) { try { window.removeEventListener(type, listener); } catch (_) {} }
++        life.length = 0;
++        for (const record of records) {
++            const last = record.last;
++            detach(record);
++            record.last = last; // present means last observed, not presence after stop.
++        }
++        return output();
++    }
++    function validate(value) {
++        if (value === undefined) return { ...DEFAULTS };
++        if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
++        try {
++            const result = { ...DEFAULTS };
++            for (const key of Reflect.ownKeys(value)) {
++                if (typeof key !== 'string' || !Object.prototype.hasOwnProperty.call(DEFAULTS, key)) return null;
++                const descriptor = Object.getOwnPropertyDescriptor(value, key);
++                if (!descriptor || !Object.prototype.hasOwnProperty.call(descriptor, 'value')) return null;
++                const n = descriptor.value, limit = key === 'durationMs' ? 120000 : key === 'maxVideos' ? 8 : 128;
++                if (!Number.isInteger(n) || n < (key === 'durationMs' ? 1000 : 1) || n > limit) return null;
++                result[key] = n;
++            }
++            return result;
++        } catch (_) { return null; }
++    }
++    function sample() {
++        if (!running) return output();
++        if (tick() >= options.durationMs) return finish('timeout');
++        scan(); reason = 'sample'; return output();
++    }
++    const api = Object.freeze({
++        start(value) {
++            const next = validate(value);
++            if (!next) return output(false, 'invalid-options');
++            if (running) return output(false, 'already-running');
++            options = next; records = []; known = new WeakMap(); events = [];
++            inspectedDocuments = 0; blockedFrames = 0; truncated = false; droppedEvents = 0;
++            began = clock(); elapsed = 0; running = true; reason = 'started';
++            const owner = ++generation;
++            try {
++                for (const [type, why] of [['pagehide', 'pagehide'], ['beforeunload', 'navigation'], ['popstate', 'navigation'], ['hashchange', 'navigation']]) {
++                    const listener = () => { if (generation === owner) finish(why); };
++                    window.addEventListener(type, listener, { passive: true }); life.push([type, listener]);
++                }
++                timer = setTimeout(() => { if (generation === owner) finish('timeout'); }, options.durationMs);
++                scan();
++                return output();
++            } catch (_) { return finish('unavailable'); }
++        },
++        sample,
++        report: sample,
++        stop(value = 'manual') { return finish(STOP_REASONS.includes(value) ? value : 'manual'); }
++    });
++    try {
++        Object.defineProperty(window, KEY, { value: api });
++        Object.defineProperty(window, '__tyPlaybackWatch', { value: api, configurable: true });
++        return { schema: 1, installed: true };
++    } catch (_) { return { schema: 1, installed: false }; }
++})();
+--- /dev/null
++++ b/package/PlaybackWatchFixture.html
+@@ -0,0 +1,18 @@
++<!doctype html><meta charset="utf-8"><title>Ty playback watch owned fixture</title>
++<p>Local diagnostic fixture. Synthetic events do not test a DRM license.</p>
++<video muted playsinline preload="none" id="TY_PRIVATE_WATCH_SENTINEL"></video>
++<script>
++window.tyScheduleWatchFixture=function(){
++  const v=document.querySelector('video');
++  let attempts=0;
++  const awaitObserver=setInterval(()=>{
++    if(++attempts>100){clearInterval(awaitObserver);return;}
++    if(!window.__tyPlaybackWatch||!window.__tyPlaybackWatch.report().running)return;
++    clearInterval(awaitObserver);
++    setTimeout(()=>{v.dispatchEvent(new Event('encrypted'));v.dispatchEvent(new Event('waitingforkey'));},300);
++    setTimeout(()=>v.dispatchEvent(new Event('stalled')),600);
++  },100);
++  addEventListener('pagehide',()=>clearInterval(awaitObserver),{once:true});
++  return true;
++};
++</script>
+--- /dev/null
++++ b/tests/playback_watch_test.js
+@@ -0,0 +1,222 @@
++'use strict';
++const fs = require('fs'), path = require('path'), vm = require('vm'), assert = require('assert');
++const source = fs.readFileSync(path.join(__dirname, '../package/PlaybackWatch.js'), 'utf8');
++const clone = value => JSON.parse(JSON.stringify(value));
++let passed = 0;
++function test(name, action) { action(); passed++; console.log('PASS: ' + name); }
++class Events {
++    constructor() { this.listeners = new Map(); this.history = []; }
++    addEventListener(type, fn, options) {
++        assert.equal(options.passive, true);
++        if (!this.listeners.has(type)) this.listeners.set(type, new Set());
++        this.listeners.get(type).add(fn); this.history.push({ type, fn });
++    }
++    removeEventListener(type, fn) { this.listeners.get(type)?.delete(fn); }
++    emit(type, value) { for (const fn of [...(this.listeners.get(type) || [])]) fn(value); }
++    count() { return [...this.listeners.values()].reduce((n, listeners) => n + listeners.size, 0); }
++}
++class Video extends Events {
++    constructor() {
++        super(); this.isConnected = true; this.currentTime = 12; this.playbackRate = 1;
++        this.videoWidth = 1920; this.videoHeight = 1080; this.paused = false;
++        this.seeking = false; this.ended = false; this.readyState = 4; this.networkState = 1;
++        this.mediaKeys = {}; this.error = null; this.frames = 360; this.dropped = 0;
++    }
++    getVideoPlaybackQuality() { return { totalVideoFrames: this.frames, droppedVideoFrames: this.dropped }; }
++}
++function setup(videos = [new Video()]) {
++    let now = 0, serial = 0, queries = 0;
++    const timers = new Map(), allTimers = [], win = new Events();
++    const doc = { videos, frames: [], querySelectorAll(type) { queries++; return type === 'video' ? this.videos : this.frames; } };
++    const forbidden = () => { throw Error('SECRET: forbidden operation'); };
++    for (const name of ['cookie', 'URL', 'title', 'body', 'documentElement']) Object.defineProperty(doc, name, { get: forbidden });
++    const context = vm.createContext({ window: win, document: doc, performance: { now: () => now },
++        fetch: forbidden, XMLHttpRequest: forbidden, localStorage: new Proxy({}, { get: forbidden }),
++        navigator: new Proxy({}, { get: forbidden }),
++        setTimeout(fn, ms) { const id = ++serial; timers.set(id, { fn, due: now + ms }); allTimers.push(fn); return id; },
++        clearTimeout(id) { timers.delete(id); } });
++    const installed = clone(vm.runInContext(source, context));
++    assert.deepEqual(installed, { schema: 1, installed: true });
++    return { win, doc, context, api: win.__tyPlaybackWatch, timers, allTimers,
++        queryCount: () => queries,
++        time(value) { now = value; },
++        advance(ms) {
++            now += ms;
++            for (const [id, task] of [...timers]) if (task.due <= now) { timers.delete(id); task.fn(); }
++        } };
++}
++function checkSchema(value) {
++    assert.deepEqual(Object.keys(value).sort(), ['schema', 'ok', 'running', 'reason', 'elapsedMs', 'durationMs',
++        'maxVideos', 'maxEvents', 'inspectedDocuments', 'blockedFrames', 'truncated', 'droppedEvents', 'videos', 'events'].sort());
++    assert.equal(value.schema, 1);
++    assert(value.elapsedMs >= 0 && value.elapsedMs <= value.durationMs);
++    assert(value.videos.length <= value.maxVideos && value.events.length <= value.maxEvents);
++    const fields = ['slot', 'present', 'time', 'rate', 'width', 'height', 'paused', 'seeking', 'ended',
++        'readyState', 'networkState', 'frames', 'dropped', 'mediaKeysAttached', 'errorCode'].sort();
++    for (const video of [...value.videos, ...value.events.map(event => event.video)]) {
++        assert.deepEqual(Object.keys(video).sort(), fields); assert(video.slot >= 1 && video.slot <= 8);
++    }
++}
++
++test('installation is passive; start/sample/report expose the fixed schema and measured numeric states', () => {
++    const h = setup(); assert.equal(h.queryCount(), 0); assert.equal(h.timers.size, 0);
++    checkSchema(clone(h.api.report())); assert.equal(h.api.report().reason, 'idle');
++    let result = clone(h.api.start()); checkSchema(result); assert(result.running && result.ok);
++    assert.equal(result.reason, 'started'); assert.equal(result.videos[0].width, 1920);
++    assert.equal(h.doc.videos[0].count(), 12); assert.equal(h.win.count(), 4); assert.equal(h.timers.size, 1);
++    h.advance(1000); h.doc.videos[0].currentTime = 13; h.doc.videos[0].frames = 390;
++    result = clone(h.api.sample()); assert.equal(result.elapsedMs, 1000); assert.equal(result.videos[0].frames, 390);
++    assert.equal(h.api.report().reason, 'sample');
++});
++
++test('encrypted and media events never inspect payload, page data, source URLs, keys or DOM identifiers', () => {
++    const video = new Video(), forbidden = () => { throw Error('SECRET: private'); };
++    for (const name of ['currentSrc', 'src', 'id', 'textContent', 'innerHTML', 'play', 'pause', 'load', 'setMediaKeys'])
++        Object.defineProperty(video, name, { get: forbidden });
++    video.mediaKeys = new Proxy({}, { get: forbidden });
++    const h = setup([video]); h.api.start();
++    const event = new Proxy({}, { get: forbidden, ownKeys: forbidden });
++    for (const name of ['encrypted', 'waitingforkey', 'error', 'loadedmetadata', 'playing', 'waiting', 'stalled', 'emptied', 'loadstart', 'ended', 'pause', 'abort']) video.emit(name, event);
++    const result = clone(h.api.sample()); checkSchema(result); assert.equal(result.events.length, 12);
++    assert(!JSON.stringify(result).includes('SECRET')); assert(result.events.every(e => e.video.mediaKeysAttached));
++});
++
++test('options reject unknown fields, invalid bounds, accessors, symbols and arrays without disturbing running work', () => {
++    const h = setup(); h.api.start({ durationMs: 2000, maxVideos: 2, maxEvents: 3 });
++    const accessor = {}; Object.defineProperty(accessor, 'durationMs', { get() { throw Error('must not read'); } });
++    const hidden = {}; Object.defineProperty(hidden, 'secret', { value: 'SECRET' });
++    const invalid = [null, [], true, 'SECRET', 12, { durationMs: 999 }, { durationMs: 120001 },
++        { durationMs: NaN }, { durationMs: Infinity }, { maxVideos: 0 }, { maxVideos: 9 }, { maxEvents: 129 },
++        { maxEvents: 0 }, { maxEvents: 1.5 }, { extra: 'SECRET' }, { [Symbol('SECRET')]: 1 }, accessor, hidden];
++    for (const input of invalid) {
++        const result = clone(h.api.start(input)); assert.equal(result.ok, false); assert.equal(result.reason, 'invalid-options');
++        assert.equal(result.durationMs, 2000); assert.equal(result.running, true); assert.equal(h.timers.size, 1);
++        assert(!JSON.stringify(result).includes('SECRET'));
++    }
++});
++
++test('duplicate start preserves current events, deadline and listeners', () => {
++    const h = setup(); h.api.start({ durationMs: 2000 }); h.doc.videos[0].emit('playing'); h.advance(1000);
++    const result = clone(h.api.start({ durationMs: 120000 })); assert.equal(result.reason, 'already-running');
++    assert.equal(result.ok, false); assert.equal(result.events.length, 1); assert.equal(result.durationMs, 2000);
++    assert.equal(h.doc.videos[0].count(), 12); h.advance(1000); assert.equal(h.api.report().reason, 'timeout');
++});
++
++test('event history retains only its bounded prefix and counts omitted events', () => {
++    const h = setup(); h.api.start({ maxEvents: 3 });
++    for (let n = 0; n < 100; n++) h.doc.videos[0].emit('waiting');
++    const result = clone(h.api.sample()); assert.equal(result.events.length, 3); assert.equal(result.droppedEvents, 97);
++    assert.equal(result.truncated, true); assert.equal(result.running, true); checkSchema(result);
++});
++
++test('eight lifetime slots cap listeners and replacement churn; slots do not get reused for another element', () => {
++    const initial = Array.from({ length: 20 }, () => new Video()), h = setup(initial);
++    const result = clone(h.api.start()); assert.equal(result.videos.length, 8); assert(result.truncated);
++    assert.equal(initial.reduce((n, video) => n + video.count(), 0), 8 * 12);
++    initial.forEach(video => { video.isConnected = false; }); h.doc.videos = [new Video()];
++    const after = clone(h.api.sample()); assert(after.videos.every(video => !video.present));
++    assert.equal(h.doc.videos[0].count(), 0); assert.equal(initial.reduce((n, video) => n + video.count(), 0), 0);
++});
++
++test('a removed element detaches then can reappear under its same local slot', () => {
++    const video = new Video(), h = setup([video]); h.api.start(); h.doc.videos = [];
++    assert.equal(h.api.sample().videos[0].present, false); assert.equal(video.count(), 0);
++    h.doc.videos = [video]; const result = h.api.sample(); assert.equal(result.videos[0].slot, 1);
++    assert.equal(result.videos[0].present, true); assert.equal(video.count(), 12);
++});
++
++test('newly discovered media gets a new slot and source boundary events remain visible', () => {
++    const h = setup(); h.api.start(); h.doc.videos.push(new Video()); h.api.sample();
++    h.doc.videos[1].emit('emptied'); h.doc.videos[1].emit('loadedmetadata');
++    const result = h.api.sample(); assert.equal(result.videos.length, 2); assert.equal(result.events[0].video.slot, 2);
++    assert.deepEqual(clone(result.events.map(event => event.type)), ['emptied', 'loadedmetadata']);
++});
++
++test('same-origin frames are read but inaccessible frames are counted without details', () => {
++    const h = setup([]), child = { querySelectorAll: name => name === 'video' ? [new Video()] : [] };
++    h.doc.frames = [{ contentDocument: child }, { get contentDocument() { throw Error('SECRET: cross-origin'); } }, { contentDocument: null }];
++    const result = clone(h.api.start()); assert.equal(result.inspectedDocuments, 2); assert.equal(result.blockedFrames, 2);
++    assert.equal(result.videos.length, 1); assert(!JSON.stringify(result).includes('SECRET'));
++});
++
++test('frame scans have depth, document and frame-visit bounds even with cycles', () => {
++    const h = setup([]), children = Array.from({ length: 40 }, () => ({ querySelectorAll: () => [] }));
++    h.doc.frames = children.map(contentDocument => ({ contentDocument }));
++    h.doc.frames.push({ contentDocument: h.doc });
++    const result = h.api.start(); assert.equal(result.inspectedDocuments, 16); assert(result.truncated);
++    h.api.stop(); let chain = { querySelectorAll: () => [] };
++    for (let n = 0; n < 20; n++) { const child = chain; chain = { querySelectorAll: type => type === 'video' ? [] : [{ contentDocument: child }] }; }
++    h.doc.frames = [{ contentDocument: chain }]; const depth = h.api.start(); assert.equal(depth.inspectedDocuments, 4); assert(depth.truncated);
++});
++
++test('numeric values are bounded or unknown and page error text cannot enter a report', () => {
++    const video = new Video(); video.currentTime = NaN; video.playbackRate = Infinity;
++    video.videoWidth = 131073; video.videoHeight = -1; video.readyState = 8; video.networkState = 3.5;
++    video.paused = 'SECRET'; video.error = { code: 99, message: 'SECRET' };
++    video.getVideoPlaybackQuality = () => ({ totalVideoFrames: Number.MAX_SAFE_INTEGER + 1, droppedVideoFrames: 'SECRET' });
++    Object.defineProperty(video, 'seeking', { get() { throw Error('SECRET'); } });
++    const result = clone(setup([video]).api.start()), observed = result.videos[0];
++    for (const name of ['time', 'rate', 'width', 'height', 'readyState', 'networkState', 'paused', 'seeking', 'errorCode', 'frames', 'dropped']) assert.equal(observed[name], null, name);
++    assert(!JSON.stringify(result).includes('SECRET')); checkSchema(result);
++});
++
++test('numeric HTML media error codes are recorded without interpreting them as DRM diagnosis', () => {
++    const h = setup(); h.doc.videos[0].error = { code: 3, message: 'SECRET license text' }; h.api.start();
++    h.doc.videos[0].emit('error'); const result = h.api.report(); assert.equal(result.events[0].video.errorCode, 3);
++    assert(!JSON.stringify(result).includes('SECRET'));
++});
++
++test('manual stop removes all listeners/timers, retains evidence and does not read the page again', () => {
++    const h = setup(); h.api.start(); h.doc.videos[0].emit('playing'); const queries = h.queryCount();
++    const before = clone(h.api.stop('host-stop')); assert.equal(before.reason, 'host-stop'); assert.equal(before.running, false);
++    assert.equal(h.queryCount(), queries); assert.equal(h.timers.size, 0); assert.equal(h.win.count(), 0); assert.equal(h.doc.videos[0].count(), 0);
++    h.doc.videos[0].emit('error'); h.advance(200000); assert.deepEqual(clone(h.api.sample()), before);
++    assert.equal(h.queryCount(), queries); assert.deepEqual(clone(h.api.stop()), before);
++});
++
++test('120-second expiry tears down even without a host poll', () => {
++    const h = setup(); h.api.start(); h.advance(120001); const result = clone(h.api.report());
++    assert.equal(result.running, false); assert.equal(result.reason, 'timeout'); assert.equal(result.elapsedMs, 120000);
++    assert.equal(h.win.count(), 0); assert.equal(h.doc.videos[0].count(), 0); assert.equal(h.timers.size, 0);
++});
++
++test('a delayed expiry timer cannot keep a watch active beyond a polling/event deadline', () => {
++    const h = setup(); h.api.start({ durationMs: 1000 }); h.time(1001); h.doc.videos[0].emit('playing');
++    assert.equal(h.api.sample().reason, 'timeout'); assert.equal(h.api.sample().events.length, 0); assert.equal(h.timers.size, 0);
++});
++
++test('navigation and pagehide tear down; stale callbacks cannot stop the next run', () => {
++    for (const type of ['pagehide', 'beforeunload', 'popstate', 'hashchange']) {
++        const h = setup(); h.api.start(); const oldTimer = h.allTimers[0], oldLife = h.win.history.map(x => x.fn), oldMedia = h.doc.videos[0].history.map(x => x.fn);
++        h.win.emit(type); assert.equal(h.api.report().running, false); assert.equal(h.win.count(), 0); assert.equal(h.doc.videos[0].count(), 0);
++        h.api.start(); oldTimer(); oldLife.forEach(fn => fn()); oldMedia.forEach(fn => fn());
++        assert.equal(h.api.sample().running, true); assert.equal(h.api.sample().events.length, 0);
++    }
++});
++
++test('returned objects cannot mutate stored evidence', () => {
++    const h = setup(); h.api.start(); h.doc.videos[0].emit('playing'); const result = h.api.sample();
++    result.events[0].video.time = 999; result.videos[0].width = 999; result.events.push({ type: 'SECRET' });
++    const fresh = h.api.sample(); assert.equal(fresh.events.length, 1); assert.equal(fresh.events[0].video.time, 12); assert.equal(fresh.videos[0].width, 1920);
++});
++
++test('unknown stop reason is normalized; reinjection preserves an existing run and restores its API', () => {
++    const h = setup(); h.api.start(); const api = h.api; delete h.win.__tyPlaybackWatch;
++    assert.equal(clone(vm.runInContext(source, h.context)).installed, true); assert.strictEqual(h.win.__tyPlaybackWatch, api);
++    assert.equal(h.api.sample().running, true); assert.equal(h.timers.size, 1);
++    const result = h.api.stop('SECRET'); assert.equal(result.reason, 'manual'); assert(!JSON.stringify(result).includes('SECRET'));
++});
++
++test('listener setup failure is bounded and tears down already registered lifecycle handlers', () => {
++    const h = setup(); const add = h.win.addEventListener.bind(h.win);
++    h.win.addEventListener = (type, fn, opts) => { if (type === 'popstate') throw Error('SECRET'); add(type, fn, opts); };
++    const result = clone(h.api.start()); assert.equal(result.running, false); assert.equal(result.reason, 'unavailable');
++    assert.equal(result.ok, false); assert.equal(h.win.count(), 0); assert.equal(h.timers.size, 0); assert(!JSON.stringify(result).includes('SECRET'));
++});
++
++test('nonmonotonic clock readings do not make elapsed time negative or decrease it', () => {
++    const h = setup(); h.api.start(); h.time(500); assert.equal(h.api.sample().elapsedMs, 500);
++    h.time(-1000); assert.equal(h.api.sample().elapsedMs, 500);
++});
++
++console.log('PASS: ' + passed + ' PlaybackWatch tests. Pure simulated DOM/timers only; no service playback, license, HDR, or device result is established.');
+--- /dev/null
++++ b/tests/playback_watch_report_test.cpp
+@@ -0,0 +1,90 @@
++#include <windows.h>
++#include <winrt/base.h>
++#include "../src/PlaybackWatchReport.h"
++#include <cassert>
++#include <iostream>
++
++using namespace winrt::Windows::Data::Json;
++JsonObject Video(int slot = 1) {
++    JsonObject v;
++    v.Insert(L"slot",JsonValue::CreateNumberValue(slot));
++    v.Insert(L"present",JsonValue::CreateBooleanValue(true));
++    for (auto name : {L"time",L"rate",L"width",L"height",L"readyState",L"networkState",L"frames",L"dropped",L"errorCode"})
++        v.Insert(name,JsonValue::CreateNullValue());
++    for (auto name : {L"paused",L"seeking",L"ended",L"mediaKeysAttached"}) v.Insert(name,JsonValue::CreateNullValue());
++    v.SetNamedValue(L"time",JsonValue::CreateNumberValue(42.5));
++    v.SetNamedValue(L"width",JsonValue::CreateNumberValue(1920));
++    v.SetNamedValue(L"height",JsonValue::CreateNumberValue(1080));
++    v.SetNamedValue(L"mediaKeysAttached",JsonValue::CreateBooleanValue(true));
++    return v;
++}
++JsonObject Report() {
++    JsonObject r;
++    for (auto [name,value] : {std::pair{L"schema",1.0},{L"elapsedMs",2000.0},{L"durationMs",120000.0},
++            {L"maxVideos",8.0},{L"maxEvents",128.0},{L"inspectedDocuments",1.0},{L"blockedFrames",0.0},{L"droppedEvents",0.0}})
++        r.Insert(name,JsonValue::CreateNumberValue(value));
++    r.Insert(L"ok",JsonValue::CreateBooleanValue(true)); r.Insert(L"running",JsonValue::CreateBooleanValue(false));
++    r.Insert(L"reason",JsonValue::CreateStringValue(L"manual")); r.Insert(L"truncated",JsonValue::CreateBooleanValue(false));
++    JsonArray videos; videos.Append(Video()); r.Insert(L"videos",videos);
++    JsonObject event; event.Insert(L"type",JsonValue::CreateStringValue(L"waitingforkey"));
++    event.Insert(L"elapsedMs",JsonValue::CreateNumberValue(1000)); event.Insert(L"video",Video());
++    JsonArray events; events.Append(event); r.Insert(L"events",events);
++    return r;
++}
++int main() {
++    winrt::init_apartment();
++    auto r = Report(); auto parsed = ty::watch::Parse(r.Stringify());
++    assert(parsed.valid && parsed.ok && !parsed.running && parsed.reason == L"manual");
++    assert(parsed.elapsedMs == 2000 && parsed.eventCount == 1 && parsed.videoCount == 1);
++    for (auto text : {L"waitingforkey",L"1920 x 1080",L"Capability does not prove a successful license",L"not titles or ad/movie phases"})
++        assert(parsed.text.find(text) != std::wstring::npos);
++    // Unknown fields are ignored everywhere, never rendered.
++    r.Insert(L"url",JsonValue::CreateStringValue(L"https://SECRET-TOP/?cookie=SECRET"));
++    r.GetNamedArray(L"videos").GetObjectAt(0).Insert(L"title",JsonValue::CreateStringValue(L"SECRET-TITLE"));
++    auto e = r.GetNamedArray(L"events").GetObjectAt(0);
++    e.Insert(L"message",JsonValue::CreateStringValue(L"SECRET-ERROR"));
++    e.GetNamedObject(L"video").Insert(L"key",JsonValue::CreateStringValue(L"SECRET-KEY"));
++    parsed = ty::watch::Parse(r.Stringify()); assert(parsed.valid && parsed.text.find(L"SECRET") == std::wstring::npos);
++    // Rejected operation remains a valid report, and preserves running state.
++    r = Report(); r.SetNamedValue(L"ok",JsonValue::CreateBooleanValue(false));
++    r.SetNamedValue(L"running",JsonValue::CreateBooleanValue(true)); r.SetNamedValue(L"reason",JsonValue::CreateStringValue(L"already-running"));
++    parsed = ty::watch::Parse(r.Stringify()); assert(parsed.valid && !parsed.ok && parsed.running);
++    for (auto field : {L"reason",L"schema",L"elapsedMs",L"ok",L"videos",L"events"}) {
++        r = Report(); r.Remove(field); assert(!ty::watch::Parse(r.Stringify()).valid);
++    }
++    for (auto raw : {L"null",L"[]",L"not-json",L"{",L"{\"schema\":NaN}",L"\"{}\""})
++        assert(!ty::watch::Parse(raw).valid);
++    for (auto field : {L"schema",L"elapsedMs",L"maxVideos",L"maxEvents",L"durationMs",L"inspectedDocuments",L"blockedFrames",L"droppedEvents"}) {
++        r = Report(); r.SetNamedValue(field,JsonValue::CreateBooleanValue(true)); assert(!ty::watch::Parse(r.Stringify()).valid);
++        r = Report(); r.SetNamedValue(field,JsonValue::CreateNumberValue(-1)); assert(!ty::watch::Parse(r.Stringify()).valid);
++    }
++    for (auto [field,value] : {std::pair{L"schema",2.0},{L"durationMs",120001.0},{L"maxVideos",9.0},{L"maxEvents",129.0},
++            {L"inspectedDocuments",17.0},{L"blockedFrames",33.0},{L"droppedEvents",1000001.0},{L"elapsedMs",120001.0}}) {
++        r = Report(); r.SetNamedValue(field,JsonValue::CreateNumberValue(value)); assert(!ty::watch::Parse(r.Stringify()).valid);
++    }
++    r = Report(); r.SetNamedValue(L"reason",JsonValue::CreateStringValue(L"SECRET-REASON"));
++    parsed = ty::watch::Parse(r.Stringify()); assert(!parsed.valid && parsed.reason == L"invalid_report" && parsed.text.find(L"SECRET") == std::wstring::npos);
++    r = Report(); r.GetNamedArray(L"events").GetObjectAt(0).SetNamedValue(L"type",JsonValue::CreateStringValue(L"SECRET-EVENT"));
++    assert(!ty::watch::Parse(r.Stringify()).valid);
++    for (auto field : {L"slot",L"time",L"width",L"height",L"readyState",L"networkState",L"frames",L"dropped",L"errorCode"}) {
++        r = Report(); r.GetNamedArray(L"videos").GetObjectAt(0).SetNamedValue(field,JsonValue::CreateStringValue(L"SECRET-NUMBER"));
++        parsed = ty::watch::Parse(r.Stringify()); assert(!parsed.valid && parsed.text.find(L"SECRET") == std::wstring::npos);
++    }
++    r = Report(); r.GetNamedArray(L"videos").GetObjectAt(0).SetNamedValue(L"paused",JsonValue::CreateStringValue(L"true")); assert(!ty::watch::Parse(r.Stringify()).valid);
++    r = Report(); r.GetNamedArray(L"videos").GetObjectAt(0).SetNamedValue(L"frames",JsonValue::CreateNumberValue(0.5)); assert(!ty::watch::Parse(r.Stringify()).valid);
++    r = Report(); r.GetNamedArray(L"videos").GetObjectAt(0).SetNamedValue(L"width",JsonValue::CreateNumberValue(131073)); assert(!ty::watch::Parse(r.Stringify()).valid);
++    r = Report(); r.GetNamedArray(L"videos").GetObjectAt(0).SetNamedValue(L"errorCode",JsonValue::CreateNumberValue(0)); assert(!ty::watch::Parse(r.Stringify()).valid);
++    r = Report(); r.GetNamedArray(L"videos").Append(Video()); assert(!ty::watch::Parse(r.Stringify()).valid);
++    r = Report(); for (int i=2;i<=9;++i) r.GetNamedArray(L"videos").Append(Video(i)); assert(!ty::watch::Parse(r.Stringify()).valid);
++    r = Report(); e = r.GetNamedArray(L"events").GetObjectAt(0);
++    for (int i=1;i<129;++i) r.GetNamedArray(L"events").Append(e); assert(!ty::watch::Parse(r.Stringify()).valid);
++    r = Report(); r.GetNamedArray(L"events").GetObjectAt(0).SetNamedValue(L"elapsedMs",JsonValue::CreateNumberValue(2001)); assert(!ty::watch::Parse(r.Stringify()).valid);
++    r = Report(); e = JsonObject::Parse(r.GetNamedArray(L"events").GetObjectAt(0).Stringify());
++    e.SetNamedValue(L"elapsedMs",JsonValue::CreateNumberValue(999)); r.GetNamedArray(L"events").Append(e); assert(!ty::watch::Parse(r.Stringify()).valid);
++    r = Report(); r.SetNamedValue(L"events",JsonArray{}); r.SetNamedValue(L"videos",JsonArray{});
++    r.SetNamedValue(L"reason",JsonValue::CreateStringValue(L"idle")); parsed=ty::watch::Parse(r.Stringify()); assert(parsed.valid && parsed.videoCount==0 && parsed.eventCount==0);
++    assert(!ty::watch::Parse(winrt::hstring(std::wstring(65537,L' '))).valid);
++    std::wstring nested=L"{\"unknown\":"; for(int i=0;i<13;++i)nested+=L"[";nested+=L"0";for(int i=0;i<13;++i)nested+=L"]";nested+=L"}";
++    assert(!ty::watch::Parse(winrt::hstring(nested)).valid);
++    std::cout << "Playback watch report parser: bounded schema, rejected cases and privacy assertions passed.\n";
++}
+--- /dev/null
++++ b/tests/playback_watch_browser_test.py
+@@ -0,0 +1,59 @@
++"""Disposable Edge profile, owned routed assets only; no user or streaming account."""
++import json
++from pathlib import Path
++from playwright.sync_api import sync_playwright
++
++ROOT=Path(__file__).resolve().parent.parent
++checks=[]
++def require(name,value):
++    checks.append({'name':name,'passed':bool(value)})
++    assert value,name
++
++with sync_playwright() as p:
++    browser=p.chromium.launch(channel='msedge',headless=True,args=['--disable-gpu','--no-first-run','--autoplay-policy=no-user-gesture-required'])
++    context=browser.new_context(service_workers='block')
++    requests=[]
++    def route(r):
++        url=r.request.url
++        requests.append(url)
++        if url=='http://ty-watch-owned.test/':
++            r.fulfill(body='<video id="PRIVATE_SENTINEL" muted autoplay loop src="/Test-SDR.mp4"></video>',content_type='text/html')
++        elif url=='http://ty-watch-owned.test/Test-SDR.mp4':
++            r.fulfill(path=str(ROOT/'package/Test-SDR.mp4'),content_type='video/mp4')
++        else:r.abort()
++    context.route('**/*',route)
++    page=context.new_page()
++    page.goto('http://ty-watch-owned.test/')
++    page.wait_for_function('document.querySelector("video").currentTime>0.15')
++    script=(ROOT/'package/PlaybackWatch.js').read_text()
++    page.evaluate(script)
++    first=page.evaluate('__tyPlaybackWatch.start({durationMs:4000})')
++    require('Observer starts on a playing owned SDR file',first['ok'] and first['running'] and len(first['videos'])==1)
++    page.wait_for_timeout(1100)
++    second=page.evaluate('__tyPlaybackWatch.sample()')
++    require('Real video timeline advances during passive watch',second['videos'][0]['time']>first['videos'][0]['time'])
++    require('Decoded frame count advances during passive watch',second['videos'][0]['frames']>first['videos'][0]['frames'])
++    require('Observation keeps video playing',second['videos'][0]['paused'] is False)
++    page.evaluate('document.querySelector("video").dispatchEvent(new Event("waitingforkey"))')
++    observed=page.evaluate('__tyPlaybackWatch.sample()')
++    require('Synthetic key-wait event is recorded',any(x['type']=='waitingforkey' for x in observed['events']))
++    stopped=page.evaluate('__tyPlaybackWatch.stop("manual")')
++    require('Manual stop completes',not stopped['running'] and stopped['reason']=='manual')
++    page.evaluate('document.querySelector("video").dispatchEvent(new Event("stalled"))')
++    require('Stopped watch retains snapshot without new events',page.evaluate('__tyPlaybackWatch.sample()')==stopped)
++    require('No DOM ID or source URL in reports','PRIVATE_SENTINEL' not in json.dumps(observed) and 'Test-SDR' not in json.dumps(observed))
++    page.evaluate('__tyPlaybackWatch.start({durationMs:1000})')
++    page.wait_for_timeout(1250)
++    expired=page.evaluate('__tyPlaybackWatch.report()')
++    require('Watch expires without host polling',not expired['running'] and expired['reason']=='timeout')
++    page.evaluate('__tyPlaybackWatch.start({durationMs:10000})')
++    page.evaluate('location.hash="different"')
++    page.wait_for_timeout(50)
++    changed=page.evaluate('__tyPlaybackWatch.report()')
++    require('Same-document navigation stops the watch',not changed['running'] and changed['reason']=='navigation')
++    require('All page requests used owned local fixtures',all(x.startswith('http://ty-watch-owned.test/') for x in requests))
++    context.close();browser.close()
++report={'passed':True,'checks':checks,'scope':'Isolated Edge DOM and actual owned SDR decode with software rendering; synthetic key-wait event, not protected playback or HDR.'}
++out=ROOT/'evidence/release-2.23/playback-watch-browser.json';out.parent.mkdir(parents=True,exist_ok=True)
++out.write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
++print(json.dumps(report,indent=2))
+--- /dev/null
++++ b/tests/Invoke-PlaybackWatchCheck.ps1
+@@ -0,0 +1,97 @@
++[CmdletBinding()]
++param(
++    [string]$PackageName = 'Ty.HDR.UwpBrowser',
++    [ValidateRange(30, 300)][int]$TimeoutSeconds = 180,
++    [string]$OutputDirectory = ''
++)
++
++# External test harness. Activates the installed app's owned-fixture check only;
++# it never inspects browser page text, cookies, accounts or other applications.
++$ErrorActionPreference = 'Stop'
++if ([string]::IsNullOrWhiteSpace($OutputDirectory)) { $OutputDirectory = Join-Path (Join-Path $PSScriptRoot 'playback-watch-results') ([datetime]::UtcNow.ToString('yyyyMMddTHHmmssfffZ')+'-'+[guid]::NewGuid().ToString('N')) }
++if ((Test-Path -LiteralPath (Join-Path $OutputDirectory 'activation.json')) -or (Test-Path -LiteralPath (Join-Path $OutputDirectory 'playback-watch-check.json'))) { throw 'Keep the existing evidence and choose a new output directory.' }
++if (-not ('TyPlaybackWatchTests.Activator' -as [type])) {
++    Add-Type -TypeDefinition @'
++using System;
++using System.Runtime.InteropServices;
++namespace TyPlaybackWatchTests {
++    [ComImport, Guid("2E941141-7F97-4756-BA1D-9DECDE894A3D"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
++    interface IApplicationActivationManager {
++        [PreserveSig] int ActivateApplication([MarshalAs(UnmanagedType.LPWStr)] string appId,
++            [MarshalAs(UnmanagedType.LPWStr)] string arguments, uint options, out uint processId);
++        [PreserveSig] int ActivateForFile([MarshalAs(UnmanagedType.LPWStr)] string appId, IntPtr items,
++            [MarshalAs(UnmanagedType.LPWStr)] string verb, out uint processId);
++        [PreserveSig] int ActivateForProtocol([MarshalAs(UnmanagedType.LPWStr)] string appId, IntPtr items, out uint processId);
++    }
++    [ComImport, Guid("45BA127D-10A8-46EA-8AB7-56EA9078943C")]
++    class ApplicationActivationManager {}
++    public static class Activator {
++        public static uint Activate(string appId) {
++            var instance = new ApplicationActivationManager();
++            try {
++                uint processId;
++                Marshal.ThrowExceptionForHR(((IApplicationActivationManager)instance)
++                    .ActivateApplication(appId, "--playback-watch-check", 0, out processId));
++                return processId;
++            } finally { Marshal.FinalReleaseComObject(instance); }
++        }
++    }
++}
++'@
++}
++
++$packages = @(Get-AppxPackage -Name $PackageName | Where-Object { -not $_.IsFramework })
++if ($packages.Count -ne 1) { throw "Expected one installed package named $PackageName." }
++$package = $packages[0]
++$executable = [IO.Path]::GetFullPath((Join-Path $package.InstallLocation 'TyUwpBrowser.exe'))
++$reportPath = Join-Path $env:LOCALAPPDATA ('Packages\' + $package.PackageFamilyName + '\LocalState\playback-watch-check.json')
++$priorWrite = [DateTime]::MinValue
++if (Test-Path -LiteralPath $reportPath) { $priorWrite = (Get-Item -LiteralPath $reportPath).LastWriteTimeUtc }
++New-Item -ItemType Directory -Path $OutputDirectory -Force | Out-Null
++$started = [DateTime]::UtcNow
++$appProcessId = [TyPlaybackWatchTests.Activator]::Activate($package.PackageFamilyName + '!App')
++$process = Get-Process -Id $appProcessId
++if (-not [string]::Equals($process.Path, $executable, [StringComparison]::OrdinalIgnoreCase)) {
++    throw 'Activated process does not match the installed executable.'
++}
++$processStart = $process.StartTime.ToUniversalTime()
++$fresh = $false
++$report = $null
++$deadline = $started.AddSeconds($TimeoutSeconds)
++do {
++    if (Test-Path -LiteralPath $reportPath) {
++        $fresh = (Get-Item -LiteralPath $reportPath).LastWriteTimeUtc -gt $priorWrite
++        if ($fresh) {
++            # The app writes asynchronously. A newly created but incomplete file
++            # is not a completed report; retry parsing inside the same deadline.
++            try { $report = Get-Content -LiteralPath $reportPath -Raw | ConvertFrom-Json }
++            catch { $report = $null }
++            if ($null -ne $report -and $null -ne $report.passed -and $null -ne $report.checks) { break }
++        }
++    }
++    Start-Sleep -Milliseconds 250
++} while ([DateTime]::UtcNow -lt $deadline)
++
++$valid = $null -ne $report -and $null -ne $report.passed -and $null -ne $report.checks
++if ($valid) {
++    Copy-Item -LiteralPath $reportPath -Destination (Join-Path $OutputDirectory 'playback-watch-check.json') -Force
++}
++$checks = @()
++if ($valid) { $checks = @($report.checks) }
++$passed = $valid -and $report.passed -eq $true -and $checks.Count -ge 8 -and
++    @($checks | Where-Object { $_.passed -ne $true }).Count -eq 0
++$result = [pscustomobject]@{
++    StartedUtc = $started.ToString('o')
++    FinishedUtc = [DateTime]::UtcNow.ToString('o')
++    PackageVersion = $package.Version.ToString()
++    AppProcessId = $appProcessId
++    ProcessStartedUtc = $processStart.ToString('o')
++    ExecutableSha256 = (Get-FileHash -LiteralPath $executable -Algorithm SHA256).Hash
++    FreshCompleteReport = $valid
++    CheckCount = $checks.Count
++    Passed = $passed
++    Scope = 'Owned packaged HTTPS fixtures; native playback observer, synthetic media events, bounded stop and stale page rejection. No subscription playback, physical HDR, or Save picker interaction.'
++}
++$result | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $OutputDirectory 'activation.json') -Encoding UTF8
++$result | Format-List
++if (-not $passed) { throw 'Playback watch check failed or timed out; inspect the saved report.' }
+--- /dev/null
++++ b/tests/Verify-Release223.py
+@@ -0,0 +1,50 @@
++"""Verify the 2.23 staged release; --installed additionally verifies registration/payload."""
++import argparse
++import hashlib
++import json
++from pathlib import Path
++import subprocess
++import sys
++import zipfile
++
++if not __debug__:
++    raise RuntimeError('Release verification requires Python assertions enabled; do not use -O or PYTHONOPTIMIZE.')
++
++ROOT = Path(__file__).resolve().parent.parent
++parser = argparse.ArgumentParser()
++parser.add_argument('--installed', action='store_true')
++args = parser.parse_args()
++
++def sha(path):
++    with path.open('rb') as stream:
++        return hashlib.file_digest(stream, 'sha256').hexdigest()
++
++subprocess.run([sys.executable, str(ROOT / 'tests/verify_package.py')], check=True,
++               capture_output=True, text=True)
++result = json.loads((ROOT / 'evidence/package-verification.json').read_text(encoding='utf-8-sig'))
++assert result['version'] == '2.23.0.0'
++payload = {p.relative_to(ROOT / 'package').as_posix(): p for p in (ROOT / 'package').rglob('*') if p.is_file()}
++msix = ROOT / 'TyUwpBrowser-2.23.0-x64.msix'
++with zipfile.ZipFile(msix) as archive:
++    names = archive.namelist()
++    assert len(names) == len(set(n.casefold() for n in names))
++    assert archive.testzip() is None
++    assert set(names) == set(payload) | {'AppxBlockMap.xml', '[Content_Types].xml'}
++    for name, path in payload.items():
++        assert hashlib.sha256(archive.read(name)).hexdigest() == sha(path), name
++result.update(payload_files=len(payload), msix_sha256=sha(msix), installed_verified=False,
++              scope='Staged MSIX CRC, exact payload hashes, build receipt and UWP/package checks. No user data or playback.')
++if args.installed:
++    pkg = json.loads(subprocess.check_output(['powershell.exe', '-NoProfile', '-Command',
++        'Get-AppxPackage -Name Ty.HDR.UwpBrowser | Select-Object Version,InstallLocation,Status | ConvertTo-Json'], text=True))
++    assert pkg['Version'] == '2.23.0.0' and pkg['Status'] == 0, pkg
++    install = Path(pkg['InstallLocation'])
++    assert {p.relative_to(install).as_posix() for p in install.rglob('*') if p.is_file()} == set(payload)
++    for name, path in payload.items():
++        assert sha(install / name) == sha(path), name
++    result.update(installed_verified=True, installed_path=str(install), installed_status='Ok',
++                  scope='Staged and installed payload hashes, registration, build receipt and package checks. No user data, commercial playback or physical HDR verification.')
++out = ROOT / 'evidence/release-2.23/package-verification.json'
++out.parent.mkdir(parents=True, exist_ok=True)
++out.write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
++print(json.dumps(result, indent=2))

@@ -1,0 +1,12 @@
+﻿{
+    "StartedUtc":  "2026-12-10T06:33:00.0571104Z",
+    "FinishedUtc":  "2026-12-10T06:33:09.1135119Z",
+    "PackageVersion":  "2.23.0.0",
+    "AppProcessId":  5896,
+    "ProcessStartedUtc":  "2026-12-10T06:33:00.1693038Z",
+    "ExecutableSha256":  "DC510B09DF64B8759CEE707C9FE501B29BD7FE85BEC17783FCCD25E0A023B819",
+    "FreshCompleteReport":  true,
+    "CheckCount":  8,
+    "Passed":  true,
+    "Scope":  "Owned packaged HTTPS fixtures; native playback observer, synthetic media events, bounded stop and stale page rejection. No subscription playback, physical HDR, or Save picker interaction."
+}

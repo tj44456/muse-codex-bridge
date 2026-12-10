@@ -1,0 +1,67 @@
+{
+  "version": "1.2.0",
+  "versionCode": 3,
+  "artifactSha256": "1aeeaa9dc149ef8c4a2edc87addf7b57c1f466eaf35f0fe04769582460b4e86d",
+  "artifactBytes": 103205,
+  "package": "com.ty.questbrowser",
+  "minSdk": 32,
+  "targetSdk": 34,
+  "allowBackup": false,
+  "debuggable": false,
+  "testOnly": false,
+  "components": [
+    {
+      "kind": "activity",
+      "name": ".BrowserActivity",
+      "exported": true
+    },
+    {
+      "kind": "activity",
+      "name": ".LocalMediaActivity",
+      "exported": false
+    },
+    {
+      "kind": "service",
+      "name": ".VrBridgeService",
+      "exported": false
+    }
+  ],
+  "apkZipEntries": 12,
+  "zipCrcPassed": true,
+  "permissions": [
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS"
+  ],
+  "playbackWatchAssetSha256": "86149f411a32bc93415571db6c86c9f2bcc039854433c2a80792fc9fb16bdde4",
+  "playbackAndPermissionPoliciesPresent": true,
+  "singleApk": true,
+  "nativeLibraries": false,
+  "privateSigningMaterialInApk": false,
+  "passwordVaultOrCsvInApk": false,
+  "passwordManagerClassesPresent": true,
+  "signatureV3Verified": true,
+  "signerCertificateSha256": "60c6048b4b2a785aff7a75e2ea1a0ee5fdc872c4018eb1fd35da6fed6048d4ba",
+  "sameSignerAsPreviousApk": true,
+  "previousApk": "Ty-Quest-Browser-1.1.0.apk",
+  "finalDexSha1AndAdler32Verified": true,
+  "finalDexDefinedClasses": 167,
+  "referencedClassesChecked": 411,
+  "missingAndroidOrApplicationClassReferences": [],
+  "documentedDexSystemAnnotations": [
+    "Ldalvik/annotation/EnclosingClass;",
+    "Ldalvik/annotation/EnclosingMethod;",
+    "Ldalvik/annotation/InnerClass;",
+    "Ldalvik/annotation/MemberClasses;",
+    "Ldalvik/annotation/MethodParameters;",
+    "Ldalvik/annotation/Signature;",
+    "Ldalvik/annotation/Throws;"
+  ],
+  "systemAnnotationReference": "https://source.android.com/docs/core/runtime/dex-format#system-annotations",
+  "desugaredBootstrapReferencesAbsentFromDex": [
+    "java/lang/invoke/LambdaMetafactory"
+  ],
+  "scope": "Final signed APK manifest, ZIP CRC, signature, and final DEX class descriptors checked against Android API34 android.jar plus DEX-defined classes. Not Android execution, per-method API-level validation, Quest installation, Keystore/provider testing, playback testing, or a reproducibility claim."
+}
