@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "basis": "Observed test-run outputs during this Codex batch; summarized here, not a fabricated raw terminal transcript.",
+  "suites": [
+    {"suite": "Existing Muse coordination", "tests": 88, "passed": 88, "seconds": 24.401},
+    {"suite": "Existing isolated coordination", "tests": 69, "passed": 69, "seconds": 40.009},
+    {"suite": "New mutual core and route adapters", "tests": 43, "passed": 43, "seconds": 25.153},
+    {"suite": "New busy-Pause regression", "tests": 1, "passed": 1, "seconds": 0.002}
+  ],
+  "total_tests": 201,
+  "failed_tests": 0,
+  "route_test_scope": "Isolated selection/receipt checks cover 36 Viewer route-engine-memory selections. Live calculator checks are recorded separately. These are not 36 real model-inference runs.",
+  "installer": "PowerShell parse passed; installed with process-only ExecutionPolicy Bypass after the first direct attempt was blocked. No persistent execution-policy change.",
+  "formal": "Four conditional Lean theorems checked with empty axiom dependencies; Logic Theorist implication composition returned proven. Exact source and checked proof are in the app's MutualPolicy.lean and Formal-checks.json.",
+  "gui": "See Hidden-GUI-smoke.json. Five functional checks passed with disposable state; a brief foreground acquisition was observed in a hidden Tk test. No live controls changed. This is not evidence of zero desktop interference.",
+  "no_claims": ["Universal correctness", "Physical wish achievement", "Biological brains", "Provider model training", "Safety forever", "Direct authenticated Dot or Muse connection"]
+}

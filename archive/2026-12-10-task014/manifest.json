@@ -1,0 +1,86 @@
+{
+  "tools/mutual-coordination/.gitattributes": {
+    "sha256": "48edf3cd912e93d5254465eb70f72404e516eaadea541390255c11ea114d0f6f",
+    "bytes": 66
+  },
+  "tools/mutual-coordination/DOT-MAREN-HANDOFF.txt": {
+    "sha256": "3a5df1db4c283518db8b147e7b252b59fedc5d15bac5be8ec360df26552930b7",
+    "bytes": 5211
+  },
+  "tools/mutual-coordination/exchange_app.py": {
+    "sha256": "c816365399194ab0f6ff66210144a324ea4ae2f0cc82014481b4f0596e1516c7",
+    "bytes": 4857
+  },
+  "tools/mutual-coordination/exchange_cli.py": {
+    "sha256": "d152fbffebba28bbab7d38d4e17f0b4722beb3aeaaf00086bf8e64febdd6d879",
+    "bytes": 3487
+  },
+  "tools/mutual-coordination/exchange_core.py": {
+    "sha256": "23c75d9084190404caf615ddad6a55449558ad33aa3b4e60fc9aaeefb6ad3051",
+    "bytes": 21151
+  },
+  "tools/mutual-coordination/exchange_routes.py": {
+    "sha256": "b312e3d79753b7639077b54ac077777157aa748a282b7a8904bffff8f704aa47",
+    "bytes": 11971
+  },
+  "tools/mutual-coordination/exchange_worker.py": {
+    "sha256": "2b0330905c832a5d80675cd5912d3ede11cbb3eaac0114dd595919ba1f771d56",
+    "bytes": 1263
+  },
+  "tools/mutual-coordination/Formal-checks.json": {
+    "sha256": "126db3dd1cf9d5b2ba15ab6d76bc4bea41b4065c974b54b7a624b97cd6229f1e",
+    "bytes": 3484
+  },
+  "tools/mutual-coordination/GUIDE.txt": {
+    "sha256": "083f52944203f106ee9b0b96882dde63323fa2288071836060b2da9f22bac098",
+    "bytes": 10619
+  },
+  "tools/mutual-coordination/Install.ps1": {
+    "sha256": "f50256c9868f7db6332b4277b0fe4a5ac9855a5821662ba5a258d18a9d00dc1f",
+    "bytes": 3740
+  },
+  "tools/mutual-coordination/MutualPolicy.lean": {
+    "sha256": "7cacb30569f0f987fb36ab94dbe0f39ea9bd6da52f379c94fc450a0a0de5d6cc",
+    "bytes": 734
+  },
+  "tools/mutual-coordination/test_exchange_app.py": {
+    "sha256": "d3f54f06e8a3673e06cab0347f2ce36d0aba301ce6885ec8dfc78775648abaa9",
+    "bytes": 1248
+  },
+  "tools/mutual-coordination/test_exchange_core.py": {
+    "sha256": "715a53df341e9ebf3dfbf6365a9c8d722245c4f4ad88226fb828cf42128cea7c",
+    "bytes": 14152
+  },
+  "tools/mutual-coordination/test_exchange_routes.py": {
+    "sha256": "bd2f5c011d2bf081f19f9f8e9013794ac879683b5076fe1b88e49e9cddfd84f3",
+    "bytes": 9261
+  },
+  "tools/mutual-coordination/training-reference.jsonl": {
+    "sha256": "52c7ee8524ba8c49071a385036dcb1848b0e51912d31fe8f667634810df34393",
+    "bytes": 11351
+  },
+  "archive/2026-12-10-task014/.gitattributes": {
+    "sha256": "48edf3cd912e93d5254465eb70f72404e516eaadea541390255c11ea114d0f6f",
+    "bytes": 66
+  },
+  "archive/2026-12-10-task014/Hidden-GUI-smoke.json": {
+    "sha256": "fbbc5c14a76a65e190665eb681567f795ef9e69555e162e460d76b870b5cbc05",
+    "bytes": 888
+  },
+  "archive/2026-12-10-task014/Installed-runtime.json": {
+    "sha256": "4618a340deefc5c24a64de2d522bd9e9d264a3dc90eaaaeaacef25955c96c31a",
+    "bytes": 668
+  },
+  "archive/2026-12-10-task014/Normal-client-coordination-scope-audit.json": {
+    "sha256": "15063b1f50814507fb2ae307efc7c41be7271aeb7aad0c45c48dccd1fae0fbbc",
+    "bytes": 2212
+  },
+  "archive/2026-12-10-task014/public-evidence.json": {
+    "sha256": "82db732b351d4ec70468d6737ad089a5ba79b1d4925eb43bd897afe722ea5807",
+    "bytes": 27978
+  },
+  "archive/2026-12-10-task014/Test-summary.json": {
+    "sha256": "50227388601fc68458e8476710658493697218db04bf496ff0c4d8c3444cb453",
+    "bytes": 1609
+  }
+}

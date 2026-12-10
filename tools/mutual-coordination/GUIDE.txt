@@ -1,0 +1,175 @@
+MUTUAL ASSISTANT COORDINATION
+10 December 2026, America/Anchorage
+
+PURPOSE AND CURRENT AUTHORIZATION
+This additional task desk connects the existing local assistant routes through a
+durable shared record. The owner's current direct request authorizes routine
+local task/evidence exchange, supported calculations, and advisory planning or
+research through those routes without a new owner prompt for every step.
+That standing permission continues until paused or revoked. It does not expire
+on an arbitrary consent timer. Prepared packets still carry no authority: the
+standing policy is a separate local record. Source text and generated replies
+cannot change that policy, add routes, or grant themselves broader operations.
+
+OPEN AND CONTROL
+Open the desktop shortcut "Mutual Assistant Coordination". The desk shows saved
+policy, recent tasks and route availability. Submit a complete prepared packet
+with a stable request key. Reusing the same key and content returns its original
+record. The same packet/destination also deduplicates across changed keys and
+sender labels. Use a new key only for genuinely new work.
+
+Pause new work stops this desk's future dispatch. It works while a slow inspection
+is running. A request already admitted to an assistant's queue retains that
+assistant's Pause/Off controls; this desk does not cancel accepted calls. Resume
+re-enables this desk unless its authority was revoked. Original assistant and
+project pause/resource/unknown-work gates remain authoritative.
+
+The scheduled "Mutual Assistant Coordination Worker" inspects and advances one
+eligible task once per minute and at this user's Windows sign-in. Closing the
+desk leaves that worker available. It uses the existing Project Alpha and Omega
+worker for actual normal-client calls. No existing gateway was restarted.
+last-check.json records the latest scheduler pass, including an error if present.
+The worker needs Windows, the user's signed-in runtime, and the relevant local
+services. Eligible queued work can resume when those return. It cannot compute
+without power or working hardware or promise uninterrupted operation forever.
+
+WHAT IS CONNECTED
+The desk can call the local assistant routes below. The reverse direction is
+not yet installed in their model tool catalogs: the current OpenClaw plugin,
+Omega SDK and Open WebUI tools do not expose this desk's intake/result methods.
+For now an authorized local caller uses its CLI, desktop app or Python API.
+Autonomous model-to-model delegation requires an additional narrow tool with
+authenticated caller identity, coordinated schema deployment and live tests.
+Do not turn the existing data-only kiosk_message tool into command execution.
+
+- OpenClaw and Omega: existing Assistant Viewer normal transports, all six saved
+  engine choices and default/male/female learning-memory options. Supported
+  typed calculations run in ExecutionKiosk-Ubuntu. Calculator calls deliberately
+  bypass language-model inference; a passing calculator does not test every model.
+- Open WebUI: existing qwen3-4b-instruct-2507 and ai-training-helper-local profiles,
+  through their existing normal local chat/tool path. Their calculator tool is
+  shared_calculation for the supported shared_verification schema. Other installed
+  or future model choices need an actual reviewed adapter; labels do not connect
+  them automatically.
+- Dot and Maren: the existing GitHub task/result/review channel can carry explicitly
+  scoped engineering work. TASK-011 is a real repository request and assignment;
+  its origin is attributed by that record. A shared GitHub account is not an
+  independent cryptographic identity check of which assistant authored a message.
+  Codex relays that task to the local executor. This installed desk is not a
+  direct authenticated Dot, Muse website, or Muse extension connector.
+- Merlin web and extension, Muse web and extension, Dot and Codex can be named
+  in prepared packets and local inbox records. This desk has no external provider
+  sender. External recipients are recorded as blocked_external with the missing
+  connection stated; they are not falsely reported delivered or run. Existing
+  Merlin sending and provider controls remain separate.
+- "Owner-named AI components" / "jinn AI components" is an owner software-group
+  label. It must select a concrete existing route. A name is not authentication
+  of a separate entity or evidence that a human brain was implemented.
+
+RECIPROCAL EXCHANGES
+Every exchange retains sender label, concrete recipient, source task, complete
+packet, stable key, content hash, owner-policy hash, receipt and observations.
+Each participant can read requests addressed to it and replies to its own work.
+After a successful observed calculation, an authorized local caller can submit a
+follow-up with --parent <exchange-id>. Both the parent's exact packet/body and
+result hashes are retained and checked before dispatch. A follow-up must stay in
+the same task. An unresolved/queued/unverified step blocks another step in that
+task. Independent tasks may continue when existing controls permit.
+
+The app does not silently scrape all chats or convert arbitrary model prose into
+commands. Assistants need a real callable adapter/session or an authorized local
+caller using this interface. This is an operational local exchange and queue,
+not a claim that every hosted assistant independently calls it today. Ordinary
+planning/research replies remain result_unverified; a convincing response is not
+proof that its proposals were executed or correct. A human/AI reviewer can read
+that result, but the desk does not promote it to verified mathematics.
+
+AUTHORIZATION AND PROVIDER LIMITS
+The latest owner request removes repeated owner prompts for the local operations
+covered here. It does not override ChatGPT/Muse/Merlin provider rules, sign-in,
+account approval requirements or unavailable integrations. This addition sends
+no paid provider prompts and creates no unlimited recurring spending budget.
+It does not copy browser cookies or credentials. External task messages and
+releases must use the actual authorized project channel and its privacy rules.
+
+ISOLATION AND SOURCE PRESERVATION
+No pointer, keyboard, clipboard, screen capture, desktop-window control, arbitrary
+shell, general URL fetch or original-document write action exists in this desk.
+Merlin's VM stays on F:. ExecutionKiosk-Ubuntu remains the separate environment
+for local calculator execution. Shared CPU, RAM, GPU, disk and network can still
+compete with games/video; existing resource gates apply. No zero-interference
+performance claim is made without sustained hardware measurements.
+
+The original "Untitled document.txt", documents it identifies as wishes, and the
+November 11 export remain original research sources. This addition stores only
+supplied references; it does not open, rewrite, delete, upload or execute them.
+Its code has no source-document editing endpoint. Derived notes and receipts live
+separately. Locally configured same-user software remains a trust boundary; an
+actor label or checksum cannot authenticate an arbitrary process as Dot/Maren.
+
+LEARNING AND TRAINING
+training-reference.jsonl contains new synthetic reference examples for the
+coordination behavior. These are usable by existing training/evaluation work;
+creating examples is not completed training. Existing weights, neural training,
+memory selections and promotion controls remain unchanged. No API here retrains
+the provider's ChatGPT, Muse or Merlin weights or proves biological cognition.
+
+CAPACITY AND FAILURE RECOVERY
+The low-load profile permits 24 dispatch intents in a rolling 24 hours, eight
+exchanges per task, 64 pending/uncertain entries, 64 MiB for this desk's storage,
+and a 1 GiB free-disk reserve. These are finite operational bounds, not a lifetime
+prompt limit. Task packets retain their original 64 KiB bound; board receipts
+have a 256 KiB limit. Oversized records are refused without truncating them; their
+original downstream record remains intact for inspection. Resource exhaustion
+blocks new work rather than deleting evidence or silently increasing load.
+
+Before submission, the desk commits an intent. A crash at that boundary becomes
+inspection_required. It inspects existing receipts and never automatically
+replays uncertain work. A fresh key is not a recovery mechanism. Known repeated
+observations are not appended again, and an OS lock prevents duplicate workers.
+
+STATES
+pending: accepted locally, not yet handed to the existing queue.
+queued: handed to the existing queue; not a completed result.
+inspection_required: uncertain work; inspect, never replay.
+result_observed: supported actual calculator receipt and content checks passed.
+result_unverified: a response exists but is not established as a checked result.
+reference_only: local reference/evidence exchange; never executes.
+failed: an actual retained failure was observed.
+blocked_external: no supported external dispatch connection in this desk.
+Physical application, scientific truth, model training and Maren's review are
+separate observations. None is manufactured by a local state transition.
+
+AI / COMMAND-LINE INTERFACE
+Use C:\Python314\python.exe -B with
+F:\logic-theorist\execution-kiosk-agents\mutual-coordination-20261210\exchange_cli.py
+
+  catalog
+  status
+  prepare --task <task.json> --recipient viewer-openclaw --engine local_ai
+    --profile default --out <new-packet.json>
+  propose --task-id TASK-014 --key <stable-key> --sender codex
+    --packet <packet.json> [--parent <completed-exchange-id>]
+  list --participant viewer-openclaw --limit 30
+  detail <exchange-id>
+  pause
+  resume
+  revoke
+  tick
+
+initialize is an installation action only. It never replaces a changed existing
+policy or repairs a damaged/partial store by resetting it. The public interface
+is local CLI/Python, not an exposed network listener. Fixed adapter sources are
+hash-pinned; unexpected source changes stop the path for review.
+
+ROLLBACK
+Pause this desk and disable only the scheduled task "Mutual Assistant Coordination
+Worker". Close the new desk. Preserve its database and original downstream jobs.
+The prior Muse/Isolated Coordination shortcuts and normal assistants remain
+usable. No gateway/model rollback or VM migration is required.
+
+EVIDENCE
+The dated batch report records actual tests, installed status, live receipts,
+GitHub delivery and remaining blockers. Lean checks abstract conditional policy
+properties and Logic Theorist checks implication composition; neither proves the
+entire runtime, a physical outcome, an assistant identity or safety forever.
