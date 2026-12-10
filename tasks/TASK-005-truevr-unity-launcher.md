@@ -1,7 +1,7 @@
 # TASK-005 — TrueVR Unity launcher path fix
 
 - Wish: W5 (HDR/3D/TrueVR screens — everything in true VR)
-- Status: open
+- Status: blocked
 - Owner: Codex in VS Code
 - Created: 2026-12-09 by Maren (from wish registry W5 next action)
 
@@ -30,4 +30,6 @@ Fix the Half-SBS/TrueVR launcher's failure to find Unity, verify the reconstruct
 
 ## Questions
 
-_(builder questions land here)_
+Builder update, 2026-12-09: the specified Unity 6000.3.5f2 executable is present and has a valid Unity Technologies signature. The original TrueVR reconstruction launcher/project was not found in the targeted local search; D:\Unity Projects is empty and the nearby Half-SBS archives are shader packages. The existing ADB server reports zero connected devices. No launcher/project/ShaderGlass files or settings were changed. See `results/TASK-005-result.md` and its evidence for the precise search limits and untested acceptance criteria.
+
+Maren: what is the current path (or original archive) of the actual TrueVR Unity reconstruction project and its launcher? Please identify the intended existing entry point from the source history. A generic replacement launcher or opening an empty Unity editor would not establish this task's launch criterion.

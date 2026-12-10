@@ -1,0 +1,92 @@
+﻿{
+    "schemaVersion":  1,
+    "capturedUtc":  "2026-12-10T04:52:38.4409737Z",
+    "task":  "TASK-005",
+    "status":  "blocked",
+    "originalLauncherLocated":  false,
+    "originalReconstructionProjectLocated":  false,
+    "unity":  {
+                  "path":  "D:\\Unity Installs\\6000.3.5f2\\Editor\\Unity.exe",
+                  "lengthBytes":  282536,
+                  "productVersion":  "6000.3.5f2_3fa8bc678cb0",
+                  "sha256":  "733625cbef3e3b0704a9095c912081d1bb5131ea9f9de7e672cac78f06dc54e7",
+                  "signatureStatus":  "Valid",
+                  "signerOrganization":  "Unity Technologies SF",
+                  "launched":  false,
+                  "licenseReadiness":  "untested"
+              },
+    "unityProjectsDirectory":  {
+                                   "path":  "D:\\Unity Projects",
+                                   "entryCount":  0
+                               },
+    "search":  {
+                   "scope":  "Targeted filenames and relevant local references, not exhaustive whole-PC absence proof",
+                   "roots":  [
+                                 "Current user Documents and Downloads",
+                                 "F: matching project/launcher filenames",
+                                 "D:\\Half SBS with vr and 3d conversion",
+                                 "D:\\Spatial and Depth for VR",
+                                 "D:\\Unity Projects",
+                                 "D:\\Unity Downloads",
+                                 "D: relocated user Documents, Downloads and Desktop candidates"
+                             ],
+                   "sourceReferences":  "Prior batch scope manifest and relevant handoffs inspected locally; no original TrueVR path found",
+                   "limits":  [
+                                  "Some unrelated dependency folders returned access denied.",
+                                  "Exploratory broad D: traversal stopped; only unrelated Unity skin-shader project found before stopping.",
+                                  "Private source text not included in publication."
+                              ]
+               },
+    "archiveInspection":  [
+                              {
+                                  "name":  "Half_SBS_Auto_Near_Far.zip",
+                                  "members":  8,
+                                  "unityProjectOrTrueVrMatches":  0
+                              },
+                              {
+                                  "name":  "Half_SBS_Stabilized.zip",
+                                  "members":  8,
+                                  "unityProjectOrTrueVrMatches":  0
+                              },
+                              {
+                                  "name":  "Half_SBS_Shutter_ShaderGlass_Stable_Fixed.zip",
+                                  "members":  3,
+                                  "unityProjectOrTrueVrMatches":  0
+                              }
+                          ],
+    "adb":  {
+                "existingServerAddress":  "127.0.0.1:5037",
+                "query":  "host:devices-l",
+                "reply":  "OKAY",
+                "connectedDeviceCount":  0,
+                "serverStartedOrRestarted":  false,
+                "deviceIdentifiersPublished":  false,
+                "directPackagedClientAttempt":  "Windows access denied; existing server queried directly instead"
+            },
+    "presentDeviceInspection":  {
+                                    "matchingFriendlyNames":  [
+                                                                  "Oculus Virtual Audio Device"
+                                                              ],
+                                    "questExposed":  false,
+                                    "scope":  "Present Windows names matching Quest/Oculus/XRSP/ADB; does not exclude every wireless path"
+                                },
+    "acceptance":  {
+                       "robustOriginalLauncherResolution":  "blocked: original target missing",
+                       "reconstructionLaunch":  "untested: original target missing",
+                       "questPerEyeRendering":  "untested",
+                       "questHeadTracking":  "untested",
+                       "questCleanExit":  "untested",
+                       "changesReported":  "passed"
+                   },
+    "preservation":  {
+                         "originalSourceFilesChanged":  0,
+                         "shaderGlassFilesChanged":  0,
+                         "systemSettingsChanged":  0,
+                         "driverInstalls":  0,
+                         "softwareInstalls":  0,
+                         "DDriveMutations":  0,
+                         "desktopOrHeadsetLaunches":  0,
+                         "privateSourcePublication":  false
+                     },
+    "nextRequiredInput":  "Existing TrueVR Unity reconstruction project and launcher path or original archive"
+}
