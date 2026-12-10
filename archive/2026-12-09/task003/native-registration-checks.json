@@ -1,0 +1,78 @@
+{
+  "at_utc": "2026-12-10T04:54:32Z",
+  "scope": "Current registry and Edge Profile 1 metadata; framed native status in isolated homes, not a real Edge popup invocation.",
+  "registrations": {
+    "bridge": {
+      "manifest_sha256": "5507cf07b683b279176e8a8cb6979a5e539cc4553c5a78809319f73f233eed26",
+      "host_name": "org.receiver_bridge.control",
+      "type": "stdio",
+      "allowed_origin_count": 3,
+      "profile_1_matches": [
+        {
+          "metadata_file": "Secure Preferences",
+          "version": "0.2.2",
+          "name": "Receiver Bridge",
+          "state": null,
+          "disable_reasons": null,
+          "nativeMessaging_permission": true,
+          "path_exists": true,
+          "id_allowed_by_current_host": true
+        }
+      ],
+      "framed_native_status": {
+        "version": "0.2.2",
+        "enabled": false,
+        "worker_recently_seen": false
+      },
+      "framing_valid": true
+    },
+    "coder": {
+      "manifest_sha256": "27d9a82be0ece5b0d37c54c5aa4258644ae232aa516efed776aca4bcbf1bcced",
+      "host_name": "org.receiver_coder.control",
+      "type": "stdio",
+      "allowed_origin_count": 1,
+      "profile_1_matches": [
+        {
+          "metadata_file": "Secure Preferences",
+          "version": "0.2.1",
+          "name": "Receiver Coder",
+          "state": null,
+          "disable_reasons": null,
+          "nativeMessaging_permission": true,
+          "path_exists": true,
+          "id_allowed_by_current_host": true
+        }
+      ],
+      "framed_native_status": {
+        "version": "0.2.1",
+        "enabled": false,
+        "worker_recently_seen": false
+      },
+      "framing_valid": true
+    },
+    "observer": {
+      "manifest_sha256": "fcf97718525a2c4811aab24e8f3a3862b4ad5ac0244ad676dd4f1bc100648d0e",
+      "host_name": "org.receiver_observer.control",
+      "type": "stdio",
+      "allowed_origin_count": 1,
+      "profile_1_matches": [
+        {
+          "metadata_file": "Secure Preferences",
+          "version": "0.1.1",
+          "name": "Receiver Observer",
+          "state": null,
+          "disable_reasons": null,
+          "nativeMessaging_permission": true,
+          "path_exists": true,
+          "id_allowed_by_current_host": true
+        }
+      ],
+      "framed_native_status": {
+        "version": "0.1.1",
+        "enabled": false,
+        "worker_recently_seen": false
+      },
+      "framing_valid": true
+    }
+  }
+}

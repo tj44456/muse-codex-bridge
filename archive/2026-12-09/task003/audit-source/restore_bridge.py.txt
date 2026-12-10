@@ -1,0 +1,66 @@
+"""One authorized maintenance action: restore existing Bridge ON intent.
+Never enrolls sources, replays jobs, starts Coder/Observer, or changes settings.
+"""
+import json, pathlib, hashlib, sqlite3, subprocess, os, time, msvcrt, winreg
+BASE=pathlib.Path(__file__).parent
+OUT=BASE/'task003'/'archive'/'2026-12-09'/'task003'/'bridge-maintenance.json'
+paths=json.loads((BASE/'receiver-paths-before-private.json').read_bytes())
+home=pathlib.Path(paths['bridge']['home']);exe=pathlib.Path(paths['bridge']['exe'])
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def ro(p):return sqlite3.connect(p.as_uri()+'?mode=ro',uri=True,timeout=3)
+def stamp():return time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())
+def inspect():
+    with ro(home/'bridge.db') as db:
+        states=dict(db.execute('SELECT key,value FROM state'))
+        active=db.execute("SELECT count(*) FROM jobs WHERE status NOT IN ('completed','failed','cancelled','interrupted')").fetchone()[0]
+        def rows_hash(query):
+            h=hashlib.sha256()
+            for row in db.execute(query):
+                h.update(repr(row).encode('utf-8'));h.update(b'\n')
+            return h.hexdigest()
+        return {'enabled':json.loads(states['enabled']),'heartbeat':json.loads(states['heartbeat']),
+            'off_marker':(home/'off.requested').exists(),'active_or_unrecognized_jobs':active,
+            'jobs':dict(db.execute('SELECT status,count(*) FROM jobs GROUP BY status')),
+            'preserved':{t:rows_hash('SELECT * FROM '+t+' ORDER BY '+{'jobs':'id','events':'id','blobs':'name','sources':'name','tasks':'name'}[t]) for t in ('jobs','events','blobs','sources','tasks')},
+            'model_capture_sha256':rows_hash("SELECT key,value FROM state WHERE key IN ('model','capture') ORDER BY key")}
+def status():
+    q=subprocess.run([str(exe),'status'],capture_output=True,timeout=30,env={**os.environ,'RECEIVER_BRIDGE_HOME':str(home)},creationflags=subprocess.CREATE_NO_WINDOW)
+    if q.returncode:raise RuntimeError('Registered Bridge status failed')
+    v=json.loads(q.stdout);return {k:v[k] for k in ('version','enabled','worker_recently_seen','heartbeat','queued')}
+report={'started_utc':stamp(),'action':'registered Bridge on only','production_jobs_submitted':0,'new_senders':0,'no_replay':True}
+try:
+    before=inspect();report['before']=before
+    assert before['enabled'] and not before['off_marker'] and before['active_or_unrecognized_jobs']==0
+    # Explicitly account for the existing downstream inbox before resuming.
+    relayhome=pathlib.Path(paths['software_input']['home'])
+    assert not list((relayhome/'Inbox').iterdir())
+    with ro(relayhome/'relay.db') as db:assert db.execute('SELECT count(*) FROM receipts').fetchone()[0]==0
+    with (home/'worker.lock').open('r+b') as stream:
+        msvcrt.locking(stream.fileno(),msvcrt.LK_NBLCK,1);stream.seek(0);msvcrt.locking(stream.fileno(),msvcrt.LK_UNLCK,1)
+    assert not status()['worker_recently_seen']
+    with winreg.OpenKey(winreg.HKEY_CURRENT_USER,r'Software\Microsoft\Edge\NativeMessagingHosts\org.receiver_bridge.control') as key:mp=pathlib.Path(winreg.QueryValueEx(key,'')[0])
+    manifest=mp.read_bytes();assert pathlib.Path(json.loads(manifest)['path'])==exe
+    exe_before=sha(exe)
+    backupdir=BASE/'receiver-private-backup';backupdir.mkdir(exist_ok=False)
+    backup=backupdir/'bridge-before-start.db'
+    with ro(home/'bridge.db') as src,sqlite3.connect(backup) as dest:src.backup(dest)
+    with ro(backup) as db:assert db.execute('PRAGMA integrity_check').fetchone()[0]=='ok'
+    (backupdir/'native-host.json').write_bytes(manifest)
+    report['private_backup_sha256']=sha(backup);report['backup_integrity']='ok'
+    assert inspect()==before,'Production changed during preparation; preserved without start'
+    q=subprocess.run([str(exe),'on'],capture_output=True,timeout=40,env={**os.environ,'RECEIVER_BRIDGE_HOME':str(home),'PYINSTALLER_RESET_ENVIRONMENT':'1'},creationflags=subprocess.CREATE_NO_WINDOW)
+    assert q.returncode==0,'Supported ON failed; inspect without replay'
+    samples=[]
+    for _ in range(3):samples.append(status());time.sleep(1.2)
+    assert all(s['enabled'] and s['worker_recently_seen'] and s['queued']==0 for s in samples)
+    assert samples[-1]['heartbeat']>samples[0]['heartbeat']
+    after=inspect();report['after']=after;report['status_samples']=samples
+    assert after['preserved']==before['preserved'] and after['model_capture_sha256']==before['model_capture_sha256']
+    assert after['jobs']==before['jobs'] and after['active_or_unrecognized_jobs']==0
+    assert mp.read_bytes()==manifest and sha(exe)==exe_before
+    report['passed']=True;report['executable_and_registration_unchanged']=True
+    report['rollback']='Use registered ReceiverBridge.exe shutdown to stop only this worker. Preserve new work; never restore the backup over newer accepted work.'
+except BaseException as exc:
+    report['passed']=False;report['error']=type(exc).__name__+': '+str(exc);raise
+finally:
+    report['completed_utc']=stamp();OUT.write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report,indent=2))

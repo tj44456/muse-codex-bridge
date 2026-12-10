@@ -1,0 +1,133 @@
+{
+  "started_utc": "2026-12-10T04:52:06Z",
+  "scope": "Installed executables in fresh isolated homes. No production jobs, sensor capture, model/provider calls, or original project writes.",
+  "binary_sha256": {
+    "bridge": "9a36c05dcd4d687b7886915a08bfd98a48d31d90dc303e5dd077b666aab96aa0",
+    "coder": "b1e5be106aa68bc7c8f961d0da75a77f5657e5711d016f5accc4afe6a475db70",
+    "observer": "86667a6806a80d9e2ae4e5070743199b535ebb6ec291cb61b157ac368e4aec9c",
+    "software_input": "12bb9589a6a4bb8b7ee1ac0383d4102518198600c553a177ce79cb3a760eb8b7"
+  },
+  "checks": [
+    {
+      "name": "fresh_installed_versions",
+      "passed": true,
+      "evidence": {
+        "bridge": "0.2.2",
+        "coder": "0.2.1",
+        "observer": "0.1.1",
+        "software_input": "0.1.0"
+      }
+    },
+    {
+      "name": "installed_software_input_bridge_coder_roundtrip",
+      "passed": true,
+      "evidence": {
+        "request_id": "af33aa30b9754230858323060f8a64bc",
+        "coder_job_id": "c1920014adff47d3a6c04e322cadee18",
+        "output_sha256": "b12f10047c8386c799abc1b95de42046606e91f6f4cdceab3b4c9cb4860157c8",
+        "bytes": 46,
+        "bridge_effect_count": 1,
+        "receipt_status": "submitting"
+      }
+    },
+    {
+      "name": "coder_off_blocks_relay",
+      "passed": true,
+      "evidence": {
+        "request_id": "56034e2b95ad4dc39a06729ff95500e1",
+        "bridge_job_count": 0,
+        "inbox_retained": true
+      }
+    },
+    {
+      "name": "coder_on_restores_queued_inbox_work",
+      "passed": true,
+      "evidence": {
+        "request_id": "56034e2b95ad4dc39a06729ff95500e1",
+        "coder_job_id": "dd2b2dfc73464810bed20568ee71e7fe",
+        "output_sha256": "5afc6d53619100671c826a58f21f67922e3d96d72000b8e66f9c14b56ef94d95"
+      }
+    },
+    {
+      "name": "bridge_off_rejects_before_effect",
+      "passed": true,
+      "evidence": {
+        "error": "Receiver is OFF"
+      }
+    },
+    {
+      "name": "recorded_observation_stays_data_only",
+      "passed": true,
+      "evidence": {
+        "observation_id": "f335f0e3954249e59c283e13091ddf5f",
+        "original_frame_sha256": "0c289f72ee499c52bedc763776414e9ac88837da1702a3b35ab7763589af0222",
+        "export_sha256": "8bba4ea339b5f8fe5795a94106236fca8f7a92d608c327329d6479a9b711e834",
+        "bridge_request_id": "90a1a25054f44b3f9fe91c4e49c1285b",
+        "coder_job_id": "585a3e8223da406d8d4517994522c78d",
+        "coder_status": "unsupported",
+        "reason": "Observation data requires explicit interpretation and authorization; it was not executed",
+        "execution_marker_absent": true
+      }
+    },
+    {
+      "name": "observer_off_blocks_on_restores",
+      "passed": true,
+      "evidence": {
+        "off_error": {
+          "error": "Recorder is OFF or its recording generation changed"
+        },
+        "records_while_off": 1,
+        "records_after_on": 2
+      }
+    },
+    {
+      "name": "invalid_mac_rejected",
+      "passed": true,
+      "evidence": {
+        "error": "Authentication failed"
+      }
+    },
+    {
+      "name": "unknown_sender_rejected",
+      "passed": true,
+      "evidence": {
+        "error": "Authentication failed"
+      }
+    },
+    {
+      "name": "uncertain_admission_resolved_by_inspection_without_replay",
+      "passed": true,
+      "evidence": {
+        "injection": "Source relay loses return only after real installed Bridge submit. Other fixtures use installed relay.",
+        "request_id": "71babdd6486e45d3bae15e2d9724dbe4",
+        "coder_job_id": "3f48c3a8770a4937aa62cfb885b3b7c0",
+        "bridge_status": "completed",
+        "coder_status": "completed",
+        "output_sha256": "c602ef28dbdcb0efbdbc5a42d6b6622848a5cb2901a6392c38f48dd03eb784b2",
+        "bytes": 42,
+        "submit_calls": 1,
+        "bridge_effect_count": 1,
+        "original_uncertain_receipt_preserved": true,
+        "normal_relay_next_pass": {
+          "waiting": "No new supported signed message"
+        },
+        "resolution": "Verified completed in independent inspection evidence; original relay label remains uncertain."
+      }
+    },
+    {
+      "name": "revoked_sender_rejected_before_effect",
+      "passed": true,
+      "evidence": {
+        "error": "Authentication failed"
+      }
+    }
+  ],
+  "passed": true,
+  "cleanup": {
+    "software_input": "stopped, existing lock released",
+    "coder": "stopped, existing lock released",
+    "observer": "stopped, existing lock released",
+    "bridge": "stopped, existing lock released"
+  },
+  "completed_utc": "2026-12-10T04:53:21Z"
+}

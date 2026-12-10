@@ -1,0 +1,49 @@
+import json, pathlib, hashlib, sqlite3, subprocess, winreg, time, os
+BASE=pathlib.Path(__file__).parent
+OUT=BASE/'task003'/'archive'/'2026-12-09'/'task003'
+OUT.mkdir(parents=True,exist_ok=True)
+def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+def ro(p):return sqlite3.connect(p.as_uri()+'?mode=ro',uri=True,timeout=3)
+def snapshot(label):
+    apps={}; local={}
+    for name in ('bridge','coder','observer'):
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER,r'Software\Microsoft\Edge\NativeMessagingHosts\org.receiver_'+name+'.control') as k: mp=pathlib.Path(winreg.QueryValueEx(k,'')[0])
+        manifest=json.loads(mp.read_bytes()); exe=pathlib.Path(manifest['path'])
+        home=mp.parent if name=='bridge' else pathlib.Path(json.loads((exe.parent/'home.json').read_bytes())['home'])
+        apps[name]={'registered':True,'manifest_sha256':sha(mp),'exe_sha256':sha(exe),'allowed_origin_count':len(manifest['allowed_origins']),'executable_exists':exe.is_file()}
+        local[name]={'exe':str(exe),'home':str(home)}
+    shome=pathlib.Path(local['coder']['home'])/'SoftwareInput'
+    sexe=pathlib.Path(local['coder']['home'])/'SoftwareInput-App'/'ReceiverSoftwareInput.exe'
+    local['software_input']={'exe':str(sexe),'home':str(shome)}
+    apps['software_input']={'executable_exists':sexe.is_file(),'exe_sha256':sha(sexe)}
+    for name,data in local.items():
+        home=pathlib.Path(data['home']); dbname={'bridge':'bridge.db','coder':'coder.db','observer':'observations.db','software_input':'relay.db'}[name]
+        with ro(home/dbname) as db:
+            state={k:json.loads(v) for k,v in db.execute('SELECT key,value FROM state')}
+            public={k:state[k] for k in ('enabled','heartbeat','shutdown') if k in state}
+            public['off_marker']= (home/'off.requested').exists()
+            public['quick_check']=db.execute('PRAGMA quick_check').fetchone()[0]
+            if name in ('bridge','coder'):public['job_status_counts']=dict(db.execute('SELECT status,count(*) FROM jobs GROUP BY status'))
+            if name=='bridge':
+                public['sources']=db.execute('SELECT count(*) FROM sources').fetchone()[0]
+                public['blobs']=db.execute('SELECT count(*) FROM blobs').fetchone()[0]
+                public['registered_tasks']=db.execute('SELECT count(*) FROM tasks').fetchone()[0]
+            if name=='observer':public['observations']=db.execute('SELECT count(*) FROM observations').fetchone()[0]
+            if name=='software_input':
+                public['receipt_status_counts']=dict(db.execute('SELECT status,count(*) FROM receipts GROUP BY status'))
+                public['inbox_files']=len(list((home/'Inbox').iterdir()))
+            # Keep private payloads/source enrollment values out of report.
+            public['last_error_present']=bool(state.get('last_error'))
+            public['last_error_sha256']=hashlib.sha256(str(state.get('last_error','')).encode()).hexdigest()
+            apps[name]['production']=public
+        if name in ('bridge','coder'):
+            p=subprocess.run([data['exe'],'status'],capture_output=True,timeout=25,creationflags=subprocess.CREATE_NO_WINDOW)
+            v=json.loads(p.stdout);apps[name]['reported_version']=v['version'];apps[name]['normal_status']={k:v[k] for k in ('enabled','worker_recently_seen','queued','heartbeat') if k in v}
+    stamp=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())
+    (BASE/('receiver-paths-'+label+'-private.json')).write_text(json.dumps(local,indent=2),encoding='utf-8')
+    result={'at_utc':stamp,'applications':apps}
+    (OUT/('production-'+label+'.json')).write_text(json.dumps(result,indent=2),encoding='utf-8')
+    print(json.dumps(result,indent=2))
+if __name__=='__main__':
+    import sys
+    snapshot(sys.argv[1])

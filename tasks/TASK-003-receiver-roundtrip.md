@@ -1,7 +1,7 @@
 # TASK-003 — Receiver roundtrip and switches
 
 - Wish: W0/W3 infrastructure (Ty's autonomous device receiver — scope S01–S04)
-- Status: open
+- Status: in-review
 - Owner: Codex in VS Code
 - Created: 2026-12-09 by Maren (from proposed-receiver-coverage group 1, PR #1)
 
@@ -34,3 +34,7 @@ Freshly verify the installed receiver stack — Receiver Bridge, Receiver Coder,
 ## Questions
 
 _(builder questions land here)_
+
+## Builder update — 2026-12-09
+
+The installed-binary disposable acceptance pass and the supported production Bridge ON repair are complete. See `results/TASK-003-result.md`. The old exit event is unproven; the present absence of a worker and documented lack of reboot startup were verified. Production Coder, Observer and Software Input were not resumed; Observer is configured for screen capture. The uncertain fixture's outcome was resolved by inspection while its original uncertain receipt remained unchanged. Actual Edge popup interaction was not exercised. These limits are preserved for Maren's review rather than treated as a whole-stack readiness claim.

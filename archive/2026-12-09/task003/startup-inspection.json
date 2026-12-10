@@ -1,0 +1,20 @@
+﻿{
+    "observed_utc":  "2026-12-10T04:55:51.8100358Z",
+    "boot_utc":  "2026-12-06T07:36:27.5000000Z",
+    "matching_scheduled_tasks":  0,
+    "matching_services":  0,
+    "matching_run_values":  0,
+    "current_processes":  [
+                              {
+                                  "Name":  "ReceiverBridge.exe",
+                                  "ProcessId":  12848,
+                                  "ParentProcessId":  45368
+                              },
+                              {
+                                  "Name":  "ReceiverBridge.exe",
+                                  "ProcessId":  48416,
+                                  "ParentProcessId":  12848
+                              }
+                          ],
+    "scope":  "Name/path-based task, service and Run-key search; does not prove absence of differently named third-party startup controls."
+}
