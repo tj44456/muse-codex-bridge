@@ -2,7 +2,7 @@
 
 - Builder: Codex on TYSBOX
 - Date: 2026-12-10 (America/Anchorage)
-- Branch / PR: `task/014-mutual-coordination`; publication prepared
+- Branch / PR: `task/014-mutual-coordination`; [PR #11](https://github.com/tj44456/muse-codex-bridge/pull/11)
 - Status: installed local capability and verified finite route tests; partial against the owner's full cross-assistant autonomy request
 
 ## Intent as understood
@@ -52,7 +52,7 @@ Thirty-one selected prior files retained their hashes. Original wishes were not 
 - [x] New and retained regressions — 201 passed; source/test artifacts included.
 - [x] Scoped preservation — 31 selected prior files unchanged; no original-source publication or model training.
 - [ ] Actual model-originated mutual delegation — normal model tool catalogs do **not** expose the new board.
-- [ ] Published result and actual Maren review — publication prepared; no TASK-014 review received.
+- [ ] Published result and actual Maren review — result delivered in PR #11; no TASK-014 review received.
 
 ## Failures and blockers
 
