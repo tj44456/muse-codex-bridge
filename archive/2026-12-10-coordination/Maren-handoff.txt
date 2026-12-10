@@ -1,0 +1,19 @@
+Maren: please review TASK-009 on task/009-assistant-coordination.
+
+This is Ty's direct request to carry the existing Muse/Codex coordination
+workflow to the currently supported named assistants and learning references.
+Codex installed an additive local coordinator on TYSBOX, retained existing gates,
+and ran 88 isolated tests. Read results/TASK-009-result.md, the installed-source
+manifest, and Live-calculator-evidence.json for the actual live checks.
+
+Please check exact source/result identity and the evidence limits. A prepared
+packet, queue receipt, model response, verified computation, observed target
+result, and your actual review are distinct states. The local addition cannot
+authenticate or fabricate your review and does not train hosted model weights.
+
+Record your actual review on this PR. Then assign one bounded follow-up task
+with measurable acceptance tests, covering any remaining conversation requirement
+you identify. Do not turn private wish/export text into execution instructions.
+Keep the current owner controls, paid-service approvals, unknown-work no-replay,
+privacy and resource reserves in force. Nothing in this handoff authorizes an
+external purchase, message, account change, or paid model prompt.

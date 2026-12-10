@@ -1,0 +1,180 @@
+python.exe : test_all_recipient_choices_can_be_prepared_without_dispatch 
+(test_coordination_app.AppControllerTests.test_all_recipient_choices_can_be_prepared_without_dispatch) ... ok
+At line:2 char:1
++ & C:\Python314\python.exe -B -m unittest discover -s 'F:\logic-theori ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_all_recipi...ispatch) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_changed_packet_is_not_sent_to_bridge 
+(test_coordination_app.AppControllerTests.test_changed_packet_is_not_sent_to_bridge) ... ok
+test_creation_and_preparation_do_not_create_bridge_or_submit 
+(test_coordination_app.AppControllerTests.test_creation_and_preparation_do_not_create_bridge_or_submit) ... ok
+test_display_distinguishes_stages_and_actual_receipt 
+(test_coordination_app.AppControllerTests.test_display_distinguishes_stages_and_actual_receipt) ... ok
+test_each_explicit_action_calls_only_its_named_method_once 
+(test_coordination_app.AppControllerTests.test_each_explicit_action_calls_only_its_named_method_once) ... ok
+test_failed_action_retains_previous_receipt_without_retry 
+(test_coordination_app.AppControllerTests.test_failed_action_retains_previous_receipt_without_retry) ... ok
+test_file_helpers_are_called_only_explicitly 
+(test_coordination_app.AppControllerTests.test_file_helpers_are_called_only_explicitly) ... ok
+test_full_valid_text_is_retained_without_truncation 
+(test_coordination_app.AppControllerTests.test_full_valid_text_is_retained_without_truncation) ... ok
+test_invalid_load_or_prepare_retains_previous_data 
+(test_coordination_app.AppControllerTests.test_invalid_load_or_prepare_retains_previous_data) ... ok
+test_prepared_load_verifies_and_preserves_exact_selection 
+(test_coordination_app.AppControllerTests.test_prepared_load_verifies_and_preserves_exact_selection) ... ok
+test_raw_task_load_is_not_preparation_or_submission 
+(test_coordination_app.AppControllerTests.test_raw_task_load_is_not_preparation_or_submission) ... ok
+test_save_failure_does_not_discard_prepared_packet 
+(test_coordination_app.AppControllerTests.test_save_failure_does_not_discard_prepared_packet) ... ok
+test_self_check_is_headless_and_no_live_bridge 
+(test_coordination_app.AppControllerTests.test_self_check_is_headless_and_no_live_bridge) ... ok
+test_unknown_action_or_missing_packet_does_not_construct_bridge 
+(test_coordination_app.AppControllerTests.test_unknown_action_or_missing_packet_does_not_construct_bridge) ... ok
+test_all_thirty_six_viewer_engine_profile_calculators_keep_exact_selection 
+(test_coordination_bridge.BridgeTests.test_all_thirty_six_viewer_engine_profile_calculators_keep_exact_selection) ... 
+ok
+test_altered_and_rehashed_approval_or_review_claims_rejected 
+(test_coordination_bridge.BridgeTests.test_altered_and_rehashed_approval_or_review_claims_rejected) ... ok
+test_both_webui_profiles_use_normal_endpoints_and_exact_science_payload 
+(test_coordination_bridge.BridgeTests.test_both_webui_profiles_use_normal_endpoints_and_exact_science_payload) ... ok
+test_brain_planning_is_refused_without_new_job 
+(test_coordination_bridge.BridgeTests.test_brain_planning_is_refused_without_new_job) ... ok
+test_complete_source_packet_is_retained_before_submission 
+(test_coordination_bridge.BridgeTests.test_complete_source_packet_is_retained_before_submission) ... ok
+test_completed_chat_with_failed_tool_is_visibly_not_success 
+(test_coordination_bridge.BridgeTests.test_completed_chat_with_failed_tool_is_visibly_not_success) ... ok
+test_corrupted_retained_source_blocks_resubmit_and_inspection 
+(test_coordination_bridge.BridgeTests.test_corrupted_retained_source_blocks_resubmit_and_inspection) ... ok
+test_evidence_action_is_not_a_model_execution_request 
+(test_coordination_bridge.BridgeTests.test_evidence_action_is_not_a_model_execution_request) ... ok
+test_existing_disabled_store_remains_disabled_after_default_binding 
+(test_coordination_bridge.BridgeTests.test_existing_disabled_store_remains_disabled_after_default_binding) ... ok
+test_external_and_codex_packets_never_use_local_submission 
+(test_coordination_bridge.BridgeTests.test_external_and_codex_packets_never_use_local_submission) ... ok
+test_inspection_bound_is_unknown_not_not_submitted 
+(test_coordination_bridge.BridgeTests.test_inspection_bound_is_unknown_not_not_submitted) ... ok
+test_inspection_of_unsubmitted_packet_does_not_accept_it 
+(test_coordination_bridge.BridgeTests.test_inspection_of_unsubmitted_packet_does_not_accept_it) ... ok
+test_inspection_rejects_different_detail_identity 
+(test_coordination_bridge.BridgeTests.test_inspection_rejects_different_detail_identity) ... ok
+test_inspection_rejects_mismatched_original_row_even_with_matching_key 
+(test_coordination_bridge.BridgeTests.test_inspection_rejects_mismatched_original_row_even_with_matching_key) ... ok
+test_interruption_after_intake_before_receipt_does_not_duplicate 
+(test_coordination_bridge.BridgeTests.test_interruption_after_intake_before_receipt_does_not_duplicate) ... ok
+test_interruption_after_retention_before_intake_can_use_same_stable_key 
+(test_coordination_bridge.BridgeTests.test_interruption_after_retention_before_intake_can_use_same_stable_key) ... ok
+test_isolated_original_source_controls_and_weights_remain_identical 
+(test_coordination_bridge.BridgeTests.test_isolated_original_source_controls_and_weights_remain_identical) ... ok
+test_missing_or_empty_default_store_is_never_initialized 
+(test_coordination_bridge.BridgeTests.test_missing_or_empty_default_store_is_never_initialized) ... ok
+test_notes_are_durable_idempotent_codex_attribution_not_claims 
+(test_coordination_bridge.BridgeTests.test_notes_are_durable_idempotent_codex_attribution_not_claims) ... ok
+test_owner_control_off_defers_without_send_or_adapter_intent 
+(test_coordination_bridge.BridgeTests.test_owner_control_off_defers_without_send_or_adapter_intent) ... ok
+test_packet_disk_reserve_blocks_before_acceptance 
+(test_coordination_bridge.BridgeTests.test_packet_disk_reserve_blocks_before_acceptance) ... ok
+test_packet_lock_contention_stops_before_accepting_or_overwriting 
+(test_coordination_bridge.BridgeTests.test_packet_lock_contention_stops_before_accepting_or_overwriting) ... ok
+test_packet_retention_count_budget_preserves_prior_and_allows_exact_duplicate 
+(test_coordination_bridge.BridgeTests.test_packet_retention_count_budget_preserves_prior_and_allows_exact_duplicate) 
+... ok
+test_prior_adapter_intent_is_not_executed_again 
+(test_coordination_bridge.BridgeTests.test_prior_adapter_intent_is_not_executed_again) ... ok
+test_project_pause_prevents_dispatch_but_keeps_saved_packet 
+(test_coordination_bridge.BridgeTests.test_project_pause_prevents_dispatch_but_keeps_saved_packet) ... ok
+test_restore_marker_prevents_dispatch (test_coordination_bridge.BridgeTests.test_restore_marker_prevents_dispatch) ... 
+ok
+test_saved_response_is_not_verification_or_maren_review 
+(test_coordination_bridge.BridgeTests.test_saved_response_is_not_verification_or_maren_review) ... ok
+test_submit_and_note_do_not_mutate_the_prepared_packet 
+(test_coordination_bridge.BridgeTests.test_submit_and_note_do_not_mutate_the_prepared_packet) ... ok
+test_submit_retains_stable_key_and_duplicate_original_identity 
+(test_coordination_bridge.BridgeTests.test_submit_retains_stable_key_and_duplicate_original_identity) ... ok
+test_unknown_original_is_inspected_and_never_resubmitted 
+(test_coordination_bridge.BridgeTests.test_unknown_original_is_inspected_and_never_resubmitted) ... ok
+test_bad_answer_shapes_and_nonfinite_values_fail_closed 
+(test_coordination_curriculum.CurriculumTests.test_bad_answer_shapes_and_nonfinite_values_fail_closed) ... ok
+test_bad_constraint_types_or_duplicates_fail_closed 
+(test_coordination_curriculum.CurriculumTests.test_bad_constraint_types_or_duplicates_fail_closed) ... ok
+test_changed_dataset_or_answer_key_is_refused 
+(test_coordination_curriculum.CurriculumTests.test_changed_dataset_or_answer_key_is_refused) ... ok
+test_cli_outputs_actual_local_receipt_and_nonpassing_exit_code 
+(test_coordination_curriculum.CurriculumTests.test_cli_outputs_actual_local_receipt_and_nonpassing_exit_code) ... ok
+test_complete_known_answers_pass_without_training_or_promotion 
+(test_coordination_curriculum.CurriculumTests.test_complete_known_answers_pass_without_training_or_promotion) ... ok
+test_dataset_inputs_are_not_mutated (test_coordination_curriculum.CurriculumTests.test_dataset_inputs_are_not_mutated) 
+... ok
+test_dataset_is_deterministic_and_digest_matches 
+(test_coordination_curriculum.CurriculumTests.test_dataset_is_deterministic_and_digest_matches) ... ok
+test_duplicate_nonfinite_oversized_and_nonobject_files_refused 
+(test_coordination_curriculum.CurriculumTests.test_duplicate_nonfinite_oversized_and_nonobject_files_refused) ... ok
+test_equal_worse_invalid_or_unconstrained_candidate_not_improvement 
+(test_coordination_curriculum.CurriculumTests.test_equal_worse_invalid_or_unconstrained_candidate_not_improvement) ... 
+ok
+test_evaluation_never_opens_file_or_calls_export 
+(test_coordination_curriculum.CurriculumTests.test_evaluation_never_opens_file_or_calls_export) ... ok
+test_export_does_not_overwrite_or_make_parent_folders 
+(test_coordination_curriculum.CurriculumTests.test_export_does_not_overwrite_or_make_parent_folders) ... ok
+test_exports_have_exact_hash_and_eval_has_no_answers 
+(test_coordination_curriculum.CurriculumTests.test_exports_have_exact_hash_and_eval_has_no_answers) ... ok
+test_improvement_on_fixture_never_promotes 
+(test_coordination_curriculum.CurriculumTests.test_improvement_on_fixture_never_promotes) ... ok
+test_missing_unknown_or_training_ids_fail_closed 
+(test_coordination_curriculum.CurriculumTests.test_missing_unknown_or_training_ids_fail_closed) ... ok
+test_network_paths_refused_without_opening 
+(test_coordination_curriculum.CurriculumTests.test_network_paths_refused_without_opening) ... ok
+test_omitted_constraint_and_extra_known_constraint_do_not_pass 
+(test_coordination_curriculum.CurriculumTests.test_omitted_constraint_and_extra_known_constraint_do_not_pass) ... ok
+test_source_labels_are_synthetic_reference_only 
+(test_coordination_curriculum.CurriculumTests.test_source_labels_are_synthetic_reference_only) ... ok
+test_splits_have_disjoint_ids_templates_and_prompts 
+(test_coordination_curriculum.CurriculumTests.test_splits_have_disjoint_ids_templates_and_prompts) ... ok
+test_unknown_label_fails_closed (test_coordination_curriculum.CurriculumTests.test_unknown_label_fails_closed) ... ok
+test_wrong_known_label_is_incorrect (test_coordination_curriculum.CurriculumTests.test_wrong_known_label_is_incorrect) 
+... ok
+test_all_nonviewer_routes_and_actions (test_coordination_packets.PacketTests.test_all_nonviewer_routes_and_actions) 
+... ok
+test_cached_source_pin_rechecked (test_coordination_packets.PacketTests.test_cached_source_pin_rechecked) ... ok
+test_calculator_closed_schema_rejected_without_execution 
+(test_coordination_packets.PacketTests.test_calculator_closed_schema_rejected_without_execution) ... ok
+test_deterministic_and_no_input_mutation 
+(test_coordination_packets.PacketTests.test_deterministic_and_no_input_mutation) ... ok
+test_duplicate_keys_top_nested_rejected 
+(test_coordination_packets.PacketTests.test_duplicate_keys_top_nested_rejected) ... ok
+test_every_viewer_engine_profile_and_action 
+(test_coordination_packets.PacketTests.test_every_viewer_engine_profile_and_action) ... ok
+test_exact_existing_catalog (test_coordination_packets.PacketTests.test_exact_existing_catalog) ... ok
+test_existing_webui_model_ids_fixed (test_coordination_packets.PacketTests.test_existing_webui_model_ids_fixed) ... ok
+test_extra_task_approval_authority_execution_fields_rejected 
+(test_coordination_packets.PacketTests.test_extra_task_approval_authority_execution_fields_rejected) ... ok
+test_import_inert_no_dependency_load_network_or_process 
+(test_coordination_packets.PacketTests.test_import_inert_no_dependency_load_network_or_process) ... ok
+test_merlin_8192_bound_counts_complete_utf8_draft 
+(test_coordination_packets.PacketTests.test_merlin_8192_bound_counts_complete_utf8_draft) ... ok
+test_merlin_model_is_unverified_and_fresh_gate_retained 
+(test_coordination_packets.PacketTests.test_merlin_model_is_unverified_and_fresh_gate_retained) ... ok
+test_no_production_sender_called (test_coordination_packets.PacketTests.test_no_production_sender_called) ... ok
+test_nonfinite_and_nonjson_rejected (test_coordination_packets.PacketTests.test_nonfinite_and_nonjson_rejected) ... ok
+test_raw_depth_nodes_limits (test_coordination_packets.PacketTests.test_raw_depth_nodes_limits) ... ok
+test_rehashed_fake_approval_review_delivery_rejected 
+(test_coordination_packets.PacketTests.test_rehashed_fake_approval_review_delivery_rejected) ... ok
+test_renderer_requires_verified_packet (test_coordination_packets.PacketTests.test_renderer_requires_verified_packet) 
+... ok
+test_shared_calculators_reuse_fixed_validation_without_file_writes 
+(test_coordination_packets.PacketTests.test_shared_calculators_reuse_fixed_validation_without_file_writes) ... ok
+test_source_and_acceptance_bounds (test_coordination_packets.PacketTests.test_source_and_acceptance_bounds) ... ok
+test_source_reference_never_opened_or_fetched 
+(test_coordination_packets.PacketTests.test_source_reference_never_opened_or_fetched) ... ok
+test_source_text_fake_approval_is_data (test_coordination_packets.PacketTests.test_source_text_fake_approval_is_data) 
+... ok
+test_tampered_intent_rejected (test_coordination_packets.PacketTests.test_tampered_intent_rejected) ... ok
+test_unknown_actions_rejected (test_coordination_packets.PacketTests.test_unknown_actions_rejected) ... ok
+test_unknown_recipient_and_model_selection_rejected 
+(test_coordination_packets.PacketTests.test_unknown_recipient_and_model_selection_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 88 tests in 27.614s
+
+OK

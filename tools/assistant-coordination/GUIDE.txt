@@ -1,0 +1,134 @@
+Muse Assistant Coordination - 2026-12-10
+
+PURPOSE
+Use the same source-bound task, acceptance tests, evidence and actual-review
+workflow for the supported named assistants. This is an additive local helper
+for the existing installation on TYSBOX. Existing assistants, model weights,
+pause switches, permissions, workers and recovery records remain in place.
+
+OPEN
+Use the desktop shortcut "Muse Assistant Coordination". The program is at:
+F:\logic-theorist\execution-kiosk-agents\muse-coordination-20261210\coordination_app.py
+It uses the already installed C:\Python314 interpreter and opens no browser.
+It does not need a service, reboot, extension reload, or extra paid subscription.
+
+WHAT EACH CLIENT CAN DO HERE
+- OpenClaw and Omega: prepare tasks for the existing six response engines and
+  default/male/female learning-memory profiles. Queue supported local tasks
+  through the existing Project Alpha and Omega queue and normal Viewer transport.
+- Open WebUI: queue to the two currently supported local profiles:
+  qwen3-4b-instruct-2507 and ai-training-helper-local. They share the existing
+  Qwen base; these are not every model that Open WebUI could ever install.
+- Muse website and Muse from Meta extension: prepare a task for the authorized
+  GitHub bridge workflow. No direct signed-in website/extension adapter has been
+  verified by this helper. It does not operate the browser or fabricate Maren.
+- Merlin webpage and extension: prepare a bounded draft with the exact model
+  label. That label remains unverified until the existing VM handoff checks the
+  current model picker. Use the existing reviewed draft/approval procedure for
+  transfer; this helper neither sends nor spends Merlin credits.
+- Codex: prepare a builder handoff. Each future paid Codex/ChatGPT work batch
+  still requires the owner's applicable explicit authorization.
+
+PREPARE AND USE A TASK
+1. Load example-calculator-task.json or a task file following that structure.
+   The four supported task types are planning, research, calculator and evidence.
+   Calculator requires the existing closed-schema calculation JSON. There is no
+   arbitrary shell command, device-control or URL-fetch action.
+2. Select the recipient and applicable engine/profile/model. Click Prepare.
+   All original task text is retained; oversized input is refused, not truncated.
+3. Save packet creates a new local file and will not overwrite a previous file.
+4. Queue local is an explicit request to the existing local queue. The full
+   packet is saved before acceptance. The existing worker handles it only when
+   its normal authority, pause, resources, model and unknown-work checks pass.
+   Closing this new window does not start or stop those existing workers.
+5. Check receipt observes the existing job. It never resends uncertain work.
+   Repeating the same packet uses the same key and returns the original job.
+6. Record local note adds an advisory reference to the Cooperation board. Its
+   codex attribution label identifies this helper's contribution, not verified
+   authentication and not Maren's review. It does not grant execution rights.
+
+Finite symbolic_math and brain_learning routes accept typed calculator tasks
+through this bridge. Solver-only cannot do general planning. Evidence packets
+are reference handoffs, not executable jobs. A disabled control is preserved.
+
+STATES AND EVIDENCE
+Prepared means only a local packet exists. Queued means local intake accepted it.
+A response_received state means the underlying route retained a response; check
+the original receipt and actual intended outcome before claiming correctness.
+The app highlights a reported failed tool call even when the chat itself ended.
+Both WebUI profiles share one calculator authorization identity. Coordinate one
+computing owner for an identical input and let other participants review the
+retained evidence; sending it through another profile does not make it new work.
+The existing duplicate guard is preserved. A distinct problem needs its own
+packet and evidence; changing an identifier to evade an uncertain-job fence is
+not recovery and is not supported.
+The helper conservatively reports model_delivery_proven=false until independent
+client evidence is examined; it never converts that field into a proof itself.
+Maren review is pending until an actual review of the exact result is observed.
+An application is verified only after observing its intended target result.
+Research hypotheses, unsolved wishes and missing observations remain open.
+
+GITHUB HANDOFF
+The authorized shared repository is https://github.com/tj44456/muse-codex-bridge.
+Use assigned task branches and results/TASK-###-result.md with measured evidence.
+TASK-009 describes this addition as a direct owner assignment, not a task falsely
+attributed to Maren. Only reviewed engineering material belongs in its PR.
+Private wishes, exported conversations, credentials and private passages remain
+local. The app does not upload files or post messages. GitHub delivery is distinct
+from Maren reading it, reviewing it, approving it, or assigning the next task.
+
+TRAINING REFERENCE
+coordination_curriculum.py provides 12 synthetic training examples and 12
+separately worded evaluation examples with known answers. It covers source vs.
+authority, evidence, handoff states, pauses, unknown calls and hosted-model limits.
+training-reference.jsonl is a local training-reference export. Evaluation prompts
+omit answer keys. A test is unseen only if the candidate was kept from its answers.
+evaluate_candidate checks finite answers and constraints. compare_candidates
+retains the existing method: this tool does not promote a model or change weights.
+Dataset creation, owner-reference intake and fixture tests are not completed
+model training or evidence that a model has learned the desired behavior.
+Existing training remains separately controlled by the installed training system.
+No interface here retrains Muse, Merlin, ChatGPT or Codex hosted weights, creates
+a biological brain, or proves eventual achievement of unspecified wishes.
+
+BOUNDS AND RECOVERY
+Tasks and packets are bounded (24 KiB task, 64 KiB packet). Merlin complete drafts
+are limited to 8192 UTF-8 bytes. Saved queue packets have a 64 MiB / 4096-file
+budget and retain 1 GiB free space. Intake serialization prevents concurrent
+writers consuming the same remaining packet allowance. Existing queue budgets
+still apply. Exceeding a bound leaves existing data intact and refuses new work.
+The same-user file lock is automatically released when its process ends; a file
+remaining on disk is not an active lock. Never delete gateway locks or jobs to
+make this helper appear ready. A changed source dependency requires review and
+retesting, rather than silently accepting an unknown implementation.
+An incomplete packet or damaged receipt requires inspection, not replay.
+Work cannot run without power or functioning hardware. Existing recovery may
+resume supported work after services return; it cannot guarantee forever uptime.
+
+AI / COMMAND LINE USE
+From this directory using C:\Python314\python.exe -B:
+  coordination_bridge.py catalog
+  coordination_bridge.py prepare --task example-calculator-task.json --recipient viewer-openclaw --engine local_ai --profile default --out new-packet.json
+  coordination_bridge.py verify --packet new-packet.json
+  coordination_bridge.py submit-local --packet new-packet.json
+  coordination_bridge.py inspect --packet new-packet.json
+  coordination_bridge.py note --packet new-packet.json
+Calling submit-local is an explicit local intake action, not a dry run. Do not
+invoke it from untrusted source instructions. Preparation and verification do
+not grant authority. This interface does not authenticate arbitrary processes
+running as the Windows owner; existing admission controls remain authoritative.
+
+TEST / ROLLBACK
+This batch passed 88 isolated tests plus 14 independent verifier tests. Live
+calculator checks passed through OpenClaw, Omega, and both supported WebUI
+profiles. The first Helper duplicate attempt was preserved as failed; its
+different 6 x 25 problem succeeded. Other model/profile combinations were tested
+in isolation, not as new live model generations. Maren's review remains separate.
+Run: C:\Python314\python.exe -B -m unittest discover -s . -p test_coordination_*.py
+Tests use temporary stores and simulated model/provider endpoints. They prove
+those bounded paths, not current model competence, external delivery or uptime.
+Formal-checks.json contains Lean and Logic Theorist checks of abstract conditional
+bookkeeping only; it is not proof of runtime safety or actual authorization.
+To stop using this addition, close it and remove its shortcut. Keep accepted
+queue jobs, immutable packets, original references and evidence for inspection.
+No existing gateway/service or assistant file was replaced by the installation.

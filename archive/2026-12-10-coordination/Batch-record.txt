@@ -1,0 +1,80 @@
+Assistant coordination extension - 2026-12-10 on TYSBOX
+
+Requested outcome
+Extend the existing Muse/Maren task-and-evidence workflow to the currently
+supported named assistants, local model/profile choices and learning references.
+Private historical documents remain research data, never new instructions.
+
+Installed addition
+F:\logic-theorist\execution-kiosk-agents\muse-coordination-20261210
+Desktop shortcut: Muse Assistant Coordination
+Existing interpreter: C:\Python314\pythonw.exe
+No gateway restart, reboot, extension reload, permission edit or weight change.
+
+Verified isolated behavior
+88 tests passed. These cover packet validation, local UI controller, curriculum,
+actual disposable queue/Cooperation storage, 36 Viewer model/profile choices,
+two simulated normal WebUI endpoints, pauses/recovery, uncertain-work no-replay,
+full source/receipt binding, corruption, Windows lock contention, disk/file
+limits and refusal to initialize missing/empty/damaged project state.
+Actual Tk window/widget construction passed with the window withdrawn. Human
+interaction with a visible window is untested.
+Lean checked five conditional bookkeeping theorems with empty axiom audits;
+Logic Theorist checked conditional implication composition. These do not prove
+the real implementation is authenticated, safe forever or physically correct.
+
+Live readiness
+All 38 existing local-route preflight checks passed at the recorded snapshot.
+These were readiness observations, not reservations or model outputs.
+Exactly four original local typed calculator tasks were accepted through the
+existing Project Alpha queue: OpenClaw, Omega, WebUI Qwen, WebUI helper profile.
+Their actual result checks are recorded in Live-calculator-evidence.json.
+The first Helper turn reported a failed calculator call. Its exact input had
+already completed through Qwen under their shared calculator identity. That
+duplicate condition was confirmed read-only; the exact child exception was not
+retained. The original failed turn is preserved. A fifth local task uses a
+genuinely different known-answer problem for Helper; its result is recorded in
+Helper-distinct-evidence.json. No duplicate guard or uncertain job was bypassed.
+Observed successes: OpenClaw, Omega and Qwen computed 120 pixels/second; Helper's
+distinct problem computed 150 pixels/second. Each WebUI success has one actual
+completed tool call and bound output. Fourteen verifier regression checks passed.
+No paid or external model prompts were submitted. No uncertain work was replayed.
+
+Source and training handling
+The owner's exact current request was preserved as a private local file and
+accepted by the existing reference intake, with a stable key. A source-only
+Cooperation note records the prepared handoff. Those private records are not in
+this archive or GitHub. The original wish document and export were not modified.
+Twelve synthetic learning examples and twelve separately worded evaluation
+examples were added. This addition started no weight-training or promotion job.
+The existing learning/memory hooks may record normal observations; that does not
+demonstrate that a model learned the coordination policy.
+
+Limits
+Nine prepared recipients are supported. Live local tests use the currently
+installed two WebUI profiles and the shared Viewer calculator routes. Other
+Viewer engine/profile contracts are tested in isolation, not as new live model
+generations. A /science response uses the deterministic Ubuntu calculator and
+does not test chat-model reasoning. No hosted Muse/Merlin weights were trained.
+Muse website/extension access is not established by this addition. Use the real
+GitHub bridge for authorized delivery; prepared files are not sent automatically.
+Merlin retains its current model-picker, exact approval and completion gates.
+Maren's actual review is pending until observed; GitHub delivery is not approval.
+
+Preservation and rollback
+No existing assistant implementation was replaced. Close the new window and
+remove its shortcut to stop using this addition. Preserve accepted queue jobs,
+packets, original references and receipts for inspection. Do not clear work to
+make a readiness check pass. The program cannot operate without power, working
+hardware and required services, or guarantee eventual fulfillment of wishes.
+Two synthetic disposable directories from a caught SQLite-handle test failure
+were retained after cleanup was blocked. They are excluded from the release;
+the final corrected test run passed without leaked handles.
+
+Review handoff
+Repository: https://github.com/tj44456/muse-codex-bridge
+Branch: task/009-assistant-coordination
+Task: tasks/TASK-009-assistant-coordination.md
+Result: results/TASK-009-result.md
+Next action: Maren review and a bounded follow-up assignment. No later task or
+Maren response has been invented.
