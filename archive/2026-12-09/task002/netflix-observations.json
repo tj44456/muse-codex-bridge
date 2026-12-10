@@ -1,0 +1,67 @@
+{
+  "service": "Netflix",
+  "owner_confirmed_movie_playing": true,
+  "owner_selected_title": true,
+  "title_or_account_published": false,
+  "package_version": "2.22.0.0",
+  "process_id": 45932,
+  "playback_sample": {
+    "observed_seconds": 4.36,
+    "timeline_delta_seconds": 4.03,
+    "video_elements": 1,
+    "element_width": 1920,
+    "element_height": 1080,
+    "dropped_frames": 0,
+    "interval_frames": 91,
+    "html_media_error_reported": false
+  },
+  "runtime_details": {
+    "resolutions": [
+      [
+        1920,
+        1080
+      ],
+      [
+        1280,
+        720
+      ]
+    ],
+    "reported_transfers": [
+      "BT709"
+    ],
+    "reported_primaries": [
+      "BT709"
+    ],
+    "reported_codec": "h264",
+    "reported_renderers": [
+      "RendererImpl",
+      "MediaFoundationRenderer"
+    ],
+    "active_player_unique_match": false
+  },
+  "hdr": {
+    "output_mode_verified": true,
+    "output_probe_utc": [
+      "2026-12-10T04:48:24.2468120Z",
+      "2026-12-10T04:48:29.8607338Z"
+    ],
+    "native_playback_request_utc": "2026-12-10T04:48:32.0617259Z",
+    "output_during_owner_reported_playback": true,
+    "exact_probe_and_native_sample_overlap": false,
+    "delivered_hdr": "UNVERIFIED",
+    "reason": "Reported tracks are SDR; cached/multiple runtime players cannot be uniquely matched to current visible decoded frames. HDR desktop does not establish delivered HDR."
+  },
+  "fullscreen": {
+    "entry_window_covered_monitor": true,
+    "entry_observed_utc": "2026-12-10T04:50:20.3802435Z",
+    "exit_verified": true,
+    "restoration_verified": true,
+    "blocker": "Earlier automatic restoration failed; later owner-assisted restoration independently observed. Continuous movie playback during fullscreen was not sampled.",
+    "restoration_observed_utc": "2026-12-10T04:59:30.4417019Z",
+    "restoration_evidence": "netflix-owner-fullscreen.json: actual window rectangle equals initial rectangle; normal Fullscreen control visible; inspection only.",
+    "owner_reported_fullscreen": true
+  },
+  "other_services": "Prime preparation sampled and owner reports video unavailable after pressing Play. Four remaining services await owner-selected sessions.",
+  "diagnosis": "No demonstrated codec failure; no purchase justified.",
+  "independent_evidence_limits": "Owner confirmation, numerical video observations, passive runtime metadata and read-only display probe are separate evidence streams; none certifies physical HDR luminance or continuous reliability."
+}

@@ -1,0 +1,27 @@
+﻿{
+    "ProcessId":  45932,
+    "Initial":  {
+                    "Utc":  "2026-12-10T04:59:30.4417019Z",
+                    "Window":  {
+                                   "Left":  248,
+                                   "Top":  27,
+                                   "Right":  1766,
+                                   "Bottom":  1077
+                               },
+                    "Monitor":  {
+                                    "Left":  0,
+                                    "Top":  0,
+                                    "Right":  1920,
+                                    "Bottom":  1080
+                                },
+                    "FillsMonitor":  false,
+                    "ExitFullscreenVisible":  false,
+                    "FullscreenButtonVisible":  true
+                },
+    "ExerciseRequested":  false,
+    "Entered":  null,
+    "Exited":  null,
+    "Restored":  false,
+    "Error":  null,
+    "Scope":  "Native fullscreen controls and actual window rectangle; not a physical image-quality or HDR-stream measurement."
+}

@@ -1,0 +1,14 @@
+{
+  "checked_utc": "2026-12-10T05:15:13Z",
+  "pure_checks": 15,
+  "pure_passed": 15,
+  "pure_network_calls": 0,
+  "pure_ui_actions": 0,
+  "live_requested_service": "Hulu",
+  "live_result": "rejected before native diagnostic invocation: selected tab did not match requested service",
+  "live_private_output_created": false,
+  "unrelated_tab_origin_or_media_data_published": false,
+  "earlier_unguarded_sample": "Excluded: actual origin differed from Hulu. Raw numeric media report remains private and is not evidence of Hulu playback.",
+  "output_only_samples": "hulu-output contains display-mode measurements only; no matching Hulu playback sample was established.",
+  "owner_last_confirmation": "Hulu advertisements were playing; owner will confirm the intended movie separately."
+}

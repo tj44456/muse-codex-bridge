@@ -1,0 +1,61 @@
+﻿{
+    "ProcessId":  45932,
+    "Initial":  {
+                    "Utc":  "2026-12-10T04:50:19.2414502Z",
+                    "Window":  {
+                                   "Left":  248,
+                                   "Top":  27,
+                                   "Right":  1766,
+                                   "Bottom":  1077
+                               },
+                    "Monitor":  {
+                                    "Left":  0,
+                                    "Top":  0,
+                                    "Right":  1920,
+                                    "Bottom":  1080
+                                },
+                    "FillsMonitor":  false,
+                    "ExitFullscreenVisible":  false,
+                    "FullscreenButtonVisible":  false
+                },
+    "ExerciseRequested":  true,
+    "Entered":  {
+                    "Utc":  "2026-12-10T04:50:20.3802435Z",
+                    "Window":  {
+                                   "Left":  0,
+                                   "Top":  0,
+                                   "Right":  1920,
+                                   "Bottom":  1080
+                               },
+                    "Monitor":  {
+                                    "Left":  0,
+                                    "Top":  0,
+                                    "Right":  1920,
+                                    "Bottom":  1080
+                                },
+                    "FillsMonitor":  true,
+                    "ExitFullscreenVisible":  false,
+                    "FullscreenButtonVisible":  false
+                },
+    "Exited":  {
+                   "Utc":  "2026-12-10T04:50:20.4250621Z",
+                   "Window":  {
+                                  "Left":  0,
+                                  "Top":  0,
+                                  "Right":  1920,
+                                  "Bottom":  1080
+                              },
+                   "Monitor":  {
+                                   "Left":  0,
+                                   "Top":  0,
+                                   "Right":  1920,
+                                   "Bottom":  1080
+                               },
+                   "FillsMonitor":  true,
+                   "ExitFullscreenVisible":  false,
+                   "FullscreenButtonVisible":  false
+               },
+    "Restored":  false,
+    "Error":  "Fullscreen outcome not observed.",
+    "Scope":  "Native fullscreen controls and actual window rectangle; not a physical image-quality or HDR-stream measurement."
+}

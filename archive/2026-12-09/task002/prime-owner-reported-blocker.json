@@ -1,0 +1,49 @@
+{
+  "service": "Prime Video",
+  "owner_report": "Pressed Play on a movie; service says video unavailable.",
+  "owner_report_basis": "Current conversation, after selecting Prime Video next. No title or account published.",
+  "result": "BLOCKED - service reported video unavailable",
+  "sample_stage": "Prepared page sampled before explicit failure report; not proof of a successful movie stream.",
+  "accessible_video": {
+    "width": 0,
+    "height": 0,
+    "paused": true,
+    "timeline_delta_seconds": 0,
+    "inaccessible_frames": 1
+  },
+  "runtime_metadata": {
+    "resolutions": [
+      [
+        1280,
+        545
+      ],
+      [
+        1280,
+        533
+      ]
+    ],
+    "reported_transfers": [
+      "BT709"
+    ],
+    "codec": "h264",
+    "active_movie_mapping": false,
+    "requested_key_system": "com.widevine.alpha"
+  },
+  "delivered_hdr": "UNVERIFIED",
+  "fullscreen": "NOT TESTED for failed title",
+  "purchase_recommendation": "No purchase justified; no evidenced codec diagnosis.",
+  "diagnostic_order": [
+    {
+      "hypothesis": "Title/service availability or entitlement",
+      "status": "SPECULATIVE; first investigation because of displayed availability message; plan/region/title not inspected."
+    },
+    {
+      "hypothesis": "Embedded client or DRM compatibility",
+      "status": "SPECULATIVE; requested key system alone does not prove license success."
+    },
+    {
+      "hypothesis": "Codec installation",
+      "status": "NO supporting failure observed; not a purchase recommendation."
+    }
+  ]
+}

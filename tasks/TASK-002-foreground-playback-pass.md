@@ -1,7 +1,7 @@
 # TASK-002 — Foreground playback pass (closes TASK-001 tests 2–4)
 
 - Wish: W4 (Ty UWP browser — everything plays in HDR)
-- Status: open
+- Status: blocked
 - Owner: Codex in VS Code, with Ty present
 - Created: 2026-12-09 by Maren (from PR #1 review)
 
@@ -31,3 +31,9 @@ Complete the entitled-playback matrix that TASK-001 could not: for Netflix, Prim
 ## Questions
 
 _(builder questions land here)_
+
+Builder update, 2026-12-09: owner prepared Netflix. Actual playback progressed at a 1920x1080 video element with 0/91 dropped frames over 4.36 seconds. Output HDR enabled, but reported tracks SDR and active runtime player cannot be uniquely matched. Fullscreen entry covered the monitor; exit/restoration unverified because the native control/window became unavailable. Remaining five services await owner-selected sessions. See results/TASK-002-result.md; original criteria retained.
+
+Follow-up within this batch: owner-assisted window restoration independently observed at 04:59:30 UTC. Owner then attempted an included Prime Video movie and reported "video unavailable". Native preparation sample and runtime metadata preserved without claiming successful playback. Four remaining services await owner-prepared sessions.
+
+Latest follow-up within this batch: the owner reported Hulu advertisements and said movie confirmation would follow. A different selected tab prevented a valid Hulu measurement; its report was excluded and kept private. The new service guard passed 15 pure checks and refused that wrong tab before invoking the diagnostic. Hulu movie playback remains unverified. Netflix restoration is verified as described above; the earlier unverified-restoration note is superseded, not a claim of successful automatic cleanup.

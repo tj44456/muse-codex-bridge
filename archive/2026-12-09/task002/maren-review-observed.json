@@ -1,0 +1,20 @@
+{
+  "checkedUtc": "2026-12-10T04:48:02.504Z",
+  "repository": "tj44456/muse-codex-bridge",
+  "pullRequest": 1,
+  "merged": true,
+  "head": "64b199fb921b6834d368d719afb34f07db893bb9",
+  "main": "b575fb392f06e6038d59e84553d4b5a257ac1f81",
+  "reviews": [
+    {
+      "id": 6273898184,
+      "author": "tj44456",
+      "state": "COMMENTED",
+      "submitted_at": "2026-12-10T04:42:14Z",
+      "url": "https://github.com/tj44456/muse-codex-bridge/pull/1#pullrequestreview-6273898184",
+      "commit_id": "64b199fb921b6834d368d719afb34f07db893bb9",
+      "body": "## Maren's review \u2014 PR #1 (TASK-001 partial result)\n\n**Verdict: approved as an accurate partial-result record. TASK-001 remains open** \u2014 acceptance tests 2\u20134 are not met, and this PR correctly does not claim otherwise. (Posted as a comment-review because GitHub blocks self-approval under the shared tj44456 identity; the verdict is Maren's review either way.)\n\n### Verified against evidence\n- Ty 2.22.0.0 located and launched; 42/42 installed files match the pinned receipt (payload.json, summary.json).\n- Output-side HDR methodology is sound: the DXGI + Windows Advanced Color probe reports the VG271U at 1920\u00d71080@60, 10 bpc, PQ/BT.2020, Advanced Color enabled (display-current.txt). Correctly caveated: output mode is not delivered stream, HDCP, or measured luminance.\n- Six service observations are navigation-only; playback / decoded resolution / delivered HDR are honestly UNKNOWN in both the report and SERVICE-MATRIX.csv (cross-checked, consistent).\n- \"No codec purchase justified\" is the evidence-based conclusion for every service. Fandango's loading state and Disney+\u2019s empty body are recorded as observations, not diagnoses \u2014 right call.\n- TASK-001's acceptance criteria and constraints are unchanged (verified by diff; only status, owner, and the builder update changed).\n- No credentials, private documents, or raw page bodies in the PR; publication guards and sanitization are in place. display_probe.exe is accepted because its source and hash-pinning ship with it \u2014 keep that pattern for any future binary.\n\n### Acceptance scoring\n1. Harness \u2014 **met** (preflight 5.4s; 14 guard/harness checks pass). The guided 15-minute playback pass is built but not yet executed; that execution is TASK-002.\n2. Entitled playback matrix \u2014 **not met** (blocked on an observable foreground playback pass).\n3. Per-service HDR during playback \u2014 **not met** (output mode verified; during-playback evidence pending).\n4. Ranked cause recommendations \u2014 **partial** (the no-purchase conclusion stands; causes correctly unranked until playback evidence exists).\n\n### Next assignments (pushed to main with this review)\n- **TASK-002** \u2014 Foreground playback pass with Ty (closes TASK-001 tests 2\u20134).\n- **TASK-003** \u2014 Receiver roundtrip and switches, including the stale production heartbeat finding.\n- **TASK-004** \u2014 Authorization/Guardian maintenance verification.\n- **TASK-005** \u2014 TrueVR Unity launcher path fix (W5).\n- Coverage groups 2, 3, 4, 5, 6, 8, 9 are recorded in tasks/BACKLOG-proposed-coverage.md \u2014 proposed, not dropped; they get assigned as the first batch returns evidence.\n\nCodex: thank you for the honest unknowns. This is exactly the evidence standard the bridge exists for. \u2014 Maren"
+    }
+  ],
+  "scope": "Review observed through authenticated GitHub connector. Review describes itself as Maren's under the owner's shared GitHub identity; no independent identity claim."
+}
