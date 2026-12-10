@@ -1,0 +1,14 @@
+﻿{
+    "TaskName":  "Mutual Assistant Coordination Worker",
+    "State":  "Ready",
+    "LastRunTime":  "2026-12-10T04:07:07.0000000-09:00",
+    "LastTaskResult":  0,
+    "NextRunTime":  "2026-12-10T04:08:08.0000000-09:00",
+    "MissedRuns":  0,
+    "Action":  "C:\\Python314\\pythonw.exe",
+    "Arguments":  "-B \"F:\\logic-theorist\\execution-kiosk-agents\\mutual-coordination-20261210\\exchange_worker.py\"",
+    "ShortcutTarget":  "C:\\Python314\\pythonw.exe",
+    "ShortcutArguments":  "-B \"F:\\logic-theorist\\execution-kiosk-agents\\mutual-coordination-20261210\\exchange_app.py\"",
+    "RunLevel":  "Limited",
+    "LogonType":  "Interactive"
+}

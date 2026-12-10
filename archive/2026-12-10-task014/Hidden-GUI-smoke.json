@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-10",
+  "timezone": "America/Anchorage",
+  "checks": {
+    "withdrawn_refresh_completed": true,
+    "pause_applied_while_inspection_busy": true,
+    "resume_after_busy_completed": true,
+    "all_work_threads_observed": true,
+    "window_stayed_hidden": true,
+    "test_never_owned_sampled_foreground": false
+  },
+  "result": "Functional GUI smoke passed. The test process briefly owned sampled foreground despite its Tk window remaining withdrawn. No zero-interference claim is made.",
+  "test_store": "Disposable board, removed after the test. Test Tk root destroyed.",
+  "installed_controls_changed": false,
+  "provider_prompts_sent": 0,
+  "external_connections_tested": false,
+  "scope": "The scheduled exchange worker does not open Tk. This finding concerns the withdrawn GUI test, not a demonstrated background-worker focus fault. No further GUI test was run."
+}
