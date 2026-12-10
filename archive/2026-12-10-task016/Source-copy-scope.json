@@ -1,0 +1,42 @@
+{
+  "schema": "task016.reviewed-source-copy/v1",
+  "copied_files": [
+    "CoordinationGates.lean",
+    "Formal-checks.json",
+    "coordination_adapter.py",
+    "coordination_cli.py",
+    "coordination_client.py",
+    "viewer_coordination.py",
+    "test_coordination_adapter.py",
+    "test_coordination_client.py",
+    "test_normal_entries.py",
+    "prepare_omega.py",
+    "prepare_viewer_overlay.py",
+    "omega/omega_execution_kiosk.py",
+    "omega/omega_local_ai.py",
+    "openclaw-plugin/index.js",
+    "openclaw-plugin/openclaw.plugin.json",
+    "openclaw-plugin/package.json",
+    "tests/test_openclaw_coordination.mjs",
+    "tests/test_viewer_coordination_policy.py",
+    "webui/shared_coordination_tool.py",
+    "webui/install_webui.py",
+    "webui/test_webui_coordination.py",
+    "webui/GUIDE.txt",
+    "webui/verify_saved_client.py",
+    "webui/verify_saved_calculations.py"
+  ],
+  "legacy_viewer": {
+    "original_sha256": "03cf240a32476a3fd1ab2df5f11e8f5ac8f6b691d3f182debfd1543181ce2475",
+    "installed_candidate_sha256": "e6deb3b66bdb8763ff864e64be7aa953848eb077b32631297f0fba0c2820e301",
+    "published": "tools/coordination-connectors/viewer/transport.patch",
+    "full_original_and_updated_files_retained_locally": true,
+    "patch_reconstruction": "git apply --unidiff-zero; then CRLF-to-LF normalization reproduces the updated bytes exactly"
+  },
+  "omitted": [
+    "Machine-specific installation, rollback, inventory and live-mutation scripts",
+    "Owner binding, private gateway/model configuration, raw chat messages and source research",
+    "Existing full legacy Viewer transport; only the additive exact diff is published"
+  ],
+  "tests_prerequisites": "Viewer/legacy and installed-source tests require existing TYSBOX project packages and installed Open WebUI; this publication is not a standalone cross-platform installer."
+}

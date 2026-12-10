@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "route": "openclaw",
+  "engine": "local_ai",
+  "profile": "default",
+  "provider": "localstudy",
+  "model": "qwen3-4b-instruct-2507",
+  "native_call_id": "ZLX8ecms7HMrh7MxYhlTqoaMbJeJUhHu",
+  "tool": "execution_kiosk_coordination",
+  "key": "task016-openclaw-03",
+  "action": "submit",
+  "task_id": "TASK-16007",
+  "exchange_id": "1f71473c9a526ad989498583844012d6",
+  "input_sha256": "6777e187831e7e086000eec3bdb95d032f052b503388d3e4ff4093ffb211c2b3",
+  "request_sha256": "ab1aae261f0e684341340511febb8d1b30ee860fb3424840c5db265782e71e89",
+  "result_sha256": "1866b5a3ca23dbe9b1afdd255dd4cb3b1cf2ae8fc4d4b1435b0fa9cf1445def7",
+  "actual_model_tool_call": true,
+  "actual_call_arguments_equal_recorded_task": true,
+  "observed_receipt_state": "pending",
+  "tool_reply_reports_computation_result": false,
+  "automatic_replay_allowed": false,
+  "new_model_calls": 0,
+  "new_dispatches": 0,
+  "scope": "Read-only validation of retained actual native model call and exact matching receipt; downstream computation is separate",
+  "negative_checks": [
+    "changed intended recipient rejected",
+    "mismatched native tool result rejected"
+  ],
+  "saved_transcript_sha256": "dc9ecc62593fcc60bc809716c10e04194faee3be83579d11d05ea31739f5dc30",
+  "checks_passed": 3
+}

@@ -1,0 +1,24 @@
+{
+  "lean": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"status\": \"accepted\",\n  \"exit_code\": 0,\n  \"diagnostics\": [\n    {\n      \"caption\": \"\",\n      \"data\": \"'Coordination.unknown_not_replayed' depends on axioms: [propext]\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 16\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 16\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'Coordination.accepted_not_replayed' depends on axioms: [propext]\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 17\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 17\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'Coordination.pause_blocks' depends on axioms: [propext]\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 18\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 18\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'Coordination.authorization_required' depends on axioms: [propext]\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 19\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 19\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'Coordination.bounded_step' depends on axioms: [propext, Quot.sound]\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 20\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 20\n      },\n      \"severity\": \"information\"\n    }\n  ],\n  \"other_output\": \"\",\n  \"requested_axiom_audits\": [\n    \"Coordination.unknown_not_replayed\",\n    \"Coordination.accepted_not_replayed\",\n    \"Coordination.pause_blocks\",\n    \"Coordination.authorization_required\",\n    \"Coordination.bounded_step\"\n  ],\n  \"output_truncated\": false,\n  \"note\": \"Acceptance is relative to declared/imported axioms. Inspect #print axioms results for each theorem; sorryAx is an unfinished proof. No requested audit means no axiom audit.\"\n}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "logic_theorist": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"formula\": \"( ( p -> q ) -> ( ~ q -> ~ p ) )\",\n  \"axioms\": \"Only the five axioms in pm-axioms.txt\",\n  \"status\": \"not_proven\",\n  \"checked_proof\": \"Not proven: ( ( p -> q ) -> ( ~ q -> ~ p ) )\\nResult: 1 problems 0 proven 1 not proven\",\n  \"search_statistics\": \"Work done 52 instructions executed 170871\",\n  \"note\": \"Failure to find a proof does not establish falsity.\"\n}"
+      }
+    ],
+    "isError": false
+  },
+  "scope": "Abstract proposed gate properties only. p means admitted and q means authorized; the conditional implication is assumed for the interpretation, not a proof that runtime enforces it. Lean definitions model pause/no-replay and finite steps; actual code requires separate tests."
+}

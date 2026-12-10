@@ -1,0 +1,35 @@
+{
+  "sampled_at": "2026-12-10T14:24:01.346224+00:00",
+  "automatic_replay_allowed": false,
+  "requests_submitted": 0,
+  "restarts": 0,
+  "service": {
+    "returncode": 0,
+    "fields": {
+      "MainPID": "2452431",
+      "ExecMainStatus": "0",
+      "ActiveState": "active",
+      "SubState": "running",
+      "ActiveEnterTimestamp": "Thu 2026-12-10 05:21:35 AKST"
+    }
+  },
+  "tcp_listener": "reachable",
+  "health": {
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 27
+  },
+  "task016-openclaw-01": {
+    "saved_intake_exists": false
+  },
+  "task016-openclaw-02": {
+    "saved_intake_exists": false
+  },
+  "isolated_tests": {
+    "run": 7,
+    "success": true,
+    "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.281s\n\nOK\n"
+  },
+  "probe_sha256": "f72d21e87d4c9526dc33562d597d752b388a0b0c1805fcf6edfd1c5c188358ab",
+  "limits": "Current listener and health observations do not establish the prior URLError cause. Prior intents retained without resubmission."
+}

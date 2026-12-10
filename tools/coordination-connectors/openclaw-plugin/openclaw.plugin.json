@@ -1,0 +1,11 @@
+{
+  "id": "mutual-assistant-coordination",
+  "name": "Mutual Assistant Coordination",
+  "version": "0.1.0",
+  "description": "Caller-bound local task intake and saved-result inspection. Existing controls and normal-client execution stay authoritative; no external sends or arbitrary execution.",
+  "configSchema": {
+    "type": "object", "additionalProperties": false,
+    "required": ["schemaRevision"],
+    "properties": {"schemaRevision": {"type": "string", "enum": ["mutual-coordination-v1"]}}
+  }
+}

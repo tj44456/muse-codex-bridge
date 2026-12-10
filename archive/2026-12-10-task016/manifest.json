@@ -1,0 +1,272 @@
+{
+  "schema": "task016.public-artifact-manifest/v1",
+  "files": [
+    {
+      "path": "archive/2026-12-10-task016/.gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "archive/2026-12-10-task016/Batch-validation.json",
+      "bytes": 4635,
+      "sha256": "185105253330dd7271ba55648e1041376e4cb3824f773ac6622e5e744ee298c8"
+    },
+    {
+      "path": "archive/2026-12-10-task016/Gateway-Readiness-Diagnosis.json",
+      "bytes": 1099,
+      "sha256": "3440a214ffa0c13b00976236d5307dc00d7378e31e8c9bc46c87c6477c63aa71"
+    },
+    {
+      "path": "archive/2026-12-10-task016/Independent-Omega-mathematics.json",
+      "bytes": 1233,
+      "sha256": "a23d958316f3820363563385a69f8aa640402a4ae1bee9a49a3a6d33e7032075"
+    },
+    {
+      "path": "archive/2026-12-10-task016/Independent-OpenClaw-mathematics.json",
+      "bytes": 1325,
+      "sha256": "f08bbfe84c90dbd241bd0276de83b696433df659a0f6d72c938c39effaa63ab3"
+    },
+    {
+      "path": "archive/2026-12-10-task016/Installation-audit-20261210T142751Z.json",
+      "bytes": 4693,
+      "sha256": "adf9b80ea3021c1635278ac2d444a6446f8734664e2fa2c39775d0541434a39b"
+    },
+    {
+      "path": "archive/2026-12-10-task016/OpenClaw-native-call-verified.json",
+      "bytes": 1311,
+      "sha256": "6712a37ef7c80d1212fbbff35b3a1b3b63ab10c002d6bb603cda59b64d85e865"
+    },
+    {
+      "path": "archive/2026-12-10-task016/OpenClaw-native-inspection-verified.json",
+      "bytes": 1319,
+      "sha256": "0d61972867c8dca5c04f21ba9eb48dc748311c0fa41f3579772b52736a8a5a31"
+    },
+    {
+      "path": "archive/2026-12-10-task016/Prepublication-bridge-check.json",
+      "bytes": 423,
+      "sha256": "6061fb863daf751c20708f309c524f9c0d0339403cb6286c0f2b596c10e2f112"
+    },
+    {
+      "path": "archive/2026-12-10-task016/proposed-task017/checks.json",
+      "bytes": 960,
+      "sha256": "907dd47d1cda565d73e95f5a413a2b6a56da5741366d593fd3831efecaf67ba7"
+    },
+    {
+      "path": "archive/2026-12-10-task016/proposed-task017/manifest.json",
+      "bytes": 694,
+      "sha256": "a1abf454a9269b98aac9788bcfd48af519129091a02ba0d2001442e432e652a6"
+    },
+    {
+      "path": "archive/2026-12-10-task016/Registered-OpenClaw-catalog.json",
+      "bytes": 779,
+      "sha256": "0a6d76b5af60bc4e075d3976eb254471dbe67c4169fa90f6e03401477ed1be53"
+    },
+    {
+      "path": "archive/2026-12-10-task016/Source-copy-scope.json",
+      "bytes": 1897,
+      "sha256": "5040a2984b08165a686f6aaba2cc98c577f1a4575c304b9a8bdfca90080d67fb"
+    },
+    {
+      "path": "archive/2026-12-10-task016/Synthetic-Omega-observation.json",
+      "bytes": 6030,
+      "sha256": "fc058cb5acb779cadec5d7844f8e3bbe2fa0e18c54f2d0012439802de80e557d"
+    },
+    {
+      "path": "archive/2026-12-10-task016/Synthetic-OpenClaw-observation.json",
+      "bytes": 6043,
+      "sha256": "23ba7f0c3d19c027be6e2e825d45424b72add0dfe275a6da474bd4180e6ad421"
+    },
+    {
+      "path": "archive/2026-12-10-task016/Viewer-patch-check.json",
+      "bytes": 775,
+      "sha256": "570b8090d07ac3b925a0b4db53ec3c7657e5676711b89fee598efdd3f54f5fda"
+    },
+    {
+      "path": "archive/2026-12-10-task016/webui/Independent-WebUI-mathematics.json",
+      "bytes": 3350,
+      "sha256": "5ad77270952697bf291bb90f831db4028c3a3817026c18dfaa34789712c8e06e"
+    },
+    {
+      "path": "archive/2026-12-10-task016/webui/Installed-injection-audit.json",
+      "bytes": 2764,
+      "sha256": "afed599ee8667184ccd0ec361dfc4e2dbaa2b8b8695e99a4707cf66542bc0943"
+    },
+    {
+      "path": "archive/2026-12-10-task016/webui/Native-provenance-checks.json",
+      "bytes": 1101,
+      "sha256": "ecf3954881720e01dc9bb615075808080130e1f5cc71b90ad550fc19919bb36f"
+    },
+    {
+      "path": "archive/2026-12-10-task016/webui/Published-arithmetic-checks.json",
+      "bytes": 887,
+      "sha256": "6d237d471c7a6599a19b4bd140a81e42f2b62293ca9209f0600245613d643d36"
+    },
+    {
+      "path": "archive/2026-12-10-task016/webui/Synthetic-calculation-observations.json",
+      "bytes": 13395,
+      "sha256": "2b844b03f2cece8a024c6ad302982c821fc62686c3e3f9dc0a2c1cc413bb3d84"
+    },
+    {
+      "path": "archive/2026-12-10-task016/webui/test-results.json",
+      "bytes": 454,
+      "sha256": "1052797c4a80fd1c2ba70334177764984f1219eabd31b0a5352af7973341362e"
+    },
+    {
+      "path": "archive/2026-12-10-task016/webui/webui-helper-verified-native-call.json",
+      "bytes": 1117,
+      "sha256": "17678a3ad4abdac9c60fdcd2aefe7b21a9816502e27745e060fa85466d9c1a9e"
+    },
+    {
+      "path": "archive/2026-12-10-task016/webui/webui-qwen-verified-native-call.json",
+      "bytes": 1108,
+      "sha256": "4aeca5f629482cde4f937a02245c239d41d9f99b7633fbaafaadf2022a47de4b"
+    },
+    {
+      "path": "tools/coordination-connectors/.gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": "tools/coordination-connectors/check_saved_openclaw.py",
+      "bytes": 4818,
+      "sha256": "80858c1268fa1bcb9cf74aa79d98798d6a07a8b0fc33c1bfabe3e42183698ccb"
+    },
+    {
+      "path": "tools/coordination-connectors/coordination_adapter.py",
+      "bytes": 25473,
+      "sha256": "b706f714953bf75979535ffd19ac3b3b2c7360cf3824be2cf4dc75d227056963"
+    },
+    {
+      "path": "tools/coordination-connectors/coordination_cli.py",
+      "bytes": 1452,
+      "sha256": "1473b3ad34d21a59ef04b507f58384443d9e980d9b8468a9efe08d07f7ce763a"
+    },
+    {
+      "path": "tools/coordination-connectors/coordination_client.py",
+      "bytes": 3851,
+      "sha256": "3c3f39dd7457b8709397ed19434ec01fbd35519bbfb0421a86e413900d17264c"
+    },
+    {
+      "path": "tools/coordination-connectors/CoordinationGates.lean",
+      "bytes": 692,
+      "sha256": "e913adf3890d7797616998db38e95c5e3f5ad29ff992bfc9f99941a445e99f9a"
+    },
+    {
+      "path": "tools/coordination-connectors/Formal-checks.json",
+      "bytes": 3810,
+      "sha256": "8a58e81b5585203720ff1351c70f7d5f04a4a72fc53e78ffecd4833df1ff23e5"
+    },
+    {
+      "path": "tools/coordination-connectors/GUIDE.txt",
+      "bytes": 7637,
+      "sha256": "2550cbbfd9c994d56b1085524e7c3e20b1d07a68ac7b20187f1a5cdc27c5c16e"
+    },
+    {
+      "path": "tools/coordination-connectors/omega/omega_execution_kiosk.py",
+      "bytes": 21439,
+      "sha256": "23b14b6f445fcf4354d2b8d40d2f5fc815b42695fde9e412452901d2ac4ae9d1"
+    },
+    {
+      "path": "tools/coordination-connectors/omega/omega_local_ai.py",
+      "bytes": 13722,
+      "sha256": "c1cb116fc958600b856264549e520044fbee4372c2571999edef0c0c91ce0afa"
+    },
+    {
+      "path": "tools/coordination-connectors/openclaw-plugin/index.js",
+      "bytes": 8002,
+      "sha256": "4d4fa6a902ec1bcb3d7f874f6e5cdc735d359b42c3cfcac0eaa7524a52e2e8df"
+    },
+    {
+      "path": "tools/coordination-connectors/openclaw-plugin/openclaw.plugin.json",
+      "bytes": 504,
+      "sha256": "e3e82608c79a493a4125adda8af85816fa13177420b7503f87ec3d969bdd3065"
+    },
+    {
+      "path": "tools/coordination-connectors/openclaw-plugin/package.json",
+      "bytes": 153,
+      "sha256": "558ae2f807c83e7028f8689bc147bb801345cc483f5e48874ecf345a6125ace7"
+    },
+    {
+      "path": "tools/coordination-connectors/prepare_omega.py",
+      "bytes": 2235,
+      "sha256": "ebfe6e9b3d91d4db522e165102ea1ed7b0f318eee6f6e828d7d840c0f61ddae3"
+    },
+    {
+      "path": "tools/coordination-connectors/prepare_viewer_overlay.py",
+      "bytes": 7267,
+      "sha256": "a024d831aeca3b315cc7872ebf63a9141f3f8332f21b5354519f19f653c34a98"
+    },
+    {
+      "path": "tools/coordination-connectors/test_coordination_adapter.py",
+      "bytes": 19633,
+      "sha256": "a56c306890b44e6fa746e3961bb35f01f023dffbcdf4369082b1650daf9423c9"
+    },
+    {
+      "path": "tools/coordination-connectors/test_coordination_client.py",
+      "bytes": 3551,
+      "sha256": "feee2aa5f1d4f1b1ea11c0c4d935b2a1b5ddead04b542c9a8a88172c2f2cbfba"
+    },
+    {
+      "path": "tools/coordination-connectors/test_normal_entries.py",
+      "bytes": 3656,
+      "sha256": "78fe3212b6bebbb4542033931fbec4dcaa59a0e6fdc9520f5613a0408d1e6866"
+    },
+    {
+      "path": "tools/coordination-connectors/tests/test_openclaw_coordination.mjs",
+      "bytes": 5155,
+      "sha256": "31c2b5de531a8908062fac6f169e2c4d7f3ac02dcd4a8eba3e2daa150a253019"
+    },
+    {
+      "path": "tools/coordination-connectors/tests/test_viewer_coordination_policy.py",
+      "bytes": 8347,
+      "sha256": "5f88d912c6a8035baac91b7620a2340c5c83fd37f111fa14efb306e7f270d248"
+    },
+    {
+      "path": "tools/coordination-connectors/viewer/transport.patch",
+      "bytes": 7567,
+      "sha256": "909ad747142623563731f26079d9fd97c5a16669bb278a059c78bd66c6d7cd2e"
+    },
+    {
+      "path": "tools/coordination-connectors/viewer_coordination.py",
+      "bytes": 1643,
+      "sha256": "cd9289914c1315b2caf38b872f403115cb73b6d47e082cf7fa4591aaa2f7666f"
+    },
+    {
+      "path": "tools/coordination-connectors/webui/check_published_math.py",
+      "bytes": 2349,
+      "sha256": "0e26e845de7558da280f9af16b1c41a788d1fbc8ecff211c6606b41da2a44c4e"
+    },
+    {
+      "path": "tools/coordination-connectors/webui/GUIDE.txt",
+      "bytes": 3764,
+      "sha256": "2cfbb48e0264300555cb71e014a9ffef8ba8a9a4bf279530f06785779ef3a71c"
+    },
+    {
+      "path": "tools/coordination-connectors/webui/install_webui.py",
+      "bytes": 16872,
+      "sha256": "8102153a52b08a64aa57d338353bfc221d917aca30015f663e6c3e3398d4f9a9"
+    },
+    {
+      "path": "tools/coordination-connectors/webui/shared_coordination_tool.py",
+      "bytes": 6096,
+      "sha256": "88c646436ef84d111912592a9797599962387980bdd6a723b079902487f14905"
+    },
+    {
+      "path": "tools/coordination-connectors/webui/test_webui_coordination.py",
+      "bytes": 18773,
+      "sha256": "67dda3cb45a5a9a23f868f74f1e3f8b27064f68d2f27fdd2d6f473a601850868"
+    },
+    {
+      "path": "tools/coordination-connectors/webui/verify_saved_calculations.py",
+      "bytes": 4340,
+      "sha256": "8e17a92d279e6801fde62483ca32e4b1fb8becd24ca4ecf1eced54bee38e99b3"
+    },
+    {
+      "path": "tools/coordination-connectors/webui/verify_saved_client.py",
+      "bytes": 4207,
+      "sha256": "b6ddb1055b6594c94d673b8cba64a929f7d66a965740dc38a7867f053528d26f"
+    }
+  ],
+  "excludes": "This top-level manifest itself and task/result Markdown. Proposed-task017 records are candidate-only, not installed components.",
+  "private_source_passages_included": false
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "task016.viewer-patch-check/v1",
+  "exact_original_sha256": "03cf240a32476a3fd1ab2df5f11e8f5ac8f6b691d3f182debfd1543181ce2475",
+  "exact_updated_sha256": "e6deb3b66bdb8763ff864e64be7aa953848eb077b32631297f0fba0c2820e301",
+  "patch_sha256": "909ad747142623563731f26079d9fd97c5a16669bb278a059c78bd66c6d7cd2e",
+  "passed": true,
+  "raw_git_apply_bytes_match": false,
+  "line_ending_normalization": "git apply preserved original CRLF; normalize resulting source to LF to reproduce candidate bytes",
+  "normalized_exact_bytes_match": true,
+  "scope": "Applied only to a disposable copy of retained pre-update source; no change beyond CRLF to LF normalization required to match candidate",
+  "live_writes": 0,
+  "gateway_calls": 0,
+  "model_calls": 0
+}

@@ -1,0 +1,127 @@
+SHARED LOCAL ASSISTANT COORDINATION - TASK-016
+10 December 2026. Installed state and actual route observations are in the
+TASK-016 result report. This is an additive integration with the existing board.
+
+WHAT THIS DOES
+The new connector lets a supported local caller read its catalog, status and
+resource overview, submit one bounded typed task, and inspect its retained
+receipt. The existing worker can advance accepted tasks under the current local
+standing policy. It is not an unrestricted shell, device controller, identity
+provider, or permission grant. It does not change model weights or training.
+
+ASSISTANT VIEWER
+Select OpenClaw or Omega normally. In the normal prompt box enter:
+/coordinate {"action":"catalog"}
+/coordinate {"action":"status"}
+/coordinate {"action":"resources"}
+
+These exact /coordinate commands use the installed typed transport directly,
+without asking the selected language model to generate a tool call. The six
+response-engine choices and default/male/female learning-memory banks remain
+available; selecting a memory bank does not create another biological brain or
+VM. The typed entry was checked across all 36 Viewer selections. This does not
+mean that all 36 selected models autonomously selected a new tool.
+
+The catalog includes calculator_example.request and the current closed request
+contract. Use that checked structure for a new bounded synthetic calculator
+request, with a new stable key and task ID for a genuinely new task. A generic
+shape is:
+{"action":"submit","key":"my-task-01","task_id":"TASK-17001",
+ "recipient":"viewer-omega","kind":"calculator",
+ "calculation":{...one complete existing typed calculator request...},
+ "engine":"local_ai","profile":"default"}
+The ellipsis is explanatory only; it is not valid request JSON. Copy an actual
+catalog example and retain its assumptions. For a Viewer recipient, engine and
+profile choose supported existing downstream settings. WebUI recipients use
+their existing profile and reject those extra selector fields.
+
+After submission, inspect using the SAME caller and key:
+/coordinate {"action":"inspect","key":"my-task-01"}
+
+OMEGA SDK
+The installed omega_execution_kiosk.coordinate(command) and
+omega_local_ai.coordinate(command) functions expose the same closed JSON
+protocol with the fixed omega caller. These are trusted local program entry
+points, not proof that an unmodified language model will discover them itself.
+
+OPEN WEBUI
+Use the existing Qwen or AI Training Helper model choice. The private tool
+shared_assistant_coordination_20261210 supplies shared_coordination(request_json).
+Ask the model to use that tool with the exact catalog or task JSON. The server
+supplies authenticated owner and original model metadata; generated text cannot
+choose another caller. The Helper may use the same local Qwen inference backend.
+Those are two normal profiles, not a claim of two different trained weights.
+
+One actual native tool submission was observed from each of these two profiles.
+The saved function call and matching tool output were checked against the exact
+request. Each later downstream synthetic result passed an independent Fraction
+check. No other Open WebUI model choice is claimed live-tested by this update.
+See webui/GUIDE.txt for the narrower metadata and installation details.
+
+OPENCLAW
+The plugin defines execution_kiosk_coordination. Registration and the actual
+gateway tool probe must both pass before claiming its live availability. The
+first probe found that the plugin was not loaded; its retained uncertain record
+was not replayed or relabeled completed. Read the final result report for the
+separately recorded correction and observed outcome. The corrected registered
+catalog probe passed. An additional actual normal Viewer local_ai/default model
+call selected the coordination tool and submitted its exact new synthetic task;
+the saved transcript and matching receipt were independently checked. This
+observation covers that one engine/profile, not every Viewer choice. A direct
+gateway tool probe alone is not evidence of language-model tool selection.
+
+RECEIPTS AND INTERRUPTION
+accepted/pending or queued means the task was saved, not solved or applied.
+result_observed means an actual downstream receipt was retained. Its report
+still distinguishes computed numbers from real-world changes. An independently
+checked synthetic molecule count does not establish a physical measurement,
+wish fulfillment, human-brain equivalence or applied physical outcome.
+
+Keep the same key and inspect after an interruption. Equivalent duplicates must
+return the existing receipt; different content under the same key is rejected.
+If acknowledgement is uncertain, do not resend with a fresh key. The connector
+and worker preserve unknown-work, Pause, Revoke and admission/resource gates.
+No tool can turn the board back on, change its standing policy or bypass an
+unresolved Viewer turn. Use the existing board controls for owner management.
+
+BOUNDARIES AND RESOURCES
+The shared large configured RAM ceiling remains a requested upper bound. Actual
+host RAM, guest RAM, model context, disk and runtime limits still control work.
+The VM and model resources view reports those distinctions. It does not create
+RAM, reserve all available memory, resize a VM or increase a hosted model limit.
+Ubuntu/WSL shares host resources and is not a sandbox for hostile code. Work may
+contend with other applications. No software continues executing without power,
+working storage and a running operating system; retained records support later
+recovery rather than guaranteeing perpetual operation.
+
+Dot, Muse/Maren and Merlin still need their existing authenticated handoff or
+manual supported interface. This addition does not install their own inbound
+connection, impersonate them from a sender label, send paid provider requests,
+or copy browser credentials. Shared GitHub attribution is not independent
+authentication of a named assistant. Current provider controls remain in force.
+
+PUBLICATION AND RECOVERY
+This repository contains reusable core/connectors, synthetic isolated checks,
+compact evidence and the narrow Viewer integration patch. Full legacy Viewer
+source and machine-specific deployment/inventory scripts remain locally with
+their rollback records. Those existing project prerequisites are needed for
+the corresponding integration tests; this folder is not a generic installer.
+Do not replay the completed installation or model tests to reconstruct history.
+
+The Viewer patch was checked on a disposable copy of the exact retained original.
+Git preserves that original's CRLF endings; normalizing the patched text to LF
+reproduces the reviewed updated bytes. Both source hashes and this distinction
+are in Viewer-patch-check.json. This is an audit procedure, not an instruction to
+patch the current installed Viewer again.
+
+To reproduce only the independent arithmetic checks on any suitable Python
+installation, run python -B tools/coordination-connectors/webui/check_published_math.py
+from this repository. It reads the published synthetic observations, checks both
+exact rational answers and rejects deliberately altered numbers and input hashes.
+It sends no API request and performs no model inference or task submission.
+
+The local installers preserve before/after records and stop if an acknowledgement
+or current file/object is uncertain. Rollback restores only matching reviewed
+changes; it does not clear submitted tasks or overwrite subsequent edits.
+Maren's review is separate from Codex's implementation and tests. Check the PR
+for an actual review; none should be inferred from publication alone.

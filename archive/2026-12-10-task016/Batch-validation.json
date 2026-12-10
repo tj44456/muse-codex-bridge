@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-10",
+  "scope": "Installed shared local assistant coordination connection; tests are separated by kind rather than summed",
+  "isolated_categories": [
+    {"category":"durable core adapter", "tests":33, "passed":true},
+    {"category":"fixed subprocess client", "tests":7, "passed":true},
+    {"category":"normal typed entry and installed SDK contract", "tests":4, "passed":true, "note":"Selection subcases are not additional unit tests"},
+    {"category":"installation, guarded rollback, allowlist and pre-action continuation", "tests":9, "passed":true},
+    {"category":"OpenClaw plugin injected checks", "checks":71, "passed":true, "note":"Assertions/checks, not 71 separately named unittest cases"},
+    {"category":"Viewer legacy regression", "tests":43, "passed":true, "note":"Two stale fixture signatures corrected in a separate test copy; production gates unchanged"},
+    {"category":"Viewer coordination policy", "tests":10, "passed":true},
+    {"category":"registered gateway probe", "tests":7, "passed":true, "note":"Latest probe includes listener check and bounded transport diagnostics; not evidence of a historical connection error cause"},
+    {"category":"Open WebUI injected wrapper and installation", "tests":40, "passed":true},
+    {"category":"Open WebUI saved native-call provenance", "checks":8, "passed":true},
+    {"category":"OpenClaw saved native submit and inspect provenance", "checks":6, "passed":true}
+  ],
+  "live_observations": {
+    "viewer_typed_catalog_combinations": {"passed":36,"total":36,"scope":"2 assistants x 6 engines x 3 memory profiles; actual installed typed transport, no model inference"},
+    "webui_qwen": "Actual model-selected shared_coordination submission, exact receipt and completed synthetic result",
+    "webui_helper": "Actual model-selected shared_coordination submission, exact receipt and completed synthetic result",
+    "omega": "Actual installed SDK submission and completed synthetic result; free-form model tool selection not established",
+    "openclaw": "Actual registered catalog, normal local_ai/default model-selected submit, completed result, and model-selected saved-result inspection",
+    "independent_arithmetic_results":4,
+    "independent_arithmetic_scope":"Exact rational central/lower/upper agreement for synthetic volumes 3,4,6,7 mL at density 1g/mL and molar mass 18g/mol; supplied assumptions, not physical measurements"
+  },
+  "installation": {
+    "first_publication_files":14,
+    "allowlist_correction_files":5,
+    "actual_gateway_restarts":2,
+    "corrective_attempts_refused_before_service_action":3,
+    "live_openwebui_api_writes":3,
+    "automation_temporarily_paused":true,
+    "automation_restored_enabled":true,
+    "automation_before_revision":7,
+    "automation_after_revision":9,
+    "board_policy_changed":false,
+    "resources_or_model_weights_changed":false,
+    "old_unknown_work_replayed":false,
+    "complete_gateway_quiescence_claimed":false,
+    "rollback_executed_live":false,
+    "rollback_guards_tested":true
+  },
+  "retained_nonpasses": [
+    "Initial registered OpenClaw submission did not reach intake; plugin was excluded from plugins.allow. Original HTTP details were not retained by the earlier probe.",
+    "A separate later registered OpenClaw submission encountered URLError before any HTTP response; no intake found. Exact past connection-error cause unproven; current TCP/health readiness and actual calls passed.",
+    "Original Omega TASK-16002 remains inspection_required after an unclassified TransportError with no matching saved Viewer/science receipt. Never replayed or marked completed.",
+    "Normal-model test harness session errors and busy-slot refusal occurred before submission; their records were preserved. After correcting known pre-admission issues, one actual model submission was observed.",
+    "Prospective typed pre-admission deferral changes are separate isolated candidate work unless their own later deployment evidence says otherwise. They do not repair or reinterpret the original unknown job."
+  ],
+  "formal_checks": {
+    "lean_checked_declarations":5,
+    "lean_dependencies":["propext","Quot.sound"],
+    "logic_theorist_status":"not_proven",
+    "scope":"Abstract conditional gate properties; no whole-system or physical safety proof; not_proven does not establish falsity"
+  },
+  "not_established": [
+    "Automatic free-form tool selection by every engine/profile",
+    "Direct authenticated inbound connectors for Dot, Muse/Maren or Merlin",
+    "Maren review",
+    "Model training, physical outcome, wish fulfillment or indefinite safe operation"
+  ]
+}
