@@ -1,0 +1,96 @@
+{
+  "schema": "isolated-coordination.formal-checks/v1",
+  "scope": "Abstract guard model only; not a proof of implementation, isolation, sentient identity, fulfilled wishes or permanent safety.",
+  "lean": {
+    "status": "accepted",
+    "exit_code": 0,
+    "diagnostics": [
+      {
+        "caption": "",
+        "data": "'IsolationPolicy.dot_preparation_only' does not depend on any axioms",
+        "endPos": {
+          "column": 6,
+          "line": 28
+        },
+        "fileName": "<stdin>",
+        "isSilent": false,
+        "keepFullRange": false,
+        "kind": "[anonymous]",
+        "pos": {
+          "column": 0,
+          "line": 28
+        },
+        "severity": "information"
+      },
+      {
+        "caption": "",
+        "data": "'IsolationPolicy.paused_blocks' does not depend on any axioms",
+        "endPos": {
+          "column": 6,
+          "line": 29
+        },
+        "fileName": "<stdin>",
+        "isSilent": false,
+        "keepFullRange": false,
+        "kind": "[anonymous]",
+        "pos": {
+          "column": 0,
+          "line": 29
+        },
+        "severity": "information"
+      },
+      {
+        "caption": "",
+        "data": "'IsolationPolicy.no_calculator_blocks' does not depend on any axioms",
+        "endPos": {
+          "column": 6,
+          "line": 30
+        },
+        "fileName": "<stdin>",
+        "isSilent": false,
+        "keepFullRange": false,
+        "kind": "[anonymous]",
+        "pos": {
+          "column": 0,
+          "line": 30
+        },
+        "severity": "information"
+      },
+      {
+        "caption": "",
+        "data": "'IsolationPolicy.evidence_required' does not depend on any axioms",
+        "endPos": {
+          "column": 6,
+          "line": 31
+        },
+        "fileName": "<stdin>",
+        "isSilent": false,
+        "keepFullRange": false,
+        "kind": "[anonymous]",
+        "pos": {
+          "column": 0,
+          "line": 31
+        },
+        "severity": "information"
+      }
+    ],
+    "other_output": "",
+    "requested_axiom_audits": [
+      "IsolationPolicy.dot_preparation_only",
+      "IsolationPolicy.paused_blocks",
+      "IsolationPolicy.no_calculator_blocks",
+      "IsolationPolicy.evidence_required"
+    ],
+    "output_truncated": false,
+    "note": "Acceptance is relative to declared/imported axioms. Inspect #print axioms results for each theorem; sorryAx is an unfinished proof. No requested audit means no axiom audit."
+  },
+  "logic_theorist": {
+    "formula": "( ( p -> q ) -> ( ( q -> r ) -> ( p -> r ) ) )",
+    "axioms": "Only the five axioms in pm-axioms.txt",
+    "status": "proven",
+    "checked_proof": "Proven: ( ( p -> q ) -> ( ( q -> r ) -> ( p -> r ) ) )\nProof:\n     detachment using axiom or theorem ( ( A \\/ ( B \\/ C ) ) -> ( B \\/ ( A \\/ C ) ) )\n     substitution using axiom or theorem ( ( B -> C ) -> ( ( A \\/ B ) -> ( A \\/ C ) ) )\nResult: 1 problems 1 proven 0 not proven",
+    "search_statistics": "Work done 2 instructions executed 9959",
+    "note": "Failure to find a proof does not establish falsity."
+  },
+  "interpretation": "Logic Theorist implication composition: if a verified receipt requires a bound guest observation, and such an observation requires a matching input, then a verified receipt requires a matching input. The two implications are modeling assumptions, not empirical claims."
+}

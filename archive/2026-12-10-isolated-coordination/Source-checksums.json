@@ -1,0 +1,15 @@
+{
+  "isolated_packets.py": "88fec63290c086341f50130c280cdb862f4c9d5134619afec15ee31979e4ce89",
+  "isolated_bridge.py": "27c30f37f409fee1ed4b35562d1e320e07cef3c89a57f93c38a10ebd95dd8381",
+  "isolated_app.py": "a3ee27ea4eeccf64e8e219c08b0e938df246dd955b61fdf6a668e0cc2b8b552d",
+  "test_isolated_packets.py": "885e9fadce3718bc70d623084a3ffac136a4d371446d9f45a05434199409fb58",
+  "test_isolated_bridge.py": "d4537a0cb629e9ba6173aa0306302a1071b94cfd6fc7969b3eda23eb6bbadff7",
+  "test_isolated_app.py": "137a7abb15491883267db1973942fe88609343f235fca0997b15ea131884e559",
+  "IsolationPolicy.lean": "0bb1c2ea4673fec92dc0583428af570602c6b495c02ffa4481a1d2fe118d65ef",
+  "Formal-checks.json": "b801bdf7c2c976ecedaf5b0e7bb191231ee9d19b1a07519f0e3b63d6f89a6723",
+  "GUIDE.txt": "4a36e9bfb3ff5c682d00295edbbfcc0e11a01f6243626717373cb19d6b1c9ee1",
+  "Dot-handoff.txt": "c3c98d9691995f4b28edb95781cd7214d3c38fa395ca318c4b9f22008396903d",
+  "training-reference.jsonl": "b6748ee7e891bb2af0b646d7a48cded9e00ac73c4263eaa372f0cf11308b757d",
+  "example-task.json": "1b7d65cb16ab536a68d92b71f722e8951eeb441e52c66c5d6316e8f83ffcc99f",
+  "Dot-prepared-example.json": "dc7ca9953e4167db27f550a804f7acbbc7304b7264595cef6f9df39c5f953a66"
+}

@@ -1,0 +1,22 @@
+VM observation -- 2026-12-10T10:32:09.526996+00:00
+
+Runtime: F:\ExecutionKiosk\MerlinVM-20261209
+Disk: F:\ExecutionKiosk\MerlinVMPrivate\guest.qcow2
+
+Running PID 42128; WHPX; 2 vCPU; 3072 MiB guest RAM; BELOW_NORMAL_PRIORITY_CLASS.
+Sample QEMU CPU: 0.0% over two seconds; RSS 1741.3 MiB.
+Host available RAM: 34.43 GiB; F: free 185.92 GiB.
+Guest Xvfb/Openbox/VNC/noVNC/Edge services: {'merlin-xvfb': 'active', 'merlin-openbox': 'active', 'merlin-vnc': 'active', 'merlin-novnc': 'active', 'merlin-edge': 'active'}
+Guest CDP ready: True; VNC authentication required: True
+Host foreground unchanged during checks: True
+
+No prompts, host input, desktop opening, VM lifecycle operations, control changes or secret/private-source reads.
+
+Limitations:
+- The existing VM separates desktop input and display; this sample does not prove zero performance interference.
+- CPU, RAM, disk and network capacity remain shared with host applications. Below Normal priority is not a hard CPU limit.
+- The VM starts with 3 GiB RAM and 2 vCPU and checks 8 GiB free host RAM/storage reserves at startup; these are not continuous job admission gates.
+- Existing guest SSH protocol is a fixed Merlin protocol, not a general code or agent executor.
+- Dot connectivity, newly named assistant connectivity, and guest task execution were not tested by this observation.
+- No raw clipboard or full guest configuration was read; no clipboard integration was enabled by these checks.
+- Observed VM health is separate from protected playback, gaming smoothness, physical outcomes, and indefinite availability.

@@ -1,0 +1,1 @@
+{"acceptance_tests":["Distinguish a proposed plan from an observed result."],"action":"planning","intent":"Prepare a local task plan for an owned sample check.","sources":[{"reference":"Synthetic local example, not a private source","sha256":null,"source_id":"sample"}],"task_id":"TASK-999"}
