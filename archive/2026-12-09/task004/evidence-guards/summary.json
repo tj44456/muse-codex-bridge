@@ -1,0 +1,18 @@
+{
+  "schema": "task004-evidence-guards/v1",
+  "checked_at_utc": "2026-12-10T04:58:00Z",
+  "exit_code": 0,
+  "checks": 3,
+  "existing_evidence_refused_before_fixture_work": true,
+  "existing_health_file_refused_before_inspection": true,
+  "all_task_scripts_parse": true,
+  "sentinels_preserved": true,
+  "separate_from_original_116_tests": true,
+  "original_116_suites_rerun": false,
+  "production_mutations": false,
+  "source_sha256": {
+    "run_isolated_checks.py": "1357e36afd143f4715de7235fbaedcb65ca49fb6282f2a457131c82ef916f8ec",
+    "inspect_health.py": "9d75ea267086167ee36dadf9691dd60073a2ad67e273321bed53183f6b9f2919",
+    "test_evidence_guards.py": "1e31a4b7256199a3b177613b2889ff4988d55a54761cd71334699d056affee41"
+  }
+}

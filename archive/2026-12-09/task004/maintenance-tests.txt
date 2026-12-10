@@ -1,0 +1,18 @@
+TASK004_TEST_COUNT=12
+test_begin_creates_two_owned_holds_and_disables_only_three (test_maintenance_install.Install.test_begin_creates_two_owned_holds_and_disables_only_three) ... ok
+test_begin_never_replayed (test_maintenance_install.Install.test_begin_never_replayed) ... ok
+test_changed_owner_prevents_publish (test_maintenance_install.Install.test_changed_owner_prevents_publish) ... ok
+test_changed_predecessor_rejected (test_maintenance_install.Install.test_changed_predecessor_rejected) ... ok
+test_disabled_task_stays_disabled (test_maintenance_install.Install.test_disabled_task_stays_disabled) ... ok
+test_existing_hold_not_overwritten (test_maintenance_install.Install.test_existing_hold_not_overwritten) ... ok
+test_finish_removes_exact_owned_holds_and_starts_fixed_three (test_maintenance_install.Install.test_finish_removes_exact_owned_holds_and_starts_fixed_three) ... ok
+test_no_restart_on_uncertain_finish (test_maintenance_install.Install.test_no_restart_on_uncertain_finish) ... ok
+test_publish_archives_old_and_restores_task_state_under_holds (test_maintenance_install.Install.test_publish_archives_old_and_restores_task_state_under_holds) ... ok
+test_replaced_hold_prevents_finish (test_maintenance_install.Install.test_replaced_hold_prevents_finish) ... ok
+test_uncertain_publication_never_replayed (test_maintenance_install.Install.test_uncertain_publication_never_replayed) ... ok
+test_unexpected_f_destination_rejected (test_maintenance_install.Install.test_unexpected_f_destination_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 4.578s
+
+OK

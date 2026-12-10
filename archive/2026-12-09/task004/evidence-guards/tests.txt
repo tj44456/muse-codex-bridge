@@ -1,0 +1,8 @@
+test_all_task_scripts_parse (__main__.EvidenceGuards.test_all_task_scripts_parse) ... ok
+test_existing_evidence_refused_before_fixture_creation (__main__.EvidenceGuards.test_existing_evidence_refused_before_fixture_creation) ... ok
+test_existing_health_report_refused_before_inspection (__main__.EvidenceGuards.test_existing_health_report_refused_before_inspection) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.133s
+
+OK

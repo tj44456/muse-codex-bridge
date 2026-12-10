@@ -1,0 +1,62 @@
+TASK004_TEST_COUNT=56
+test_adapter_hold_and_unverified_pins_are_preserved (test_guardian.GuardianTests.test_adapter_hold_and_unverified_pins_are_preserved) ... ok
+test_clock_rollback_does_not_repair_or_rewrite_state (test_guardian.GuardianTests.test_clock_rollback_does_not_repair_or_rewrite_state) ... ok
+test_controls_only_change_guardian_and_revision (test_guardian.GuardianTests.test_controls_only_change_guardian_and_revision) ... ok
+test_corrupt_state_never_resets_or_repairs (test_guardian.GuardianTests.test_corrupt_state_never_resets_or_repairs) ... ok
+test_daily_backoff_and_circuit_persist (test_guardian.GuardianTests.test_daily_backoff_and_circuit_persist) ... ok
+test_disable_is_effective_while_existing_operation_holds_control_lock (test_guardian.GuardianTests.test_disable_is_effective_while_existing_operation_holds_control_lock) ... ok
+test_exception_is_pending_not_success_or_retry (test_guardian.GuardianTests.test_exception_is_pending_not_success_or_retry) ... ok
+test_guardian_disable_after_observation_prevents_ensure (test_guardian.GuardianTests.test_guardian_disable_after_observation_prevents_ensure) ... ok
+test_history_is_exactly_thirty_two_slots (test_guardian.GuardianTests.test_history_is_exactly_thirty_two_slots) ... ok
+test_intent_is_durable_before_action_and_failure_is_not_replayed (test_guardian.GuardianTests.test_intent_is_durable_before_action_and_failure_is_not_replayed) ... ok
+test_later_healthy_closes_only_guardian_start_intent (test_guardian.GuardianTests.test_later_healthy_closes_only_guardian_start_intent) ... ok
+test_off_and_hold_never_observe_or_repair (test_guardian.GuardianTests.test_off_and_hold_never_observe_or_repair) ... ok
+test_owner_off_and_unsupported_never_ensure (test_guardian.GuardianTests.test_owner_off_and_unsupported_never_ensure) ... ok
+test_owner_revision_change_before_ensure_never_calls_adapter (test_guardian.GuardianTests.test_owner_revision_change_before_ensure_never_calls_adapter) ... ok
+test_runtime_never_wires_paid_predicate_or_paid_dispatch (test_guardian.GuardianTests.test_runtime_never_wires_paid_predicate_or_paid_dispatch) ... ok
+test_single_instance_never_steals_lock (test_guardian.GuardianTests.test_single_instance_never_steals_lock) ... ok
+test_source_change_before_ensure_never_calls_adapter (test_guardian.GuardianTests.test_source_change_before_ensure_never_calls_adapter) ... ok
+test_unknown_hung_unhealthy_and_uncertain_never_ensure (test_guardian.GuardianTests.test_unknown_hung_unhealthy_and_uncertain_never_ensure) ... ok
+test_adversarial_unknown_fields_never_authorize (test_policy.PolicyTests.test_adversarial_unknown_fields_never_authorize) ... ok
+test_backoff_boundaries (test_policy.PolicyTests.test_backoff_boundaries) ... ok
+test_changed_revision_blocks (test_policy.PolicyTests.test_changed_revision_blocks) ... ok
+test_clock_rollback_blocks (test_policy.PolicyTests.test_clock_rollback_blocks) ... ok
+test_crash_reservation_still_blocks_after_long_time (test_policy.PolicyTests.test_crash_reservation_still_blocks_after_long_time) ... ok
+test_daily_circuit_and_expiration (test_policy.PolicyTests.test_daily_circuit_and_expiration) ... ok
+test_decision_does_not_mutate_inputs (test_policy.PolicyTests.test_decision_does_not_mutate_inputs) ... ok
+test_eighty_or_any_higher_window_denies (test_policy.PolicyTests.test_eighty_or_any_higher_window_denies) ... ok
+test_healthy_is_noop (test_policy.PolicyTests.test_healthy_is_noop) ... ok
+test_healthy_recovery_may_reset_failures_without_erasing_attempt_history (test_policy.PolicyTests.test_healthy_recovery_may_reset_failures_without_erasing_attempt_history) ... ok
+test_maintenance_and_unpinned_sources_block (test_policy.PolicyTests.test_maintenance_and_unpinned_sources_block) ... ok
+test_malformed_or_oversized_history_blocks (test_policy.PolicyTests.test_malformed_or_oversized_history_blocks) ... ok
+test_missing_extra_and_boolean_revisions_block (test_policy.PolicyTests.test_missing_extra_and_boolean_revisions_block) ... ok
+test_negative_and_nonfinite_now_block (test_policy.PolicyTests.test_negative_and_nonfinite_now_block) ... ok
+test_only_confirmed_absence_ensures (test_policy.PolicyTests.test_only_confirmed_absence_ensures) ... ok
+test_saved_off_is_never_enabled (test_policy.PolicyTests.test_saved_off_is_never_enabled) ... ok
+test_stale_future_or_reset_usage_denies (test_policy.PolicyTests.test_stale_future_or_reset_usage_denies) ... ok
+test_unknown_untrusted_incomplete_missing_provider_denies (test_policy.PolicyTests.test_unknown_untrusted_incomplete_missing_provider_denies) ... ok
+test_unknown_work_and_pending_reservation_preserved (test_policy.PolicyTests.test_unknown_work_and_pending_reservation_preserved) ... ok
+test_usage_bounds_nonfinite_boolean_and_duplicate_denies (test_policy.PolicyTests.test_usage_bounds_nonfinite_boolean_and_duplicate_denies) ... ok
+test_valid_usage_is_only_a_predicate (test_policy.PolicyTests.test_valid_usage_is_only_a_predicate) ... ok
+test_control_revision_changed_at_boundary_refuses (test_local_adapter.AdapterTests.test_control_revision_changed_at_boundary_refuses) ... ok
+test_learning_existing_watchdog_is_preserved (test_local_adapter.AdapterTests.test_learning_existing_watchdog_is_preserved) ... ok
+test_metadata_is_bounded_strict_json (test_local_adapter.AdapterTests.test_metadata_is_bounded_strict_json) ... ok
+test_native_binary_changed_never_executes (test_local_adapter.AdapterTests.test_native_binary_changed_never_executes) ... ok
+test_no_arbitrary_command_or_http_routes (test_local_adapter.AdapterTests.test_no_arbitrary_command_or_http_routes) ... ok
+test_observe_is_nonmutating_and_has_core_policy_fields (test_local_adapter.AdapterTests.test_observe_is_nonmutating_and_has_core_policy_fields) ... ok
+test_off_hung_uncertain_or_unknown_never_repaired (test_local_adapter.AdapterTests.test_off_hung_uncertain_or_unknown_never_repaired) ... ok
+test_only_missing_supervisor_can_use_existing_ensure (test_local_adapter.AdapterTests.test_only_missing_supervisor_can_use_existing_ensure) ... ok
+test_original_admitted_owner_is_required (test_local_adapter.AdapterTests.test_original_admitted_owner_is_required) ... ok
+test_oversized_observation_refused (test_local_adapter.AdapterTests.test_oversized_observation_refused) ... ok
+test_owner_state_types_are_checked (test_local_adapter.AdapterTests.test_owner_state_types_are_checked) ... ok
+test_read_failure_is_unknown_not_idle (test_local_adapter.AdapterTests.test_read_failure_is_unknown_not_idle) ... ok
+test_source_drift_blocks_all_observation_execution_and_ensure (test_local_adapter.AdapterTests.test_source_drift_blocks_all_observation_execution_and_ensure) ... ok
+test_supported_repair_is_a_top_level_policy_field (test_local_adapter.AdapterTests.test_supported_repair_is_a_top_level_policy_field) ... ok
+test_unexpected_control_change_is_not_reported_as_success (test_local_adapter.AdapterTests.test_unexpected_control_change_is_not_reported_as_success) ... ok
+test_unsupported_components_do_not_restart_or_call_anything (test_local_adapter.AdapterTests.test_unsupported_components_do_not_restart_or_call_anything) ... ok
+test_viewer_absence_is_not_a_repair_target (test_local_adapter.AdapterTests.test_viewer_absence_is_not_a_repair_target) ... ok
+
+----------------------------------------------------------------------
+Ran 56 tests in 7.976s
+
+OK

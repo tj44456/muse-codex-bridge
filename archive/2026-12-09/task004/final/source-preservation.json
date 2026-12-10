@@ -1,0 +1,166 @@
+{
+  "all_copied_original_sources_unchanged": true,
+  "files": [
+    {
+      "group": "controller",
+      "file": "checkpoint_math.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "control_layer.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "learning_acceptance.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "learning_calculations.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "owner_gate.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "pure_pins.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "quantum_calculations.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "quantum_verified_api.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "runtime.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "science_worker.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "science_workflow.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "scientific_pieces.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "shared_verification.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "shared_verification_dispatch.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "standalone_worker.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "supplement_calculations.py",
+      "unchanged": true
+    },
+    {
+      "group": "controller",
+      "file": "test_authorization.py",
+      "unchanged": true
+    },
+    {
+      "group": "guardian-fixture",
+      "file": "guardian.py",
+      "unchanged": true
+    },
+    {
+      "group": "guardian-fixture",
+      "file": "policy.py",
+      "unchanged": true
+    },
+    {
+      "group": "guardian-fixture",
+      "file": "guardian_store.py",
+      "unchanged": true
+    },
+    {
+      "group": "guardian-fixture",
+      "file": "local_adapter.py",
+      "unchanged": true
+    },
+    {
+      "group": "guardian-fixture",
+      "file": "test_guardian.py",
+      "unchanged": true
+    },
+    {
+      "group": "guardian-fixture",
+      "file": "test_policy.py",
+      "unchanged": true
+    },
+    {
+      "group": "guardian-fixture",
+      "file": "test_local_adapter.py",
+      "unchanged": true
+    },
+    {
+      "group": "peer-fixture",
+      "file": "watch.py",
+      "unchanged": true
+    },
+    {
+      "group": "peer-fixture",
+      "file": "peer_policy.py",
+      "unchanged": true
+    },
+    {
+      "group": "peer-fixture",
+      "file": "guardian_store.py",
+      "unchanged": true
+    },
+    {
+      "group": "peer-fixture",
+      "file": "test_watch.py",
+      "unchanged": true
+    },
+    {
+      "group": "maintenance-fixture",
+      "file": "maintenance_install.py",
+      "unchanged": true
+    },
+    {
+      "group": "maintenance-fixture",
+      "file": "test_maintenance_install.py",
+      "unchanged": true
+    },
+    {
+      "group": "publication-fixture",
+      "file": "publish.py",
+      "unchanged": true
+    },
+    {
+      "group": "publication-fixture",
+      "file": "test_publication_rollback.py",
+      "unchanged": true
+    }
+  ],
+  "local_source_paths_not_published": true
+}
