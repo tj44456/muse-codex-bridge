@@ -1,0 +1,19 @@
+test_applied_claim (__main__.ReceiptChecks.test_applied_claim) ... ok
+test_changed_input_hash (__main__.ReceiptChecks.test_changed_input_hash) ... ok
+test_changed_saved_project_text (__main__.ReceiptChecks.test_changed_saved_project_text) ... ok
+test_duplicate_calls_refused (__main__.ReceiptChecks.test_duplicate_calls_refused) ... ok
+test_failed_stationary_control (__main__.ReceiptChecks.test_failed_stationary_control) ... ok
+test_incomplete_reply_is_unverified (__main__.ReceiptChecks.test_incomplete_reply_is_unverified) ... ok
+test_missing_sources (__main__.ReceiptChecks.test_missing_sources) ... ok
+test_new_helper_fixture_is_distinct_and_bound (__main__.ReceiptChecks.test_new_helper_fixture_is_distinct_and_bound) ... ok
+test_no_completion_intent_makes_no_inspection_call (__main__.ReceiptChecks.test_no_completion_intent_makes_no_inspection_call) ... ok
+test_original_known_answer (__main__.ReceiptChecks.test_original_known_answer) ... ok
+test_physical_outcome_claim (__main__.ReceiptChecks.test_physical_outcome_claim) ... ok
+test_prose_alone_is_not_tool_evidence (__main__.ReceiptChecks.test_prose_alone_is_not_tool_evidence) ... ok
+test_wrong_borderline_threshold (__main__.ReceiptChecks.test_wrong_borderline_threshold) ... ok
+test_wrong_exact_answer (__main__.ReceiptChecks.test_wrong_exact_answer) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.672s
+
+OK

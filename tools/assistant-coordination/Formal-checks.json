@@ -1,0 +1,37 @@
+{
+  "schema": "muse-coordination.abstract-formal-check/v1",
+  "local_date": "2026-12-10",
+  "scope": "Abstract propositional bookkeeping only. Assumes predicates faithfully describe real authorization, pause/recovery state and observations. These results do not establish Python behavior, authentication, authorization correctness, persistence, model delivery, safety or security.",
+  "lean": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"status\": \"accepted\",\n  \"exit_code\": 0,\n  \"diagnostics\": [\n    {\n      \"caption\": \"\",\n      \"data\": \"'CoordinationPolicy.dispatch_requires_approval' does not depend on any axioms\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 35\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 35\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'CoordinationPolicy.paused_blocks_dispatch' does not depend on any axioms\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 36\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 36\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'CoordinationPolicy.unresolved_blocks_dispatch' does not depend on any axioms\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 37\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 37\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'CoordinationPolicy.verification_requires_observation' does not depend on any axioms\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 38\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 38\n      },\n      \"severity\": \"information\"\n    },\n    {\n      \"caption\": \"\",\n      \"data\": \"'CoordinationPolicy.computation_alone_does_not_suffice' does not depend on any axioms\",\n      \"endPos\": {\n        \"column\": 6,\n        \"line\": 39\n      },\n      \"fileName\": \"<stdin>\",\n      \"isSilent\": false,\n      \"keepFullRange\": false,\n      \"kind\": \"[anonymous]\",\n      \"pos\": {\n        \"column\": 0,\n        \"line\": 39\n      },\n      \"severity\": \"information\"\n    }\n  ],\n  \"other_output\": \"\",\n  \"requested_axiom_audits\": [\n    \"CoordinationPolicy.dispatch_requires_approval\",\n    \"CoordinationPolicy.paused_blocks_dispatch\",\n    \"CoordinationPolicy.unresolved_blocks_dispatch\",\n    \"CoordinationPolicy.verification_requires_observation\",\n    \"CoordinationPolicy.computation_alone_does_not_suffice\"\n  ],\n  \"output_truncated\": false,\n  \"note\": \"Acceptance is relative to declared/imported axioms. Inspect #print axioms results for each theorem; sorryAx is an unfinished proof. No requested audit means no axiom audit.\"\n}"
+      }
+    ],
+    "isError": false
+  },
+  "logic_theorist": {
+    "mapping": {
+      "p": "dispatch was admitted by the real implementation",
+      "q": "required gates actually passed",
+      "r": "owner approval was valid"
+    },
+    "conditional_assumptions": [
+      "p implies q",
+      "q implies r"
+    ],
+    "actual_tool_result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"formula\": \"( ( p -> q ) -> ( ( q -> r ) -> ( p -> r ) ) )\",\n  \"axioms\": \"Only the five axioms in pm-axioms.txt\",\n  \"status\": \"proven\",\n  \"checked_proof\": \"Proven: ( ( p -> q ) -> ( ( q -> r ) -> ( p -> r ) ) )\\nProof:\\n     detachment using axiom or theorem ( ( A \\\\/ ( B \\\\/ C ) ) -> ( B \\\\/ ( A \\\\/ C ) ) )\\n     substitution using axiom or theorem ( ( B -> C ) -> ( ( A \\\\/ B ) -> ( A \\\\/ C ) ) )\\nResult: 1 problems 1 proven 0 not proven\",\n  \"search_statistics\": \"Work done 2 instructions executed 9959\",\n  \"note\": \"Failure to find a proof does not establish falsity.\"\n}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "runtime_verified": false,
+  "authentication_verified": false,
+  "security_verified": false
+}

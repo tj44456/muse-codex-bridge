@@ -1,0 +1,76 @@
+{
+  "schema": "coordination-installed-source/v1",
+  "source_matches_installed": true,
+  "files": [
+    {
+      "path": "tools/assistant-coordination/coordination_app.py",
+      "bytes": 15315,
+      "sha256": "e071a20931ad24aa4a77946de0500e072fc2f11da9347944c0564c66df261328"
+    },
+    {
+      "path": "tools/assistant-coordination/coordination_bridge.py",
+      "bytes": 14979,
+      "sha256": "632bf1e0dc869f476341aa0ba7cd338aada9d29b675db21afa75b5f943ae9ab4"
+    },
+    {
+      "path": "tools/assistant-coordination/coordination_curriculum.py",
+      "bytes": 15542,
+      "sha256": "3079be11124b3737fd9f3f7e7762db882edaab323294017515f729eb26f1e135"
+    },
+    {
+      "path": "tools/assistant-coordination/coordination_packets.py",
+      "bytes": 17308,
+      "sha256": "1107bddc032ebdce547a5cb45409df6e44ea9d65a8ade376f100c27d138e3d23"
+    },
+    {
+      "path": "tools/assistant-coordination/CoordinationPolicy.lean",
+      "bytes": 1162,
+      "sha256": "5908819eb91fbda173164407c7e7bf5eaf3a79d598e6250d00bef12681a426e9"
+    },
+    {
+      "path": "tools/assistant-coordination/evaluation-prompts.jsonl",
+      "bytes": 4134,
+      "sha256": "04fc7d1146ba11982c6fb4c959730ee6edbed29ba7a1b8f38af33c7c84c714da"
+    },
+    {
+      "path": "tools/assistant-coordination/example-calculator-task.json",
+      "bytes": 774,
+      "sha256": "51e15bc2cfd7faf60294557312a3954fb2818fab010fee2deeaa7326495540fc"
+    },
+    {
+      "path": "tools/assistant-coordination/Formal-checks.json",
+      "bytes": 4616,
+      "sha256": "67fb3547606048c2ef3ab87fd37ea193c618fa90acdf1cd968df9aee7d51998a"
+    },
+    {
+      "path": "tools/assistant-coordination/GUIDE.txt",
+      "bytes": 8876,
+      "sha256": "9a4c58aa5a77b0e0de05b01581a80132bede93258b8a342b15cc927c17af00c0"
+    },
+    {
+      "path": "tools/assistant-coordination/test_coordination_app.py",
+      "bytes": 7512,
+      "sha256": "f50518ea12798e9cf2a09e44ffed6564cd1039a67e3f831a02ec5583378fa9cb"
+    },
+    {
+      "path": "tools/assistant-coordination/test_coordination_bridge.py",
+      "bytes": 24052,
+      "sha256": "4f594a409b9513348d6fca468c2cfd1fd0c9704b5ec112a6619b5b81e3650c8e"
+    },
+    {
+      "path": "tools/assistant-coordination/test_coordination_curriculum.py",
+      "bytes": 10563,
+      "sha256": "57fec1fb1dd4717c8a84db589f3874ed40b0ec7f3f1ccc1be9c636cff690cc25"
+    },
+    {
+      "path": "tools/assistant-coordination/test_coordination_packets.py",
+      "bytes": 15971,
+      "sha256": "a698c903fe2a20e4dc03bd1fa468f05254c1cd1b7e25bec867c76311dcd63c9f"
+    },
+    {
+      "path": "tools/assistant-coordination/training-reference.jsonl",
+      "bytes": 5478,
+      "sha256": "659b6ae0e479109b0a5b742e6c3883a8098a4d718055f9869afd360770bc7a04"
+    }
+  ]
+}
