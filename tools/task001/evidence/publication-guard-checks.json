@@ -1,0 +1,53 @@
+{
+  "ObservedUtc": "2026-12-10T04:19:10.6886684Z",
+  "Tests": [
+    {
+      "test": "Inspect-Service-LandingPages.ps1 revised parse",
+      "passed": true
+    },
+    {
+      "test": "ReadOnly-Preflight.ps1 revised parse",
+      "passed": true
+    },
+    {
+      "test": "non-start address rejected by isolated pure guard",
+      "passed": true
+    },
+    {
+      "test": "exact ty:start accepted by isolated pure guard",
+      "passed": true
+    },
+    {
+      "test": "saved actual active HDR output parses",
+      "passed": true
+    },
+    {
+      "test": "missing target record rejected",
+      "passed": true
+    },
+    {
+      "test": "failed target query rejected even if process exit were zero",
+      "passed": true
+    },
+    {
+      "test": "missing active output rejected",
+      "passed": true
+    },
+    {
+      "test": "valid HDR-disabled output inspected without claiming HDR",
+      "passed": true
+    },
+    {
+      "test": "missing explicit tab-use switch rejects before output creation and UI setup",
+      "passed": true,
+      "exit": 1
+    }
+  ],
+  "Passed": true,
+  "Scope": "Isolated pure guard and parse tests. No UI actions or new hardware probe run.",
+  "sha256": {
+    "ReadOnly-Preflight.ps1": "2cae940526bdad0b59204640f513fc4b1ad4f3ca6fb78c8e7fc11c411a6b3766",
+    "Inspect-Service-LandingPages.ps1": "1c0d46471de9e1df9a28967db5b78c041a7bdf0f2f23ab3333f12bfeb73c8c19",
+    "Test-PublicationGuards.ps1": "d54d2505ba3e16d92b3de1c64083a4d69128b2940a9359b892844f03a47f01ff"
+  }
+}

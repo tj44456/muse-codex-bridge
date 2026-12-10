@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*local-only*
+**/raw-private/
+tools/task001/evidence/preflight-*/
+!tools/task001/evidence/preflight-final/

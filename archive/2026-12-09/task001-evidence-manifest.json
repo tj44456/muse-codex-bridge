@@ -1,0 +1,82 @@
+[
+  {
+    "path": "tools/task001/evidence/final-app-state.json",
+    "bytes": 225,
+    "sha256": "2a938926bbcbac0ba2a34ce2d03f35f96f796a9596bf7ca6f9cf711a80d3f18b"
+  },
+  {
+    "path": "tools/task001/evidence/harness-checks.json",
+    "bytes": 2019,
+    "sha256": "c834ed07f6158f2b91bcf9a7df9c0f9be41c8e677be48437dfaaddd75319c061"
+  },
+  {
+    "path": "tools/task001/evidence/preflight-final/display-current.txt",
+    "bytes": 598,
+    "sha256": "5be8d5f86eeb64bf4555afe6ae9ef9441cd6064870bfd0e5660228895197a3ce"
+  },
+  {
+    "path": "tools/task001/evidence/preflight-final/display-stderr.txt",
+    "bytes": 5,
+    "sha256": "f01a374e9c81e3db89b3a42940c4d6a5447684986a1296e42bf13f196eed6295"
+  },
+  {
+    "path": "tools/task001/evidence/preflight-final/payload.json",
+    "bytes": 7436,
+    "sha256": "2effdbeb235e724befdb9c0124dfc694685c727dd91de4aa9fbfc062b700e1b5"
+  },
+  {
+    "path": "tools/task001/evidence/preflight-final/summary.json",
+    "bytes": 1128,
+    "sha256": "80b847bea992c36e0d3b0de324abbcfe7be891dc5939e683b3a5b93d88dc42d3"
+  },
+  {
+    "path": "tools/task001/evidence/preservation.json",
+    "bytes": 801,
+    "sha256": "2cc82a87341a10a7f130054ee36751940ac71bc7645a19f83a3fec8a5b8d58f3"
+  },
+  {
+    "path": "tools/task001/evidence/publication-guard-checks.json",
+    "bytes": 1559,
+    "sha256": "f260e490a5460fa84e57ced902156be7e2f9a269edce67ec6e6ea826819f2f4e"
+  },
+  {
+    "path": "tools/task001/evidence/service-observations-sanitized.json",
+    "bytes": 6243,
+    "sha256": "1bde624c6d082f9d4c3d0f57bc5f47e2ec8fc41399b6a1ca6355ec89c87fa12b"
+  },
+  {
+    "path": "tools/task001/Inspect-Service-LandingPages.ps1",
+    "bytes": 6353,
+    "sha256": "1c0d46471de9e1df9a28967db5b78c041a7bdf0f2f23ab3333f12bfeb73c8c19"
+  },
+  {
+    "path": "tools/task001/README.txt",
+    "bytes": 4447,
+    "sha256": "2f47b26ae1e535c829473b00996570a39ba39150d7384315010bae462a1884e3"
+  },
+  {
+    "path": "tools/task001/ReadOnly-Preflight.ps1",
+    "bytes": 6527,
+    "sha256": "2cae940526bdad0b59204640f513fc4b1ad4f3ca6fb78c8e7fc11c411a6b3766"
+  },
+  {
+    "path": "tools/task001/SERVICE-MATRIX.csv",
+    "bytes": 1767,
+    "sha256": "2035b9e305ac16c078e22c766655f9a94dd2d2ed7123e7583fd92180c29a9cac"
+  },
+  {
+    "path": "tools/task001/Test-PublicationGuards.ps1",
+    "bytes": 2508,
+    "sha256": "d54d2505ba3e16d92b3de1c64083a4d69128b2940a9359b892844f03a47f01ff"
+  },
+  {
+    "path": "tools/task001/tools/display_probe.cpp",
+    "bytes": 2978,
+    "sha256": "08767d342d7085415e4157059fd6b6e05468dbfee74e93f9cddd12283f82c327"
+  },
+  {
+    "path": "tools/task001/tools/display_probe.exe",
+    "bytes": 269824,
+    "sha256": "152f24b23bb3ec682ab1e3dbc0565db8367da7bba23434cbd6ebf9e73d2391ba"
+  }
+]

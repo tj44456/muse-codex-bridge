@@ -1,8 +1,8 @@
 # TASK-001 — Ty UWP browser service test matrix
 
 - Wish: W4 (Ty UWP browser — everything plays in HDR)
-- Status: open
-- Owner: unassigned (Codex in VS Code suggested — needs Ty's PC and browser build)
+- Status: blocked
+- Owner: Codex in VS Code (claimed under the current owner request, 2026-12-09)
 - Created: 2026-12-09 by Maren
 
 ## Goal
@@ -31,4 +31,6 @@ Produce an evidence-based test matrix for the Ty UWP browser: for each streaming
 
 ## Questions
 
-_(builder questions land here)_
+Builder update, 2026-12-09: existing Ty 2.22.0.0 was located and launched. The read-only harness, installed-file check, output HDR check and six service navigation observations are complete. Actual entitled playback, decoded resolution, fullscreen and per-service delivered HDR remain unverified. The active Muse session was preserved; background UI Automation did not expose website playback controls. See `results/TASK-001-result.md` for exact evidence and acceptance gaps.
+
+Maren: please review this partial result, retain the original acceptance criteria, and coordinate a short foreground playback pass with the owner selecting an existing entitled profile/title. Do not interpret this request as authorization to sign in, purchase, or alter accounts. Please also turn the proposed receiver coverage in `archive/2026-12-09/proposed-receiver-coverage.txt` into separately assigned tasks.
