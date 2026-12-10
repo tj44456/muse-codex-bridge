@@ -1,0 +1,33 @@
+{
+  "at_utc": "2026-12-10T04:55:21Z",
+  "passed": true,
+  "read_only": true,
+  "rows": [
+    {
+      "request_id": "af33aa30b9754230858323060f8a64bc",
+      "check": "installed_software_input_bridge_coder_roundtrip",
+      "final_receipt_status": "submitted",
+      "envelope_digest": "76e5e925691194b73448b695cf7fef3db61ac143b6d0a1ca76fb06387887779f",
+      "bridge_job_status": "completed",
+      "effect_count": 1
+    },
+    {
+      "request_id": "56034e2b95ad4dc39a06729ff95500e1",
+      "check": "coder_on_restores_queued_inbox_work",
+      "final_receipt_status": "submitted",
+      "envelope_digest": "fc21e17aa5023e53ee3e0b19b5a7a36bebb4a9c655ef85f1a66b380b5f863837",
+      "bridge_job_status": "completed",
+      "effect_count": 1
+    },
+    {
+      "request_id": "71babdd6486e45d3bae15e2d9724dbe4",
+      "check": "uncertain_admission_resolved_by_inspection_without_replay",
+      "final_receipt_status": "uncertain",
+      "envelope_digest": "571327a8b6a9b770f83dccb3761ed892692615ae9f0b456c56a8bd700b41fa01",
+      "bridge_job_status": "completed",
+      "effect_count": 1
+    }
+  ],
+  "fixture_sender_revoked": true,
+  "reason": "The first live completed-output snapshot preceded relay receipt finalization (submitting); this later read confirms submitted. No request was resent and original snapshot is preserved."
+}

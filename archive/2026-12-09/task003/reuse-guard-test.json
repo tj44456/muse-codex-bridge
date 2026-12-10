@@ -1,0 +1,9 @@
+{
+  "at_utc": "2026-12-10T04:58:50Z",
+  "passed": true,
+  "existing_report_refused_before_path_read_or_fixture": true,
+  "receiver_launch_calls": 0,
+  "sentinel_unchanged_sha256": "915004d5a9db961363df3036dc1ea1a92c5ca5a5ce507a7965a95980ef5e69f6",
+  "fixture_created": false,
+  "scope": "Disposable sentinel only. No receiver or production control launched; the eleven installed-binary fixtures were not rerun."
+}

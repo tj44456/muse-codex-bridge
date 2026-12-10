@@ -1,0 +1,23 @@
+"""Read-only final evidence; no resubmission, recovery or label edits."""
+import pathlib,json,sqlite3,hashlib,time
+B=pathlib.Path(__file__).parent
+root=pathlib.Path(json.loads((B/'task003-fixture-private.json').read_bytes())['run'])
+evidence=B/'task003'/'archive'/'2026-12-09'/'task003'
+results=json.loads((evidence/'isolated-checks.json').read_bytes())
+def ro(p):return sqlite3.connect(p.as_uri()+'?mode=ro',uri=True,timeout=3)
+rows=[]
+with ro(root/'Coder'/'SoftwareInput'/'relay.db') as db:
+ for item in results['checks']:
+  data=item['evidence']
+  if item['name'] not in ('installed_software_input_bridge_coder_roundtrip','coder_on_restores_queued_inbox_work','uncertain_admission_resolved_by_inspection_without_replay'):continue
+  value=db.execute('SELECT status,digest,error FROM receipts WHERE id=?',(data['request_id'],)).fetchone()
+  expected='uncertain' if 'uncertain' in item['name'] else 'submitted';assert value[0]==expected
+  rows.append({'request_id':data['request_id'],'check':item['name'],'final_receipt_status':value[0],'envelope_digest':value[1]})
+with ro(root/'LocalAppData'/'ReceiverBridge'/'bridge.db') as db:
+ assert db.execute('SELECT count(*) FROM sources').fetchone()[0]==0
+ for row in rows:
+  row['bridge_job_status']=db.execute('SELECT status FROM jobs WHERE id=?',(row['request_id'],)).fetchone()[0]
+  row['effect_count']=db.execute('SELECT count(*) FROM events WHERE job=?',(row['request_id'],)).fetchone()[0]
+  assert row['bridge_job_status']=='completed' and row['effect_count']==1
+out={'at_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'passed':True,'read_only':True,'rows':rows,'fixture_sender_revoked':True,'reason':'The first live completed-output snapshot preceded relay receipt finalization (submitting); this later read confirms submitted. No request was resent and original snapshot is preserved.'}
+(evidence/'final-fixture-inspection.json').write_text(json.dumps(out,indent=2),encoding='utf-8');print(json.dumps(out,indent=2))

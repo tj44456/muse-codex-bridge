@@ -1,0 +1,72 @@
+{
+  "started_utc": "2026-12-10T04:53:42Z",
+  "action": "registered Bridge on only",
+  "production_jobs_submitted": 0,
+  "new_senders": 0,
+  "no_replay": true,
+  "before": {
+    "enabled": true,
+    "heartbeat": 1792311727.3697214,
+    "off_marker": false,
+    "active_or_unrecognized_jobs": 0,
+    "jobs": {
+      "completed": 9,
+      "failed": 12
+    },
+    "preserved": {
+      "jobs": "3e14959d957cf0a4acfa63e1312ea16a6a23ee0e1bc6f7cb4ab29d9865def1c4",
+      "events": "f582f356b7f5205495c118f56668b02a0fe228457baf3d44129807d060e702b5",
+      "blobs": "b5575fec170f13c41f79f1195dc89c73c4287184287388f10b7c711ad79d7019",
+      "sources": "642bdcc8124ea4cbe71706b50ef5dda6f739bdd09c7d6b42a3789106f9ce7638",
+      "tasks": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "model_capture_sha256": "1172f49a33a1df6d427fa8e34598054be8338abb65ab63a3412f06be9e2ad2dc"
+  },
+  "private_backup_sha256": "8a0036a754e620c2adf306e399f74d78830cda57849e3a45140aba42025763c4",
+  "backup_integrity": "ok",
+  "after": {
+    "enabled": true,
+    "heartbeat": 1796878435.4877238,
+    "off_marker": false,
+    "active_or_unrecognized_jobs": 0,
+    "jobs": {
+      "completed": 9,
+      "failed": 12
+    },
+    "preserved": {
+      "jobs": "3e14959d957cf0a4acfa63e1312ea16a6a23ee0e1bc6f7cb4ab29d9865def1c4",
+      "events": "f582f356b7f5205495c118f56668b02a0fe228457baf3d44129807d060e702b5",
+      "blobs": "b5575fec170f13c41f79f1195dc89c73c4287184287388f10b7c711ad79d7019",
+      "sources": "642bdcc8124ea4cbe71706b50ef5dda6f739bdd09c7d6b42a3789106f9ce7638",
+      "tasks": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "model_capture_sha256": "1172f49a33a1df6d427fa8e34598054be8338abb65ab63a3412f06be9e2ad2dc"
+  },
+  "status_samples": [
+    {
+      "version": "0.2.2",
+      "enabled": true,
+      "worker_recently_seen": true,
+      "heartbeat": 1796878428.799255,
+      "queued": 0
+    },
+    {
+      "version": "0.2.2",
+      "enabled": true,
+      "worker_recently_seen": true,
+      "heartbeat": 1796878431.3715975,
+      "queued": 0
+    },
+    {
+      "version": "0.2.2",
+      "enabled": true,
+      "worker_recently_seen": true,
+      "heartbeat": 1796878433.9455771,
+      "queued": 0
+    }
+  ],
+  "passed": true,
+  "executable_and_registration_unchanged": true,
+  "rollback": "Use registered ReceiverBridge.exe shutdown to stop only this worker. Preserve new work; never restore the backup over newer accepted work.",
+  "completed_utc": "2026-12-10T04:53:55Z"
+}

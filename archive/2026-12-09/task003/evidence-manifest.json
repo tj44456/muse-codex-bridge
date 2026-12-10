@@ -1,0 +1,95 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "archive/2026-12-09/task003/audit-source/inspect_receiver_fixture.py.txt",
+      "bytes": 1976,
+      "sha256": "2206c4b967eb721b1319da2659d20fe1d7165eebfdc30996698cde55f7d13a46"
+    },
+    {
+      "path": "archive/2026-12-09/task003/audit-source/receiver_inventory.py.txt",
+      "bytes": 3766,
+      "sha256": "7f4b798a89500c0304ffff1dc68764ce1954c1134c1462eaf3f829a873a5fbc6"
+    },
+    {
+      "path": "archive/2026-12-09/task003/audit-source/receiver_registration_check.py.txt",
+      "bytes": 2901,
+      "sha256": "904ae3b205021cbf6e5cba44d09d27b9bbb1c077f8af7e24aed0fe73e42a3a82"
+    },
+    {
+      "path": "archive/2026-12-09/task003/audit-source/restore_bridge.py.txt",
+      "bytes": 5114,
+      "sha256": "0af27f8e12b4c24f1830fb7e059bea3852693dc27afbe7610b8f2bad99f611e8"
+    },
+    {
+      "path": "archive/2026-12-09/task003/audit-source/verify_receiver-before-reuse-guard.py.txt",
+      "bytes": 14185,
+      "sha256": "7f5f7c809d7db4c5f4dd4f9da9c8fbd40dcc0790608f6eb7ac002ae0b0f09b6d"
+    },
+    {
+      "path": "archive/2026-12-09/task003/bridge-maintenance.json",
+      "bytes": 2586,
+      "sha256": "c83c50177a5d5d68c986bf51248ca71e41882b731e092732645679df2758289d"
+    },
+    {
+      "path": "archive/2026-12-09/task003/final-fixture-inspection.json",
+      "bytes": 1362,
+      "sha256": "1786e393dcf66b726aacb3a5a930a76f05562b4107c45ad3d568cf6efbac9601"
+    },
+    {
+      "path": "archive/2026-12-09/task003/isolated-checks.json",
+      "bytes": 4660,
+      "sha256": "b5abbfe2c034f94e69c201dfd46a7b8a3ae9b1670ccb732843dade0ce5fbbaf2"
+    },
+    {
+      "path": "archive/2026-12-09/task003/native-registration-checks.json",
+      "bytes": 2494,
+      "sha256": "59a4febbb6a9a2c85e7bd5c92c666fbbc7fa97f1fd91c24dcde5fe3adc04185f"
+    },
+    {
+      "path": "archive/2026-12-09/task003/production-after.json",
+      "bytes": 3187,
+      "sha256": "67917ad70716f2e08bf0c32427d28a51e6a343b04428fdcf46175f04690b0846"
+    },
+    {
+      "path": "archive/2026-12-09/task003/production-before.json",
+      "bytes": 3189,
+      "sha256": "82c88791dc973d64d35464c928dd511aca4dee1d8c988f7d64984dc7006fc00b"
+    },
+    {
+      "path": "archive/2026-12-09/task003/reuse-guard-test.json",
+      "bytes": 421,
+      "sha256": "4416233699710d95c26aa7ac8a0f2b80e5f4d4cf7ffd65ef507e4499f4d0ef9a"
+    },
+    {
+      "path": "archive/2026-12-09/task003/startup-inspection.json",
+      "bytes": 911,
+      "sha256": "7790eaa19c295ee8aad3883ff1cc066abb429de048dcffb2b259f8e6943e462e"
+    },
+    {
+      "path": "results/TASK-003-result.md",
+      "bytes": 11109,
+      "sha256": "9c93363f01ab5925ad7c85f276ef9620175d07f25173c61c3f21e9660acd70e2"
+    },
+    {
+      "path": "tasks/TASK-003-receiver-roundtrip.md",
+      "bytes": 3080,
+      "sha256": "aa7b292b1ea2c069d553763bb0e7d44b48b438c01011f305dc3ffff3c566a3b5"
+    },
+    {
+      "path": "tools/task003/README.md",
+      "bytes": 2792,
+      "sha256": "f17bc99f80fac78e9849c89d54351c8cda82ffcf17f9afd5656935b1947a4a32"
+    },
+    {
+      "path": "tools/task003/test_reuse_guard.py",
+      "bytes": 2330,
+      "sha256": "ded28e36c5c7ae2e15046234c3ecb76d9488863ac598c1a6466844a688fe7819"
+    },
+    {
+      "path": "tools/task003/verify_receiver.py",
+      "bytes": 14842,
+      "sha256": "0272d1b4dabc6585f3657f9a5ddbf5980d427fa38ef4dd2e7c6803411580ae5b"
+    }
+  ]
+}

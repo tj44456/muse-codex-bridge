@@ -1,0 +1,27 @@
+import json,pathlib,winreg,hashlib,os,subprocess,struct,time
+BASE=pathlib.Path(__file__).parent
+paths=json.loads((BASE/'receiver-paths-before-private.json').read_bytes())
+fixture=pathlib.Path(json.loads((BASE/'task003-fixture-private.json').read_bytes())['run'])
+env={**os.environ,'RECEIVER_BRIDGE_HOME':str(fixture/'LocalAppData'/'ReceiverBridge'),'RECEIVER_CODER_HOME':str(fixture/'Coder'),'RECEIVER_OBSERVER_HOME':str(fixture/'Observer'),'PYINSTALLER_RESET_ENVIRONMENT':'1'}
+out={'at_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'scope':'Current registry and Edge Profile 1 metadata; framed native status in isolated homes, not a real Edge popup invocation.','registrations':{}}
+prefroot=pathlib.Path(os.environ['LOCALAPPDATA'])/'Microsoft'/'Edge'/'User Data'/'Profile 1'
+for app in ('bridge','coder','observer'):
+    with winreg.OpenKey(winreg.HKEY_CURRENT_USER,r'Software\Microsoft\Edge\NativeMessagingHosts\org.receiver_'+app+'.control') as k:mp=pathlib.Path(winreg.QueryValueEx(k,'')[0])
+    m=json.loads(mp.read_bytes());ids=[s.split('/')[2] for s in m['allowed_origins']];entries=[]
+    for filename in ('Preferences','Secure Preferences'):
+        p=prefroot/filename
+        if not p.is_file():continue
+        settings=json.loads(p.read_bytes()).get('extensions',{}).get('settings',{})
+        for key in ids:
+            if key not in settings:continue
+            item=settings[key];manifest=item.get('manifest',{})
+            source=pathlib.Path(item.get('path',''))
+            if not manifest and source.is_absolute() and (source/'manifest.json').is_file():manifest=json.loads((source/'manifest.json').read_bytes())
+            entries.append({'metadata_file':filename,'version':manifest.get('version'),'name':manifest.get('name'),'state':item.get('state'),'disable_reasons':item.get('disable_reasons'),'nativeMessaging_permission':'nativeMessaging' in manifest.get('permissions',[]),'path_exists':source.exists(),'id_allowed_by_current_host':True})
+    raw=json.dumps({'command':'status'}).encode();q=subprocess.run([m['path'],m['allowed_origins'][0]],input=struct.pack('<I',len(raw))+raw,env=env,capture_output=True,timeout=30,creationflags=subprocess.CREATE_NO_WINDOW)
+    assert q.returncode==0 and len(q.stdout)>=4
+    size=struct.unpack('<I',q.stdout[:4])[0];assert size==len(q.stdout)-4
+    reply=json.loads(q.stdout[4:]);assert 'error' not in reply
+    out['registrations'][app]={'manifest_sha256':hashlib.sha256(mp.read_bytes()).hexdigest(),'host_name':m['name'],'type':m['type'],'allowed_origin_count':len(ids),'profile_1_matches':entries,'framed_native_status':{'version':reply['version'],'enabled':reply['enabled'],'worker_recently_seen':reply['worker_recently_seen']},'framing_valid':True}
+(BASE/'task003'/'archive'/'2026-12-09'/'task003'/'native-registration-checks.json').write_text(json.dumps(out,indent=2),encoding='utf-8')
+print(json.dumps(out,indent=2))

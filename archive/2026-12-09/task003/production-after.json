@@ -1,0 +1,94 @@
+{
+  "at_utc": "2026-12-10T04:54:36Z",
+  "applications": {
+    "bridge": {
+      "registered": true,
+      "manifest_sha256": "5507cf07b683b279176e8a8cb6979a5e539cc4553c5a78809319f73f233eed26",
+      "exe_sha256": "9a36c05dcd4d687b7886915a08bfd98a48d31d90dc303e5dd077b666aab96aa0",
+      "allowed_origin_count": 3,
+      "executable_exists": true,
+      "production": {
+        "enabled": true,
+        "heartbeat": 1796878474.5620265,
+        "shutdown": false,
+        "off_marker": false,
+        "quick_check": "ok",
+        "job_status_counts": {
+          "completed": 9,
+          "failed": 12
+        },
+        "sources": 2,
+        "blobs": 17,
+        "registered_tasks": 0,
+        "last_error_present": false,
+        "last_error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reported_version": "0.2.2",
+      "normal_status": {
+        "enabled": true,
+        "worker_recently_seen": true,
+        "queued": 0,
+        "heartbeat": 1796878475.587901
+      }
+    },
+    "coder": {
+      "registered": true,
+      "manifest_sha256": "27d9a82be0ece5b0d37c54c5aa4258644ae232aa516efed776aca4bcbf1bcced",
+      "exe_sha256": "b1e5be106aa68bc7c8f961d0da75a77f5657e5711d016f5accc4afe6a475db70",
+      "allowed_origin_count": 1,
+      "executable_exists": true,
+      "production": {
+        "enabled": true,
+        "heartbeat": 1792311727.188814,
+        "shutdown": false,
+        "off_marker": false,
+        "quick_check": "ok",
+        "job_status_counts": {
+          "completed": 9,
+          "failed": 3,
+          "unsupported": 14
+        },
+        "last_error_present": true,
+        "last_error_sha256": "e1bf6e18abe371895576929678f8cd951c01304b47cac77a3c13df7354fdbe38"
+      },
+      "reported_version": "0.2.1",
+      "normal_status": {
+        "enabled": true,
+        "worker_recently_seen": false,
+        "queued": 0,
+        "heartbeat": 1792311727.188814
+      }
+    },
+    "observer": {
+      "registered": true,
+      "manifest_sha256": "fcf97718525a2c4811aab24e8f3a3862b4ad5ac0244ad676dd4f1bc100648d0e",
+      "exe_sha256": "86667a6806a80d9e2ae4e5070743199b535ebb6ec291cb61b157ac368e4aec9c",
+      "allowed_origin_count": 1,
+      "executable_exists": true,
+      "production": {
+        "enabled": true,
+        "heartbeat": 1792311725.4645457,
+        "shutdown": false,
+        "off_marker": false,
+        "quick_check": "ok",
+        "observations": 1917,
+        "last_error_present": false,
+        "last_error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "software_input": {
+      "executable_exists": true,
+      "exe_sha256": "12bb9589a6a4bb8b7ee1ac0383d4102518198600c553a177ce79cb3a760eb8b7",
+      "production": {
+        "heartbeat": 1792311726.6228151,
+        "shutdown": false,
+        "off_marker": false,
+        "quick_check": "ok",
+        "receipt_status_counts": {},
+        "inbox_files": 0,
+        "last_error_present": false,
+        "last_error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  }
+}
