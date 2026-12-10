@@ -1,0 +1,72 @@
+{
+  "historical_tests": [
+    {
+      "test": "refuse existing destination",
+      "exit": 1,
+      "passed": true
+    },
+    {
+      "test": "refuse changed probe before creating evidence or execution",
+      "exit": 1,
+      "passed": true
+    },
+    {
+      "test": "ReadOnly-Preflight.ps1 parse",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "test": "Inspect-Service-LandingPages.ps1 parse",
+      "exit": 0,
+      "passed": true
+    }
+  ],
+  "historical_tests_scope": "Two actual refusal checks and PowerShell parsing, in addition to separately recorded successful live preflight. No app restart, source modification or settings change.",
+  "publication_review_tests": [
+    {
+      "test": "Inspect-Service-LandingPages.ps1 revised parse",
+      "passed": true
+    },
+    {
+      "test": "ReadOnly-Preflight.ps1 revised parse",
+      "passed": true
+    },
+    {
+      "test": "non-start address rejected by isolated pure guard",
+      "passed": true
+    },
+    {
+      "test": "exact ty:start accepted by isolated pure guard",
+      "passed": true
+    },
+    {
+      "test": "saved actual active HDR output parses",
+      "passed": true
+    },
+    {
+      "test": "missing target record rejected",
+      "passed": true
+    },
+    {
+      "test": "failed target query rejected even if process exit were zero",
+      "passed": true
+    },
+    {
+      "test": "missing active output rejected",
+      "passed": true
+    },
+    {
+      "test": "valid HDR-disabled output inspected without claiming HDR",
+      "passed": true
+    },
+    {
+      "test": "missing explicit tab-use switch rejects before output creation and UI setup",
+      "passed": true,
+      "exit": 1
+    }
+  ],
+  "ObservedUtc": "2026-12-10T04:19:10.6886684Z",
+  "passed": true,
+  "total_checks": 14,
+  "scope": "Four earlier tests preserved; ten new isolated publication-guard checks. No additional Ty navigation or hardware probe executed after guard revision."
+}

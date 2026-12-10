@@ -1,0 +1,26 @@
+{
+  "source_and_build_unchanged": true,
+  "pins": [
+    {
+      "role": "Ty source App.cpp",
+      "sha256": "a8af1804f27bda3d5173ad808548c3552d8260aba93a9e4f30205c1ebfe69fcc"
+    },
+    {
+      "role": "staged executable",
+      "sha256": "72f0acc56e3f8ea847ae562d50a8ac2d092fc17dbd1ffbcc58e3304af455b056"
+    },
+    {
+      "role": "installed executable",
+      "sha256": "72f0acc56e3f8ea847ae562d50a8ac2d092fc17dbd1ffbcc58e3304af455b056"
+    }
+  ],
+  "app_launched_normally": true,
+  "app_not_restarted": true,
+  "system_settings_changed": false,
+  "purchases": 0,
+  "sign_ins": 0,
+  "credential_handling": false,
+  "service_playback_started": false,
+  "normal_site_checker_returns_to_ty_start": true,
+  "raw_screenshot_private_muse_overlap_excluded_from_release": true
+}

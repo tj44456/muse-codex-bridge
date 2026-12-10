@@ -1,0 +1,63 @@
+BUILD AUTONOMOUS DEVICE RECEIVER - SHORT CHECKLIST
+December 9, 2026 (America/Anchorage)
+Each S## maps to the retained LOCAL SCOPE-CHECKLIST.txt and scope-checklist.json.
+Those private source-path records are not published; this is the sanitized coordination checklist.
+States summarize prior records; new TASK-001 observations belong to the separate batch result.
+Private sources remain local. Preserve controls, weights, unknown work and latest corrections.
+Columns per entry: requested outcome; documented state; acceptance test.
+
+S01 Receiver Bridge: Authenticated messages, fixed tasks and durable ON/OFF.
+  State: 0.2.2 documented; current device capture not retested.
+  Test: Trace one authorized benign request to exact output; reject revoked source; verify OFF.
+S02 Receiver Coder: Bounded coding/proof work and approved project outputs.
+  State: 0.2.1 documented; observation-to-code barrier retained; no legacy boot service.
+  Test: Trace Bridge input to checked artifact; reject observation content and unauthorized paths.
+S03 Receiver Observer: Sample/screen observation and storage recovery.
+  State: 0.1.1 archive fix documented; infrared excluded; microphone unverified.
+  Test: Record one explicit sample; inspect receipt; test archive on a disposable copy.
+S04 Receiver Software Input: Deliberate signed software/VM sender inputs.
+  State: Bounded helper documented; no unspecified sender discovered.
+  Test: Trace signature, stable request and output; reject stale/duplicate inputs; no uncertain replay.
+S05 Separate Kiosks: Kiosk Gateway, Memory Kiosk and State Command Kiosk remain distinct.
+  State: Separate 0.1.0 guides; current installations need verification.
+  Test: Paired roundtrip, own-buffer comparison, 2 + 3 = 5, and OFF; selected VM action only.
+S06 Execution Kiosk/Ubuntu: OpenClaw/Omega tasks use Ubuntu; other VM choices preserved.
+  State: Actual signed Ubuntu operations have prior receipts.
+  Test: One benign normal request must match Windows/Ubuntu receipt and final artifact; test OFF.
+S07 Viewer/OpenClaw/Omega: Chat, optional avatars/voice, web evidence and background work.
+  State: Prior live calculator/profile checks; independent model inference not proved.
+  Test: Test normal selected route and receipt, avatar OFF, cited retrieval and worker heartbeat.
+S08 Learning/Gemma/brain-inspired: Measured learning and adaptive resources across profiles.
+  State: New acceptance gates live; biological equivalence and general gains unproved.
+  Test: Separate candidate improves unseen tests and retains skills within limits; keep old weights otherwise.
+S09 Training Helper/Open WebUI: Local proposals and training through existing model choices.
+  State: Two model bindings and stored-tool routes documented; perpetual training unproved.
+  Test: Normal tool receipts, one guarded training intake, pause/resume and no evaluation leakage.
+S10 Shared calculators: Preserve eight original operations and thirteen immediate operations.
+  State: Prior live receipts; older durable queue separate; quantum tools are bounded models.
+  Test: Known-answer, invalid and uncertain cases; independently verify calculation and target effect separately.
+S11 Wishes/research/iterations: Finite source-linked research without losing open questions.
+  State: Checked finite candidates and queued plans; speculative wishes remain open.
+  Test: Preserve source hashes/assumptions; independent math check; actual target observation for application.
+S12 Project Alpha and Omega: Durable continuation, stable receipts and original controls.
+  State: Installed on F; Merlin link corrected; some backups remain D-dependent.
+  Test: Supported status/detail; disposable restart/restore checks; never replay unknown calls.
+S13 Authorization/Guardian: Bounded periodic maintenance and coordinated recovery.
+  State: F maintenance release documented; D warning and incomplete checkpoint remain.
+  Test: Fresh health, fake-approval rejection, race/crash fixture and rollback evidence; no paid fallback.
+S14 Merlin VM/web/extension: Separate noninterfering VM and existing model choices on F.
+  State: Both catalogs reported 24 choices; all 11 records retained; not every model tested.
+  Test: Normal catalogs/status; only separately approved generation; exact job/completion match.
+S15 Ty UWP TASK-001: Existing-build service playback, resolution and display-output HDR.
+  State: 2.22 installed; prior build/control evidence alone does not prove service playback.
+  Test: Each specified service on actual hardware; record playback/resolution and output HDR before codec claims.
+S16 FFmpeg/Edge Calculus/Ty VR: Preserve codec-stage choices, motion distinctions and named VR routes.
+  State: CPU fixture baseline and limited prior Quest 3S/VDXR observation; remaining hardware checks open.
+  Test: Normal export/preview plus measured timing; brightness control; real per-eye/head-tracking/exit.
+S17 Maren/Muse bridge: Real assignment, evidence delivery and actual coordinator review.
+  State: Coordination in progress; proposals are not assignments or Maren approval.
+  Test: Verify live repository/protocol; distinguish prepared, delivered and reviewed; record actual review.
+
+TASK-001 remains the current assigned task, not a passed task; further coverage is proposed for Maren.
+Physical/scientific claims, biological brain equivalence and perpetual safety remain unverified aims.
+No neighboring project is added solely because its folder exists. Paid ChatGPT use needs each explicit approval.

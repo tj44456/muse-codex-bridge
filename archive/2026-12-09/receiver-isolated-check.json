@@ -1,0 +1,28 @@
+{
+  "date_local": "2026-12-09 America/Anchorage",
+  "scope": "installed Receiver Bridge 0.2.2 normal CLI and worker with an isolated disposable database",
+  "production_changed": false,
+  "passed": true,
+  "executable_sha256": "9a36c05dcd4d687b7886915a08bfd98a48d31d90dc303e5dd077b666aab96aa0",
+  "output_bytes": 83,
+  "output_sha256": "06e56610636aede16cb8747706cd5b28ac31c4fcc0107eb13abd4872ceb022a6",
+  "checks": [
+    "authenticated normal send accepted",
+    "put completed with exact hash",
+    "altered request rejected",
+    "normal signed get completed with exact bytes",
+    "exact replay rejected",
+    "unauthorized capture rejected before effect",
+    "exported target file exact bytes",
+    "single put audit effect",
+    "disposable source revoked",
+    "isolated worker shut down and lock released",
+    "production read-only status unchanged"
+  ],
+  "limitations": [
+    "production worker readiness not established; stale retained heartbeat",
+    "no physical sensors or remote network sender tested",
+    "no assistant model inference or external service call performed"
+  ],
+  "completed_utc": "2026-12-10T04:12:24Z"
+}

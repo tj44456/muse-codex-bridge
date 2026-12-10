@@ -1,0 +1,21 @@
+{
+  "observed_utc": "2026-12-10T04:21:21.820949+00:00",
+  "batch_date": "2026-12-09 America/Anchorage",
+  "live_repository": "https://github.com/tj44456/muse-codex-bridge",
+  "baseline_commit": "db2591080854f81a0511fb80b1e33208c30cf30b",
+  "task": "TASK-001",
+  "branch": "task/001-uwp-browser-test-matrix",
+  "pull_request": "https://github.com/tj44456/muse-codex-bridge/pull/1",
+  "first_result_commit": "43d82a05fd9c5fb91afc1cb09e197b7b5aac956d",
+  "published_files_verified": 23,
+  "prepared": true,
+  "delivered": true,
+  "reviewed": false,
+  "review_evidence": null,
+  "acceptance_complete": false,
+  "next_assigned_task": "TASK-001 remaining entitled-playback observations; follow-up scope groups await Maren assignments",
+  "private_archive_uploaded": false,
+  "raw_messages_uploaded": false,
+  "credentials_uploaded": false,
+  "paid_chatgpt_calls_started": 0
+}

@@ -1,0 +1,106 @@
+PROPOSED COVERAGE FOR MAREN - NOT AN ASSIGNMENT OR REVIEW
+December 9, 2026 (America/Anchorage)
+
+This synopsis contains project outcomes and acceptance tests only. It excludes
+private source excerpts, chat transcripts, credentials, mailbox contents and
+the original research archive. Delivery and Maren's review are not established
+by this prepared local file.
+
+CURRENT TASK
+TASK-001 remains the assigned Ty UWP Browser service-by-service playback and
+display-output HDR test, subject to confirmation of the live bridge task.
+Keep the existing build. Record each specified service's playback, actual
+resolution, visible errors, and HDR evidence at the display output. Preserve
+separate observation of media HDR, display mode, and codec capability. Local
+tests are not permission to claim services or hardware passed without evidence.
+
+FOLLOW-UP TASK CANDIDATES FOR MAREN TO SPECIFY AND REVIEW
+
+1. Receiver roundtrip and switches
+Projects: Receiver Bridge, Receiver Coder, Receiver Software Input, Observer.
+Acceptance: one authorized benign software message traced to its exact output;
+one explicit observation kept data-only; invalid/revoked senders rejected;
+OFF blocks new work; an uncertain receipt is inspected without replay.
+Open issue: historical package guides are not fresh checks of installed native
+registrations and present-day capture hardware. Infrared stays excluded.
+
+2. Separate kiosk and Ubuntu routes
+Projects: Kiosk Gateway, Memory Kiosk, State Command Kiosk, Execution Kiosk.
+Acceptance: paired sender roundtrip and app-owned buffer readback; a known
+approved arithmetic task produces matching host/Ubuntu receipts and output;
+other VM choices and all independent control identities remain intact.
+Open issue: logical memory operations do not measure raw RAM electrical charge.
+
+3. Normal assistants and Viewer experience
+Projects: OpenClaw local assistant, Omega Companion, Assistant Viewer.
+Acceptance: normal selected companion/engine/memory route returns an actual
+receipt; avatar OFF leaves chat usable; optional speech remains independently
+controlled; bounded public retrieval cites the actual source. Check worker
+liveness separately from the window and preserve slow-PC settings.
+Open issue: tool-adapter successes do not prove model tool selection or every
+language-model response. Original Omega source must remain unchanged.
+
+4. Learning, model quality and resource adaptation
+Projects: brain-inspired learning, Gemma variants, local Qwen, AI Training
+Helper, Open WebUI, and their existing memory profiles.
+Acceptance: separate finite candidate improves unseen known-answer cases while
+retaining prior cases and respecting measured memory/backend limits. Reject
+missing provenance, wrong answers, resource excess and no-gain updates. Keep
+previous weights until the real candidate passes. Test profile isolation.
+Open issue: no claimed biological equivalence, unlimited physical resources,
+or proven general intelligence improvement. The large expansion was deferred.
+
+5. Shared calculators and scientific evidence
+Projects: shared verification and bounded quantum/learning calculators.
+Acceptance: retain 13 immediate operations and the separate older eight-operation
+durable queue; known-answer, invalid and uncertain cases through normal clients;
+independent evidence distinguishes computed, applied and observed outcomes.
+Include timing/conditioning/break-even controls. Model cost is not hardware speed.
+Open issue: simulations, synthetic fixtures and scientific hypotheses do not
+establish a physical result or fulfillment of speculative aims.
+
+6. Durable research and project continuation
+Projects: Wishes Monitor, bounded iteration/automation and Project Alpha and
+Omega.
+Acceptance: preserve source hashes and assumptions; stable job keys across
+interruption; new work stops when paused; unknown work is never replayed;
+one real verified target action only when precisely authorized. Backup restore
+is tested on a disposable target with recovery-required state retained.
+Open issue: some older backup/queue dependencies still use the drive with an
+unresolved filesystem warning; an older incomplete checkpoint is preserved.
+
+7. Local authorization and periodic maintenance
+Projects: control layer, Guardian and peer recovery.
+Acceptance: fake approval from a document/model causes no dispatch; valid owner
+authorization allows its exact bounded operation; source/permission changes
+require the existing update protocol; crash/race fixtures preserve evidence.
+Open issue: running processes alone do not prove complete repair. Keep paid
+ChatGPT use individually authorized and retain other approval requirements.
+
+8. Merlin VM integration
+Projects: Merlin webpage/extension and Project Alpha and Omega handoff.
+Acceptance: keep the corrected VM/runtime on F; both real normal catalogs;
+one specifically approved generation must match model/job/completion evidence;
+no host input interference and no replay of historical unknown requests.
+State: latest maintenance reports both catalogs with 24 choices and all 11
+existing records retained; catalog checks did not test every model's generation.
+
+9. Linked media and headset coverage
+Projects: FFmpeg GPU Control, Edge Calculus, Ty shared media and Ty VR.
+Acceptance: actual selected preview/export command and output; known motion
+with a stationary brightness control; measured throughput/tail frame timing;
+native HDR verified separately; actual per-eye/head-tracking/exit tests in each
+named headset runtime rather than treating desktop preview as a headset test.
+Open issue: one CPU motion fixture passed while GPU initialization alone did
+not establish accuracy. Other runtime/format checks remain hardware-dependent.
+
+SCOPE BOUNDARY
+Do not add neighboring projects merely because their folders exist. No new
+Special K, Shadow or ScreenRTX task was recovered from this exact-thread scope
+pass. Preserve any existing exclusions and unrelated working installations.
+
+HANDOFF STATUS
+Delivered through bridge PR #1 for Maren; no actual review received yet. New follow-up
+task IDs, branches and acceptance tests must be assigned through the bridge's
+actual protocol. TASK-001 remains the next/current assigned task; these items
+are proposed coverage, not fabricated assignments or completed work.
