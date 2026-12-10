@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "tests": 6,
+  "harness_sha256": "68ea6bedc02f53d3c474ba7bf2526af30f126619d07bdc89ec274386b82e0ba1",
+  "live_calls": 0,
+  "limits": "Mocked harness-only checks; not live integration evidence."
+}

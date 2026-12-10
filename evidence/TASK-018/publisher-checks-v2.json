@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "returncode": 0,
+  "command": [
+    "C:\\Python314\\python.exe",
+    "-B",
+    "F:\\logic-theorist\\execution-kiosk-agents\\anytime-computations-20261210\\deployment\\test_publish_release.py"
+  ],
+  "observed_at": 1796926652.2049053,
+  "test_count": 8,
+  "production_mutations": false,
+  "live_calls_replaced": true,
+  "publisher_sha256": "1ee1558d7218501195cb0879ebaadcf967273a19bf1fd0001e96a467378e121b",
+  "test_sha256": "74c52f2104d0c1d1c15b81934a9b30b390196efa4cf4251b95a74a059e32d658",
+  "output": "test_actual_powershell_filter_includes_fixed_frontends_and_children (__main__.ChildInventory.test_actual_powershell_filter_includes_fixed_frontends_and_children) ... ok\ntest_candidate_drift_rejected_before_publication (__main__.Publication.test_candidate_drift_rejected_before_publication) ... ok\ntest_late_old_work_blocks_switch (__main__.Publication.test_late_old_work_blocks_switch) ... ok\ntest_live_target_drift_rejected_before_publication (__main__.Publication.test_live_target_drift_rejected_before_publication) ... ok\ntest_stored_tool_drift_rejected_before_publication (__main__.Publication.test_stored_tool_drift_rejected_before_publication) ... ok\ntest_success_preserves_history_and_remains_held (__main__.Publication.test_success_preserves_history_and_remains_held) ... ok\ntest_uncertain_file_write_keeps_intent_and_does_not_retry (__main__.Publication.test_uncertain_file_write_keeps_intent_and_does_not_retry) ... ok\ntest_uncertain_tool_update_is_sent_once_and_left_for_inspection (__main__.Publication.test_uncertain_tool_update_is_sent_once_and_left_for_inspection) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 1.917s\n\nOK\n"
+}

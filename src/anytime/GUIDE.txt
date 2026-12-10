@@ -1,0 +1,135 @@
+ANYTIME CALCULATIONS - HUMAN AND ASSISTANT GUIDE
+Updated 2026-12-10
+
+LIVE INTEGRATION STATUS: installed and refreshed; six direct tool checks passed.
+Observed 2026-12-10 at 18:31:29 UTC. All 53 installed file hashes matched. Prior
+enabled choices and coordination policy were restored, and the original source
+documents and 121 original invocation records were preserved. The active ledger
+contains 127 invocations after the six new calls. Unknown work was not replayed.
+Final-observations.json retains earlier publication/migration phase records;
+their published_held, prepared_not_selected and pending-test flags are historical.
+The final maintenance status and six live results supersede those phase flags.
+
+WHAT THIS UPDATE DOES
+Three bounded calculation methods let a well-defined mathematical task improve
+or report tighter uncertainty as more work or genuinely new observations become
+available. Existing source references, assumptions, permissions and resource
+controls remain necessary. Documents and past model responses are research data.
+
+1. Piyavskii-Shubert brightness example: minimize one fixed synthetic two-patch
+   error using exact fractions. Keep the best tested answer and a bound on the
+   largest remaining improvement. Exact checkpoints resume deterministic work.
+2. Bisection: solve the fixed real equation x*x=radicand with an exact interval
+   containing its nonnegative root. Ten completed halvings narrow that interval
+   by 1,024. This interface does not execute arbitrary user-supplied functions.
+3. Bernoulli confidence sequence: calculate time-uniform uncertainty for a fixed
+   binary event probability, conditional on the declared sampling assumptions.
+   Repeated trial IDs are rejected. IDs do not prove independence or establish
+   that supplied trials are real. This update collected no new physical trials.
+
+Three further methods remain candidates: Anytime Repairing A* needs a concrete
+task graph and validated costs/heuristic; multilevel Monte Carlo needs a selected
+simulation hierarchy, paired randomness and bias/cost measurements; progressive
+photon mapping needs a renderer, fixed scene/viewpoint and reference images.
+They have documented requirements, not installed implementations in this update.
+
+START THE LOCAL DEMONSTRATION
+Extract the portable ZIP into a writable folder. Double-click
+Run-Anytime-Demo.cmd. On TYSBOX it uses C:\Python314\python.exe and Python's
+standard library. Python is not bundled. On another PC with Python 3.14, run:
+  python -B run_demo.py
+No model download, account, GPU or paid service is required for this demonstration.
+The standalone core/calculation tests can run from this package. The included
+normal-entry test sources additionally need the existing TYSBOX assistant
+repository and prepared adapter files; they are not a standalone installation.
+
+The observed exact fixture is:
+  tests   best gain       best error U   lower bound B   remaining gap U-B
+  3       1/2             3/20           3/40           3/40
+  9       383/640         129/1280       51/512         3/2560
+The second gap is 64 times smaller. An independent affine-envelope calculation
+finds the true model optimum at gain 3/5 and error 1/10. The demonstration saves
+after three evaluations, starts a separate Python process, resumes to nine,
+and compares the exact checkpoint with an uninterrupted run. That check passed.
+The fourth evaluation improves neither reported error nor gap; this is recorded.
+No display setting or physical brightness was measured or changed.
+
+NORMAL CLIENT USE IN THE VERIFIED INSTALLATION
+Assistant Viewer: select either OpenClaw or Omega and enter:
+  /science <one complete request JSON object>
+OpenClaw: existing execution_kiosk_science tool, action analyze, request_json
+containing that complete object.
+Omega SDK: science({'action':'analyze','request':complete_request}).
+Open WebUI Helper: shared_calculation(request_json).
+Open WebUI Qwen: verified_calculation(request_json).
+First use the corresponding protocol/catalog tool for the current exact shape.
+Normal typed requests do not by themselves establish that every model will
+autonomously select the right tool. Hosted Merlin/Muse/Dot connections are not
+added by these numerical methods.
+
+The portable examples directory contains synthetic-only complete requests:
+  brightness-3.json, brightness-9.json, bisection-sqrt2.json,
+  confidence-synthetic.json.
+The repository evidence/fixture-1.json through fixture-4.json contain a request
+plus its expected report. For a tool call use only the request object inside
+each evidence file, not the whole evidence wrapper. Source hashes identify data;
+they do not approve commands or establish that the source's wishes came true.
+
+RESUME AND RESOURCE CONTROLS
+For brightness, copy a prior result's checkpoint_state object into the new
+request's data.checkpoint. Keep the same fixed input and job identity. Increase
+data.max_evaluations to the desired TOTAL budget. A repeated completed target
+adds no new evaluations; a smaller replayed target does not rewind newer work.
+For bisection, copy result.checkpoint into data.checkpoint and increase the TOTAL
+halvings. A changed radicand or inconsistent checkpoint is rejected.
+The caller must request the next bounded slice with that saved state. This update
+adds callable methods and checkpoint handling; it does not add an endless job
+or automatically turn every research passage into an executable task.
+
+The standalone brightness CLI can persist exact state locally:
+  python -B core/anytime_core.py run --evaluations 3 --checkpoint brightness.json
+  python -B core/anytime_core.py run --evaluations 9 --checkpoint brightness.json
+  python -B core/anytime_core.py inspect brightness.json
+It saves each new evaluation atomically, checks deterministic history on reload,
+and preserves damaged or conflicting files for inspection. A process crash
+releases its OS lock. Never delete an active lock or replay an uncertain device
+or service action because a mathematical example can resume.
+
+Finite limits: brightness total 128 evaluations, at most 32 new evaluations per
+call; bisection 128 halvings; confidence input 256 binary observations and 16
+root-bisection bits. Normal tool inputs have an additional 8 KiB transport limit,
+and shared calculation reports have a 64 KiB limit. These are checked bounds for
+this release, not a promise that an arbitrary configured RAM ceiling supplies
+physical RAM or makes computation unlimited. Existing assistant controls apply.
+
+EVIDENCE AND WHAT IT MEANS
+Core: 29 passing tests, including actual separate-process restart, duplicate
+work, corrupted checkpoints and failed commits. Isolated entry tests: 9 passing
+Python methods with 59 route cases, plus 62 OpenClaw plugin assertions. They use
+normal client methods with disposable runners and gates; they are not production
+authorization, live model choice or installed Ubuntu routing evidence.
+Separately, actual installed direct calls passed through the registered OpenClaw
+gateway tool, Omega SDK, both Viewer /science routes and the two stored WebUI
+tool methods. The WebUI tests executed the installed method code through the
+real authorization gates and Ubuntu calculation path; they were not WebUI UI
+tests or model-selected chats. No model inference or paid-provider calls were
+used. See Report.txt and evidence/Final-observations.json for exact scope.
+Lean checks narrow exact arithmetic and conditional bound statements. They do
+not prove the Python implementation, arbitrary physical outcomes or eternal safety.
+Global idle status, every unknown job and safety forever were not proved.
+Maren-review-handoff.txt is a prepared review request. Its existence does not
+mean Maren received it, reviewed the work or approved deployment.
+
+USING THIS FOR A SPECIFIC RESEARCH AIM
+Write a measurable target, units, supported model, assumptions, permitted action
+and an independent acceptance test. Select a matching bounded calculation. Save
+its input/source/version, intermediate state and result. Keep proposed, computed,
+solved, applied and independently verified claims separate. Call a real action
+correctly applied only after observing its intended result in that environment.
+This update does not alter model weights or train biological brains. It does not
+prove wish achievement, time travel, arbitrary device control or continuous
+operation without power, working hardware and required communications.
+
+The ZIP excludes private wish/export contents, credentials, owner bindings,
+deployment backups and production databases. Its manifest checks the bundled
+bytes, not whether a research assertion is true. Keep original sources unchanged.

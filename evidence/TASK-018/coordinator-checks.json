@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "test_count": 15,
+  "injected_failure_stages": 12,
+  "live_mutations": false,
+  "source_sha256": {
+    "coordinator.py": "0f87a259669339a26504dd22090940cefdebd24bb44dd1c6ae2fae491dcb6739",
+    "test_coordinator.py": "541ab18bbadda4d9fcb105146997812c4601c9db1491937feadad41396b14fea"
+  },
+  "stdout": "",
+  "stderr": "test_actual_board_setter_on_disposable_database (test_coordinator.CoordinatorTests.test_actual_board_setter_on_disposable_database) ... ok\ntest_actual_project_setter_on_disposable_database (test_coordinator.CoordinatorTests.test_actual_project_setter_on_disposable_database) ... ok\ntest_alpha_change_checked_inside_original_write_transaction (test_coordinator.CoordinatorTests.test_alpha_change_checked_inside_original_write_transaction) ... ok\ntest_authorization_required_before_inspection_or_mutation (test_coordinator.CoordinatorTests.test_authorization_required_before_inspection_or_mutation) ... ok\ntest_board_change_is_checked_inside_original_transaction (test_coordinator.CoordinatorTests.test_board_change_is_checked_inside_original_transaction) ... ok\ntest_closed_viewer_stays_closed (test_coordinator.CoordinatorTests.test_closed_viewer_stays_closed) ... ok\ntest_control_identity_retains_revisions_and_ignores_counts (test_coordinator.CoordinatorTests.test_control_identity_retains_revisions_and_ignores_counts) ... ok\ntest_every_pre_restore_failure_retains_owner_off_and_no_retry (test_coordinator.CoordinatorTests.test_every_pre_restore_failure_retains_owner_off_and_no_retry) ... ok\ntest_exact_worker_requires_pid_creation_image_and_argv (test_coordinator.CoordinatorTests.test_exact_worker_requires_pid_creation_image_and_argv) ... ok\ntest_existing_intent_is_never_replayed (test_coordinator.CoordinatorTests.test_existing_intent_is_never_replayed) ... ok\ntest_initial_off_is_preserved (test_coordinator.CoordinatorTests.test_initial_off_is_preserved) ... ok\ntest_original_setter_runs_inside_expected_control_lock (test_coordinator.CoordinatorTests.test_original_setter_runs_inside_expected_control_lock) ... ok\ntest_owner_revision_change_before_lock_is_not_overwritten (test_coordinator.CoordinatorTests.test_owner_revision_change_before_lock_is_not_overwritten) ... ok\ntest_preflight_blocker_causes_no_hold (test_coordinator.CoordinatorTests.test_preflight_blocker_causes_no_hold) ... ok\ntest_success_is_held_through_publication_and_caches (test_coordinator.CoordinatorTests.test_success_is_held_through_publication_and_caches) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 1.202s\n\nOK\n",
+  "returncode": 0,
+  "observed_at": 1796926714.8655698,
+  "limits": "Isolated sequencing, failure injection, race checks and original Board/Alpha setters on disposable databases; separate read-only live preflight. Does not prove live installation or normal-client outcomes."
+}

@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "categories": [
+    {
+      "role": "runtime",
+      "checks": 17,
+      "status": "passed",
+      "production_mutations": false,
+      "actual_owner_gate_tested": false,
+      "live_ubuntu_tested": false
+    },
+    {
+      "role": "worker",
+      "checks": 15,
+      "status": "passed",
+      "production_mutations": false,
+      "actual_owner_gate_tested": false,
+      "live_ubuntu_tested": false
+    },
+    {
+      "role": "stale-runtime",
+      "checks": 3,
+      "status": "passed",
+      "production_mutations": false,
+      "actual_owner_gate_tested": false,
+      "live_ubuntu_tested": false
+    }
+  ],
+  "production_mutations": false,
+  "source_manifest_sha256": "8e59a346299b38df34fd1749775ac886316317c7eb536687549835109bcc387a"
+}

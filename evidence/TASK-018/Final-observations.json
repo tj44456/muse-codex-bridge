@@ -1,0 +1,165 @@
+{
+  "schema": "anytime-final-observations/v1",
+  "observed_utc": "2026-12-10T18:31:29.315828+00:00",
+  "maintenance": {
+    "global_unknown_work_inventory_proved": false,
+    "normal_client_calculator_tests_required": true,
+    "status": "installed_and_refreshed",
+    "unknown_work_replayed": false
+  },
+  "publication": {
+    "controls_restored": false,
+    "files": 53,
+    "normal_client_live_tests_pending": true,
+    "old_state_unchanged": true,
+    "paid_or_external_model_calls": 0,
+    "services_restarted": false,
+    "status": "published_held",
+    "unknown_work_replayed": false,
+    "web_tools": {
+      "ai_training_helper_local": {
+        "identity_grants_activation_preserved": true,
+        "manifest_version": "0.3.1",
+        "metadata_normalization": "Exact parsed reviewed module manifest only",
+        "model_calls": 0,
+        "public_methods": [
+          "adaptive_science_policy",
+          "companion_context",
+          "queued_calculation",
+          "shared_calculation",
+          "shared_calculation_protocol",
+          "submit_adaptive_clock_study",
+          "training_helper_checked_work",
+          "training_helper_context",
+          "training_helper_iteration_policy",
+          "training_helper_status",
+          "training_helper_submit_practice"
+        ],
+        "source_sha256": "de396371acb69f5c4f83f146585b8539af6130dafadccf46809b45cca78725de",
+        "status": "matched"
+      },
+      "verified_calculations_20261203": {
+        "identity_grants_activation_preserved": true,
+        "manifest_version": "1.0.2",
+        "metadata_normalization": "Exact parsed reviewed module manifest only",
+        "model_calls": 0,
+        "public_methods": [
+          "verified_calculation",
+          "verified_calculation_protocol",
+          "verified_calculation_result"
+        ],
+        "source_sha256": "2499361f9b8005136438744a1ef458793ee8bbd12d01b88ce94fc850a85bf0b9",
+        "status": "matched"
+      }
+    }
+  },
+  "migration": {
+    "automatic_replay": false,
+    "invocations_preserved": 121,
+    "new_goal": "local-anytime-calculators",
+    "new_lane_initially_enabled": true,
+    "new_release": "dd70ec7354ad14a547a670151d08d263d32cf8b2e09c81fd79c5bc7dcb2f4a7f",
+    "old_source_state_unchanged": true,
+    "status": "prepared_not_selected",
+    "unknown_invocations_preserved": 0
+  },
+  "installed_file_count": 53,
+  "all_installed_file_hashes_match": true,
+  "prior_enabled_choices_restored": true,
+  "coordination_owner_policy_preserved": true,
+  "original_ledger_unchanged": true,
+  "original_invocation_rows_preserved": true,
+  "original_invocation_count": 121,
+  "current_invocation_count": 127,
+  "source_documents_unchanged": true,
+  "live_tools": {
+    "gateway-openclaw": {
+      "status": "passed",
+      "route": "gateway-openclaw",
+      "actual_calculator_call": true,
+      "model_tool_selection_tested": false,
+      "model_inference_used": false,
+      "provider_calls": 0,
+      "request_sha256": "5ba9e6b2d4a78dcc54dd4f4459518087984aaf9773052826fb4d8dcb01866fce",
+      "result_sha256": "e10491d62f3668ce443186f0884709e7cf2fdd8dd8cadca6d985fb048d0b28a2",
+      "operation": "anytime_brightness",
+      "physical_outcome_established": false,
+      "automatic_replay_allowed": false
+    },
+    "omega-sdk": {
+      "status": "passed",
+      "route": "omega-sdk",
+      "actual_calculator_call": true,
+      "model_tool_selection_tested": false,
+      "model_inference_used": false,
+      "provider_calls": 0,
+      "request_sha256": "6bd9b651cb32b98c6208a664c5165c32dc665ed51aac4b0c323c909057ab6038",
+      "result_sha256": "be81e897f846193bb06c892abecc4c19ace07c335aa31baf9ba3efb1c47929e8",
+      "operation": "anytime_brightness",
+      "physical_outcome_established": false,
+      "automatic_replay_allowed": false
+    },
+    "viewer-openclaw": {
+      "status": "passed",
+      "route": "viewer-openclaw",
+      "actual_calculator_call": true,
+      "model_tool_selection_tested": false,
+      "model_inference_used": false,
+      "provider_calls": 0,
+      "request_sha256": "9ee825fbe88b7eb2ca003ba01e9ed88ddf1e0b986d4f22afdd394e3a1be7451a",
+      "result_sha256": "d68ac7371d6e893c7c9f6c9d3d34da528184cb6b07d3a85af8b57de3c94510e1",
+      "operation": "anytime_brightness",
+      "physical_outcome_established": false,
+      "automatic_replay_allowed": false
+    },
+    "viewer-omega": {
+      "status": "passed",
+      "route": "viewer-omega",
+      "actual_calculator_call": true,
+      "model_tool_selection_tested": false,
+      "model_inference_used": false,
+      "provider_calls": 0,
+      "request_sha256": "f126613f2b766393178b0aa5995817757c339398ca2e0bec70ab70046bbee8b6",
+      "result_sha256": "8acd7e88fdb76ddff96f095fac177ba056c39338f4a3a2f562487d070b5512a3",
+      "operation": "anytime_brightness",
+      "physical_outcome_established": false,
+      "automatic_replay_allowed": false
+    },
+    "webui-qwen": {
+      "status": "passed",
+      "route": "webui-qwen",
+      "actual_calculator_call": true,
+      "model_tool_selection_tested": false,
+      "model_inference_used": false,
+      "provider_calls": 0,
+      "request_sha256": "1d4f9fdc642b449c2713161c80b21431564f50aef5c2e9d679762e08222a280e",
+      "result_sha256": "ed8a4ffbe2fdeea0d46ca064101b611e75a1bb4f8296e2e5afacb2ca7fa36f01",
+      "operation": "anytime_bisection",
+      "physical_outcome_established": false,
+      "automatic_replay_allowed": false
+    },
+    "webui-helper": {
+      "status": "passed",
+      "route": "webui-helper",
+      "actual_calculator_call": true,
+      "model_tool_selection_tested": false,
+      "model_inference_used": false,
+      "provider_calls": 0,
+      "request_sha256": "4ac61d5a570db5e9c7ba45e0f5103c612aa759879ce72518b0f19aa9743a3640",
+      "result_sha256": "51b5f63a91c0b489e2bcc1f4b576945d8bf9b5aec34d6afaf8cc60484560217b",
+      "operation": "bernoulli_confidence_sequence",
+      "physical_outcome_established": false,
+      "automatic_replay_allowed": false
+    }
+  },
+  "all_six_direct_tools_passed": true,
+  "actual_language_model_tool_selection_tested": false,
+  "new_physical_outcome_observed": false,
+  "paid_provider_requests_sent_by_this_update": 0,
+  "global_idle_or_forever_safety_proved": false,
+  "remaining_candidates": [
+    "ARA*",
+    "multilevel Monte Carlo",
+    "progressive photon mapping"
+  ]
+}

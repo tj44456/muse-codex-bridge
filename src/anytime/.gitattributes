@@ -1,0 +1,4 @@
+# Preserve the exact bytes used by the reviewed dependency hashes.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Retain the original checked proof artifact, including its final blank line.
+review/AnytimeReview.lean whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol
