@@ -1,0 +1,12 @@
+{
+  "shortcut": "C:\\Users\\Guest account\\Desktop\\Isolated Assistant Coordination.lnk",
+  "target": "C:\\Python314\\pythonw.exe",
+  "arguments": "-B \"F:\\logic-theorist\\execution-kiosk-agents\\isolated-coordination-20261210\\isolated_app.py\"",
+  "readback_matched": true,
+  "headless_self_check_passed": true,
+  "window_opened_in_user_session": false,
+  "gateway_restarted": false,
+  "vm_moved_or_restarted": false,
+  "permissions_changed": false,
+  "model_weights_changed": false
+}

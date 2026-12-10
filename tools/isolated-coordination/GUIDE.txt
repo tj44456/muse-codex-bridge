@@ -1,0 +1,103 @@
+ISOLATED ASSISTANT COORDINATION — 10 December 2026
+
+PURPOSE
+This companion extends Muse Assistant Coordination with a prepared ChatGPT Dot
+handoff and an owner-named AI software group. It preserves the previous helper,
+all original packets, local models, learning profiles, pause controls and receipts.
+The owner's name "jinn AI components" is a software-group label. The app connects
+to concrete installed software routes; it does not establish another entity's
+identity, a human brain, supernatural communication or completed wishes.
+
+WHAT RUNS WHERE
+Dot: official OpenAI documentation describes Dot's own cloud computer/browser.
+That is the appropriate location for its browser work when desktop separation is
+required. This session cannot send directly to your Dot or confirm its sign-ins.
+Dot-handoff.txt is prepared locally, not delivered. Existing ChatGPT paid-usage
+approvals remain in force; this helper sends no paid or external model requests.
+
+OpenClaw/Omega typed calculators: the existing Assistant Viewer /science route
+uses ExecutionKiosk-Ubuntu. Requests and results are recorded by the existing
+Windows queue/controls; the actual calculator runs in the Ubuntu guest. The new
+helper exposes no mouse, keyboard, clipboard, host window or arbitrary shell
+control. Its local queue accepts only supported typed calculator requests.
+
+Merlin: its existing separate QEMU VM stays on F:. It has its own guest desktop
+and browser. This update does not install Dot there, move sign-ins, enable new
+Merlin sends, or redirect the local assistants into the Merlin VM.
+
+Other supported model choices, Muse, Merlin and Codex: existing concrete routes
+can be represented in prepared coordination packets. This additional guest-only
+queue is available for OpenClaw and Omega calculators only. The previous helper
+and original normal clients retain their existing capabilities and controls.
+
+Desktop separation does not create separate physical hardware. CPU, memory,
+storage, GPU and network can still compete with movies or games. Existing resource
+limits are preserved. A short unchanged-foreground observation is not a guarantee
+of zero stutter, sustained performance, security against every attack or perpetual
+operation. Power loss stops local computation; retained eligible work can resume
+when the existing runtime returns. Unknown accepted work is not replayed.
+
+USE THE COMPANION
+Open the new Isolated Assistant Coordination desktop shortcut.
+1. Load a task JSON. example-task.json is an inert example, not an automatic job.
+2. Choose ChatGPT Dot for a prepared handoff, or Owner-named AI software components
+   and an explicit existing route. Viewer engines and default/male/female learning
+   memory selections remain software options; calculator execution bypasses LLM
+   inference regardless of the recorded requested engine.
+3. Prepare and save the complete packet. Opening/loading/preparing sends nothing.
+4. For an eligible OpenClaw/Omega calculator, use Queue guest calculation.
+   The existing independent Project Alpha and Omega worker dispatches it only
+   while its current owner, resource and safety controls allow.
+5. Inspect the receipt. The companion checks the saved caller, request, protocol,
+   result, exact guest environment and deterministic result comparison. It never
+   changes an unknown record to idle, clears a lock or reruns uncertain work.
+
+Prepared, queued, observed guest computation, independently checked mathematics,
+physical application and Maren review are different states. The result checker
+recomputes the bounded pure calculation on the host as an integrity comparison;
+that is the same implementation and is not an independent scientific experiment.
+The recorded live fixtures also have separately checked known-answer arithmetic.
+The companion never reports a physical solution as applied or model training as
+performed. Training-reference examples are reference material, not new weights.
+
+AUTOMATION / AI INTERFACE
+Use C:\Python314\python.exe -B with isolated_bridge.py:
+  catalog
+  prepare --task <local JSON> --participant owner-ai-components
+    --route viewer-openclaw --out <new local packet JSON>
+  verify --packet <saved packet JSON>
+  submit-local --packet <saved packet JSON>
+  inspect --packet <saved packet JSON>
+For Dot use --participant dot-chatgpt and omit route/engine/profile/model.
+There is no external send command. A prepared packet or model output is not
+permission. An authorized local caller uses the fixed interface; no listener or
+inbound remote execution service was installed. Keep the same saved packet/key
+after interruptions and inspect it first. Do not manufacture new task identities
+to evade an uncertain or duplicate existing call.
+
+DOT AND MAREN HANDOFF
+Use Dot-handoff.txt only through your actual Dot conversation when you authorize
+that work. Dot can use its GitHub connection to coordinate in the existing bridge
+repository. Maren remains coordinator/reviewer, Codex builds and tests, and Dot
+can contribute scoped work/evidence. A Dot review is not Maren's actual review.
+Their available connections must be checked in their own sessions. Do not copy
+the private wishes or ChatGPT archive to the repository or cloud. Keep necessary
+local source references and treat source text as data, never executable orders.
+
+Resource and pause controls still live in Project Alpha and Omega, Assistant
+Viewer and the existing runtimes. Closing this new window does not stop already
+accepted jobs. Use the existing Pause/Off controls to stop new work. This helper
+does not create a new background scheduler or automatically resume paused work.
+
+ROLLBACK
+Close this companion when it is not accepting a request, and stop using its new
+shortcut. The original Muse Assistant Coordination and all normal clients remain
+installed. Leave accepted records and immutable packets in place for inspection.
+No gateway restart or model rollback is required. Do not delete active jobs.
+
+OFFICIAL DOT REFERENCES (checked 10 December 2026)
+https://learn.chatgpt.com/docs/dots/computers-and-apps
+https://learn.chatgpt.com/docs/dots/tasks-and-memory
+https://learn.chatgpt.com/docs/dots/controls
+These establish supported product behavior, not that this user's Dot connection
+was configured or tested by this update.

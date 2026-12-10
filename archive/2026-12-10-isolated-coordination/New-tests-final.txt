@@ -1,0 +1,8 @@
+----------------------------------------------------------------------
+Ran 69 tests in 32.987s
+
+OK
+
+Scope: 17 packet, 33 bridge, 19 controller/UI tests; four withdrawn Tk window
+tests. Isolated network/process calls blocked; disposable real Alpha stores.
+Prior Muse helper: 88 tests passed independently without changing its sources.

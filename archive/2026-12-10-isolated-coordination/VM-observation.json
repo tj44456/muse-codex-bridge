@@ -1,0 +1,81 @@
+{
+  "schema": "isolated-coordination-vm-observation/v1",
+  "observed_at_utc": "2026-12-10T10:32:09.526996+00:00",
+  "runtime_path": "F:\\ExecutionKiosk\\MerlinVM-20261209",
+  "disk_path": "F:\\ExecutionKiosk\\MerlinVMPrivate\\guest.qcow2",
+  "vm": {
+    "running": true,
+    "pid": 42128,
+    "guest_ram_mib": 3072,
+    "vcpu": 2,
+    "accelerator": "whpx",
+    "guest_display": ":99",
+    "rss_mib": 1741.3,
+    "priority_name": "BELOW_NORMAL_PRIORITY_CLASS",
+    "sample_process_cpu_percent_two_seconds": 0.0
+  },
+  "owner_startup": {
+    "schema": "merlin-owner-startup/v1",
+    "enabled": true,
+    "revision": 10
+  },
+  "host": {
+    "available_ram_gib": 34.43,
+    "free_f_gib": 185.92,
+    "foreground_window_unchanged_during_readonly_checks": true
+  },
+  "configuration": {
+    "no_default_devices": true,
+    "hidden_host_display": true,
+    "no_vga": true,
+    "no_audio_usb_spice_or_shared_filesystem_arguments": true,
+    "listeners": [
+      {
+        "address": "127.0.0.1",
+        "port": 18797
+      },
+      {
+        "address": "127.0.0.1",
+        "port": 18798
+      },
+      {
+        "address": "127.0.0.1",
+        "port": 18796
+      }
+    ]
+  },
+  "guest_health": {
+    "uid": 1000,
+    "setup_complete": true,
+    "services": {
+      "merlin-xvfb": "active",
+      "merlin-openbox": "active",
+      "merlin-vnc": "active",
+      "merlin-novnc": "active",
+      "merlin-edge": "active"
+    },
+    "cdp_ready": true,
+    "cdp_browser": "Edg/158.0.4370.61",
+    "vnc_requires_auth": true,
+    "vnc_security_types": [
+      2
+    ]
+  },
+  "actions": {
+    "model_prompts_sent": 0,
+    "host_input_sent": 0,
+    "desktop_opened": false,
+    "vm_start_stop_restart": false,
+    "controls_changed": false,
+    "secrets_or_private_wish_text_read": false
+  },
+  "limitations": [
+    "The existing VM separates desktop input and display; this sample does not prove zero performance interference.",
+    "CPU, RAM, disk and network capacity remain shared with host applications. Below Normal priority is not a hard CPU limit.",
+    "The VM starts with 3 GiB RAM and 2 vCPU and checks 8 GiB free host RAM/storage reserves at startup; these are not continuous job admission gates.",
+    "Existing guest SSH protocol is a fixed Merlin protocol, not a general code or agent executor.",
+    "Dot connectivity, newly named assistant connectivity, and guest task execution were not tested by this observation.",
+    "No raw clipboard or full guest configuration was read; no clipboard integration was enabled by these checks.",
+    "Observed VM health is separate from protected playback, gaming smoothness, physical outcomes, and indefinite availability."
+  ]
+}
