@@ -1,0 +1,104 @@
+{
+  "recordedUtc": "2026-12-10T05:49:15.4999776Z",
+  "comparison": {
+    "source": "Owner reply to the same included movie in regular Edge question",
+    "ownerReply": "it has been playing in edge without issues",
+    "Ty": "Earlier owner-reported P-DEV313 after advertisements",
+    "regularEdge": "Owner reports successful continuing playback",
+    "machinePlaybackVerification": false,
+    "limitations": [
+      "Title/profile/account/session identity not inspected by automation",
+      "Timing not a controlled simultaneous trial",
+      "No Edge resolution, HDR or player statistics collected"
+    ]
+  },
+  "metadata": {
+    "CheckedUtc": "2026-12-10T05:49:15.4999776Z",
+    "PackageVersion": "2.22.0.0",
+    "InstalledExeSha256": "72F0ACC56E3F8EA847AE562D50A8AC2D092FC17DBD1FFBCC58E3304AF455B056",
+    "VisibleRunningRuntimeImages": [
+      {
+        "Executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "ProductVersion": "158.0.4370.61"
+      },
+      {
+        "Executable": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\158.0.4370.61\\msedgewebview2.exe",
+        "ProductVersion": "158.0.4370.61"
+      }
+    ],
+    "WidevineRepairMarkerPresent": true,
+    "DownloadedWidevineDirectoryPresent": true
+  },
+  "tyRuntimeProcessLink": {
+    "CheckedUtc": "2026-12-10T05:49:45.2485546Z",
+    "TyProcessCount": 1,
+    "TyLinkedRuntimeProcessCount": 7,
+    "TyLinkedRuntimeImages": [
+      {
+        "ImageName": "msedgewebview2.exe",
+        "ProductVersion": "158.0.4370.61"
+      }
+    ],
+    "ReadScope": "Process name, parent IDs and executable file version only; no command lines, cookies or page content read."
+  },
+  "interpretation": {
+    "provisionalPriority": "Ty embedded-client/session/protected-playback behavior",
+    "exactCause": "Unproven",
+    "notEstablished": [
+      "Specific DRM or codec defect",
+      "An outage ruled out at every time",
+      "Equivalent browser profiles or service licenses",
+      "Hulu playback repaired in Ty"
+    ]
+  },
+  "changes": "Read-only source and process/file metadata inspection; evidence/report updates only. No restart, account or setting change, rebuild, playback retry or DRM component manipulation.",
+  "privateSupportIdIncluded": false,
+  "sourceAudit": {
+    "files": [
+      {
+        "Path": "src/App.cpp",
+        "Sha256": "A8AF1804F27BDA3D5173AD808548C3552D8260ABA93A9E4F30205C1EBFE69FCC"
+      },
+      {
+        "Path": "src/WidevineCompatibility.h",
+        "Sha256": "410F5C5DBC925180CF45D1D29FDFEAA97D8194EB3C6BE8AD2697F3A8BAA3D104"
+      },
+      {
+        "Path": "src/BrowserTools.inl",
+        "Sha256": "357AD8EF3C6A244F04DFD040C591743D5EEDA16F8156B6D27F702A34F58003BE"
+      },
+      {
+        "Path": "src/SiteRecovery.h",
+        "Sha256": "7595041BE4CFA333F16554F263226A64303E3C1745562932E6DB4BF4047B9F72"
+      },
+      {
+        "Path": "package/TySharedMedia.js",
+        "Sha256": "C8FE39FAA2526A7FC0597C2D7FB5B6CA25A9956C2D97DCE1DBAFB791CA44985D"
+      }
+    ],
+    "scope": "Current local source inspection, not proof of active runtime/page settings or a reproduction of the fault.",
+    "findings": [
+      {
+        "reference": "src/App.cpp:404-430 and 945-948",
+        "finding": "Normal WebView2 initialization; UA/tracking read for diagnostics. No Hulu-specific UA override or request interception found in reviewed source."
+      },
+      {
+        "reference": "src/App.cpp:513-515",
+        "finding": "Hulu is exempt from tab sleeping in the reviewed source."
+      },
+      {
+        "reference": "package/TySharedMedia.js:10,17,30",
+        "finding": "Shared CSS media effects suspend on Hulu."
+      },
+      {
+        "reference": "src/WidevineCompatibility.h:17-23",
+        "finding": "Startup-repair runtime allowlist is limited to 156.0.4314.56,156.0.4314.58,157.0.4341.60; observed 158 image version is outside it."
+      },
+      {
+        "reference": "src/BrowserTools.inl:46 and src/SiteRecovery.h:10",
+        "finding": "Existing Fresh reload and origin-specific site-cache repair controls are candidates for a later controlled test; neither invoked here."
+      }
+    ],
+    "conclusion": "No specific Hulu defect isolated in this bounded source audit; keep causal claim unresolved."
+  }
+}
