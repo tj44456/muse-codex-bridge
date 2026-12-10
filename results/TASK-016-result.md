@@ -2,7 +2,7 @@
 
 - Builder: Codex
 - Date: 2026-12-10
-- Branch / PR: `task/016-normal-model-coordination`, publication pending final local verification
+- Branch / PR: `task/016-normal-model-coordination`, https://github.com/tj44456/muse-codex-bridge/pull/13
 - Assignment: Ty Jackson's direct request to fill the remaining shared-board connection; not a Maren-authored assignment
 - Dependency: TASK-014 and TASK-015, stacked on PR #12
 - State: narrow local integration installed and observed; broader automatic model/hosted coverage remains partial; Maren review pending
@@ -63,6 +63,8 @@ A separate normal OpenClaw `local_ai/default` request then produced exactly one 
 
 The installation audit at 14:27:51 UTC confirms 14 expected installed files matched, the existing bridge, scientific workbench, adaptive-resource policy and both HEARTBEAT files were unchanged, and Guardian source pins were valid. Automation was restored on, revision 9, following its supported pause for the correction. This snapshot retained one inspection-required task and one task then queued; it did not claim complete gateway quiescence or replay unknown work. Two actual gateway restarts occurred during installation/correction. Three earlier correction attempts stopped at pre-action lock checks and are not counted as restarts.
 
+The [final audit at 14:34:39 UTC](../archive/2026-12-10-task016/Installation-audit-20261210T143439Z.json) again passed all installed/protected checks and found **nine observed results, one inspection-required task, and no queued entry**. The nine include five prior results and the four new checked results, not nine new calculations. Gateway/model services were running, board enabled/not revoked, and Automation restored on. The earlier snapshot is retained as historical evidence; the original unknown is still unknown.
+
 ## Acceptance tests
 
 - [x] 1: Existing local transports reused. Both WebUI profiles and one OpenClaw engine/profile made actual model-selected calls; Omega SDK and all 36 typed Viewer selections were exercised. Unsupported/unobserved paths are explicit.
@@ -72,7 +74,7 @@ The installation audit at 14:27:51 UTC confirms 14 expected installed files matc
 - [x] 5: Categorized adapter/client/plugin/Viewer/WebUI isolation checks passed; finite limits and malformed/identity cases remain enforced.
 - [ ] 6: Four local entry paths produced actual independent checked downstream results, and OpenClaw's model retrieved its completed receipt. Full automatic model selection/result retrieval for every engine/profile, including Omega, remains unproved. WebUI's completed results were inspected through the bound connector, not by another model-generated inspect call.
 - [x] 7: Installed file and protected-source checks passed; source/resource/permission controls retained. Rollback guards were tested; no live rollback or complete-quiescence guarantee is claimed.
-- [ ] 8: Guide, source and compact evidence prepared locally; repository delivery will be marked once published. Maren review is separately pending.
+- [x] 8: Guide, source and compact evidence delivered in PR #13 with a matching published source tree. Maren review is separately pending.
 
 ## Failures and blockers
 

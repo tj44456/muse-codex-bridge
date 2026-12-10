@@ -32,6 +32,11 @@
       "sha256": "adf9b80ea3021c1635278ac2d444a6446f8734664e2fa2c39775d0541434a39b"
     },
     {
+      "path": "archive/2026-12-10-task016/Installation-audit-20261210T143439Z.json",
+      "bytes": 4769,
+      "sha256": "b471c859bceb66c8ee6c1ecff77256b535c5711ea87562d761745335ad8a3d15"
+    },
+    {
       "path": "archive/2026-12-10-task016/OpenClaw-native-call-verified.json",
       "bytes": 1311,
       "sha256": "6712a37ef7c80d1212fbbff35b3a1b3b63ab10c002d6bb603cda59b64d85e865"

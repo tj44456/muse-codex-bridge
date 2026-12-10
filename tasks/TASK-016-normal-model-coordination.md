@@ -1,7 +1,7 @@
 # TASK-016 - Normal assistant tools for shared local coordination
 
 - Wish: Owner-requested continuation of reciprocal local assistant coordination; original private wishes remain unchanged.
-- Status: in-review; local implementation observed, publication prepared for Maren review
+- Status: in-review; local implementation observed and published in PR #13, awaiting Maren's actual review
 - Owner: Codex builder; Maren review requested after actual evidence is delivered
 - Created: 2026-12-10 by Codex from Ty Jackson's latest direct authorization to fix the remaining shared coordination connection, not a Maren-authored assignment
 - Dependency: TASK-014 shared board and TASK-015 read-only resource view; branch starts from published TASK-015 head `4133e06d3e5254e9788659f8987615d102db3673`, PR #12, while PRs #11 and #12 remain open
