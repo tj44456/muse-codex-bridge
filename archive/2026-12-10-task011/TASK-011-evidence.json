@@ -1,0 +1,268 @@
+{
+  "observed_utc": "2026-12-10T13:05:27.617376+00:00",
+  "result": {
+    "task": "TASK-011",
+    "route": "viewer-openclaw",
+    "supplied_pixels_per_frame": "9.25",
+    "supplied_fps": 24,
+    "expected_pixels_per_second": 222,
+    "id": "1011b991db7e4ebd186988088b8362e7",
+    "state": "result_observed",
+    "parent_id": null,
+    "depth": 1,
+    "body_sha256": "cb9d310010b96daedf3fd1f48ea5dfad919475d54dd31547f04f289ed5da733c",
+    "receipt_sha256": "c4e8386935c44261374416976b1de9d2937e7b35d9430d402de634bb9d19dcce",
+    "dispatch_intents": 1,
+    "event_kinds": [
+      "accepted",
+      "dispatch_intent",
+      "observation:queued",
+      "observation:queued",
+      "observation:result_observed"
+    ],
+    "packet_sha256": "025e7f1677f6dd2f2b4de964beb1861798c141edc90824bba8a3b6c0f1750fbe",
+    "observed_success": true,
+    "guest_execution_observed": true,
+    "tool_execution_observed": false,
+    "model_delivery_proven": false,
+    "model_training_performed": false,
+    "physical_application_verified": false,
+    "guest_receipt": "5a0236193302822238243a28dfdf85a5",
+    "guest_input_sha256": "47c0f2359fc6d03b523d4e249f6f0179bc25f554c1670095134d5c640695acdd",
+    "guest_result_sha256": "f4ed4803f3e9de777599317bbfb8ba3cbd7f73f6f06b8fb38cdb7b751bbadb88",
+    "independent_expected": {
+      "fraction": "222",
+      "decimal": "222.00",
+      "stationary_displacement": 0,
+      "brightness_changed": true,
+      "scope": "Supplied synthetic inputs; not physical capture or source authenticity."
+    },
+    "observed_matches_independent_expected": true,
+    "reported_result": {
+      "candidates": [
+        {
+          "borderline": false,
+          "exact_pixels_per_second": {
+            "decimal_approximation": 222.0,
+            "decimal_is_display_only": true,
+            "denominator": 1,
+            "numerator": 222
+          },
+          "finalist": true,
+          "id": "motion",
+          "independent_decimal_agrees": true,
+          "independent_decimal_product": "222.00",
+          "screen_float_pixels_per_second": 222.0,
+          "screen_only_rejection": false,
+          "screen_roundoff_allowance_pixels_per_second": 3.41060514858914e-13,
+          "threshold_met_exactly": true,
+          "tighter_check_performed": true
+        }
+      ],
+      "control": {
+        "brightness_change_is_not_motion_evidence": true,
+        "brightness_changed": true,
+        "net_displacement_pixels": {
+          "decimal_approximation": 0.0,
+          "decimal_is_display_only": true,
+          "denominator": 1,
+          "numerator": 0
+        },
+        "stationary_brightness_control_passes": true,
+        "stationary_position": true
+      },
+      "physical_video_motion_verified": false,
+      "samples_are_supplied_not_captured": true,
+      "screening": "Binary floating point screens cheaply with conservative roundoff allowance even at zero user margin; finalists including near ties, potential threshold passers and borderline candidates use exact rational plus separate Decimal multiplication.",
+      "unit_identity": "(pixels/frame)*(frames/second)=pixels/second"
+    }
+  },
+  "project_receipt": {
+    "id": "0c45d07ed40d41958c8fb2d8a726f593",
+    "route": "viewer-openclaw",
+    "engine": "local_ai",
+    "profile": "default",
+    "kind": "science",
+    "created": "2026-12-10T12:58:31.018982+00:00",
+    "updated": "2026-12-10T12:59:28.116072+00:00",
+    "state": "response_received",
+    "sha256": "ee5e15a5d255c6074c9aaa5a9073448a98fa8787faaf29059b61ecf868377e9f"
+  },
+  "guest_receipt": {
+    "execution_environment": "ubuntu-wsl2",
+    "independent_mathematics_checked_here": false,
+    "input_sha256": "47c0f2359fc6d03b523d4e249f6f0179bc25f554c1670095134d5c640695acdd",
+    "language_model_used": false,
+    "physical_application_verified": false,
+    "report": {
+      "data_origin": "synthetic",
+      "external_change_applied": false,
+      "general_scientific_discovery": false,
+      "input_provenance_verified": false,
+      "input_sha256": "47c0f2359fc6d03b523d4e249f6f0179bc25f554c1670095134d5c640695acdd",
+      "limitations": [
+        "Supplied values, provenance, group labels, calibration and sample conditions are not independently verified.",
+        "This computation is not a new physical measurement, individual-molecule observation or an independent scientific replication.",
+        "Synthetic examples remain synthetic. Numerical agreement or a lower held-out error does not establish a general scientific law.",
+        "No arbitrary code, device, network, shell command, assistant-model change, or external action is applied.",
+        "All computed, solved and verified states are scoped to this exact mathematical input and declared assumptions.",
+        "Independent arithmetic or a reserved benchmark is not an independently observed real-world effect.",
+        "This interface never reports applied status; an intended target outcome must be separately observed before correct application can be claimed.",
+        "Provided cost observations remain caller-supplied and do not establish device benchmarking or a physical mechanism."
+      ],
+      "physical_outcome_established": false,
+      "protocol_sha256": "00c7ab60cc5fbb7f57b6feed44b6ed6113b4112d13b374fe9658804acf9fa59c",
+      "question": "TASK-011 task-011-dot-motion-01: calculate synthetic motion at 9.25 pixels/frame and 24 frames/second; separately check stationary positions [5,5,5] with brightness [12,23,34].",
+      "report_kind": "shared_verification",
+      "results": {
+        "applied": false,
+        "applied_correctly": false,
+        "assumptions": [
+          "Synthetic position displacement is distinct from intensity change.",
+          "Threshold 120 pixels/second and margin 0.000001 are existing screening defaults, not additional physical measurements or a supplied answer."
+        ],
+        "automatic_external_submission": false,
+        "execution_authority": false,
+        "external_change_applied": false,
+        "independent_evidence": {
+          "computational_check_passed": true,
+          "input_provenance_independently_verified": false,
+          "scope": "Independent computational checks only; no physical observations or execution attestation."
+        },
+        "limitations": [
+          "Checksums bind exact inputs; they do not establish truth, permission or independence.",
+          "Only target-environment observation can support applied-correctly; this pure layer never grants it.",
+          "Bounded computation neither guarantees wish achievement nor perpetual safe operation."
+        ],
+        "operation": "precision_evidence",
+        "physical_outcome_established": false,
+        "production_models_changed": false,
+        "protocol_sha256": "00c7ab60cc5fbb7f57b6feed44b6ed6113b4112d13b374fe9658804acf9fa59c",
+        "request_sha256": "882c27ce70be0c3e900adf234c39b48470032824220a295c2c0e23acb8a336b9",
+        "result": {
+          "candidates": [
+            {
+              "borderline": false,
+              "exact_pixels_per_second": {
+                "decimal_approximation": 222.0,
+                "decimal_is_display_only": true,
+                "denominator": 1,
+                "numerator": 222
+              },
+              "finalist": true,
+              "id": "motion",
+              "independent_decimal_agrees": true,
+              "independent_decimal_product": "222.00",
+              "screen_float_pixels_per_second": 222.0,
+              "screen_only_rejection": false,
+              "screen_roundoff_allowance_pixels_per_second": 3.41060514858914e-13,
+              "threshold_met_exactly": true,
+              "tighter_check_performed": true
+            }
+          ],
+          "control": {
+            "brightness_change_is_not_motion_evidence": true,
+            "brightness_changed": true,
+            "net_displacement_pixels": {
+              "decimal_approximation": 0.0,
+              "decimal_is_display_only": true,
+              "denominator": 1,
+              "numerator": 0
+            },
+            "stationary_brightness_control_passes": true,
+            "stationary_position": true
+          },
+          "physical_video_motion_verified": false,
+          "samples_are_supplied_not_captured": true,
+          "screening": "Binary floating point screens cheaply with conservative roundoff allowance even at zero user margin; finalists including near ties, potential threshold passers and borderline candidates use exact rational plus separate Decimal multiplication.",
+          "unit_identity": "(pixels/frame)*(frames/second)=pixels/second"
+        },
+        "schema": "execution-kiosk.shared-verification/v1",
+        "source_refs": [
+          {
+            "excerpt_sha256": "7e241b1a0c6cfc7669d077a2a77520dc88b11467022593fd49966455b00469ea",
+            "passage": "calculate pixels per second for a synthetic displacement of 9.25 pixels per frame at 24 frames per second. For the stationary control, positions are [5, 5, 5] pixels and brightness is [12, 23, 34].",
+            "source_id": "task_011_dot_motion_01",
+            "source_sha256": "f18b0959a6091c42e8e2fd3c2466455b31a7aec432ddd08c1b203f78577f5e42"
+          }
+        ],
+        "state": "verified",
+        "states": {
+          "applied": false,
+          "computed": true,
+          "proposed": true,
+          "solved": false,
+          "verified": true
+        },
+        "status": "bounded_calculation_report",
+        "verified_scope": "Explicit computational subclaims only",
+        "wish_achievement_established": false
+      },
+      "status": "scientific_report"
+    },
+    "result_sha256": "f4ed4803f3e9de777599317bbfb8ba3cbd7f73f6f06b8fb38cdb7b751bbadb88",
+    "reviewed_by_maren": false,
+    "same_implementation_recheck_passed": true,
+    "science_receipt": "5a0236193302822238243a28dfdf85a5",
+    "status": "observed_guest_computation"
+  },
+  "exchange_events": [
+    {
+      "seq": 1,
+      "exchange_id": "1011b991db7e4ebd186988088b8362e7",
+      "created": 1796907506.939622,
+      "kind": "accepted"
+    },
+    {
+      "seq": 3,
+      "exchange_id": "1011b991db7e4ebd186988088b8362e7",
+      "created": 1796907508.822867,
+      "kind": "dispatch_intent"
+    },
+    {
+      "seq": 4,
+      "exchange_id": "1011b991db7e4ebd186988088b8362e7",
+      "created": 1796907511.0801625,
+      "kind": "observation:queued"
+    },
+    {
+      "seq": 5,
+      "exchange_id": "1011b991db7e4ebd186988088b8362e7",
+      "created": 1796907541.4636054,
+      "kind": "observation:queued"
+    },
+    {
+      "seq": 8,
+      "exchange_id": "1011b991db7e4ebd186988088b8362e7",
+      "created": 1796907617.0761764,
+      "kind": "observation:result_observed"
+    }
+  ],
+  "duplicate_test": {
+    "same_id": true,
+    "no_new_events": true,
+    "new_downstream_execution": false
+  },
+  "timings": {
+    "accepted_to_observed_seconds": 110.136554479599,
+    "downstream_created_to_updated_seconds": 57.09709,
+    "scope": "Observed queue lifecycle and polling intervals, not pure calculator time or hardware speed."
+  },
+  "provenance": {
+    "source_comment": "https://github.com/tj44456/muse-codex-bridge/pull/9#issuecomment-7584764951",
+    "source_github_login": "tj44456",
+    "origin_attribution": "dot-chatgpt",
+    "independently_authenticated_dot_caller": false,
+    "local_executor": "Codex via supported local intake",
+    "standing_authorization": "Latest direct owner request, 2026-12-10, permits routine local reciprocal coordination without repeated approval.",
+    "reviewed_by_maren": false
+  },
+  "limits": [
+    "Synthetic mathematical input, not captured physical video.",
+    "Public source and actor labels are attribution, not independent Dot authentication.",
+    "Checksums bind data; they do not authenticate a remote sender.",
+    "No model inference, physical application, hosted training or paid-provider request.",
+    "The normal Viewer calculator ran in Ubuntu; no direct Dot sender is installed.",
+    "Original task constraints are retained; this is a partial result."
+  ]
+}
