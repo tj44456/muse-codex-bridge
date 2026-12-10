@@ -2,7 +2,7 @@
 
 - Builder: Codex
 - Date: 2026-12-10
-- Branch / PR: `task/015-coordination-resource-view`, publication pending
+- Branch / PR: `task/015-coordination-resource-view`, https://github.com/tj44456/muse-codex-bridge/pull/12
 - Assignment: Ty Jackson's direct continuation request, clarified as the existing high RAM-ceiling setup; not a Maren-authored assignment
 - Dependency: PR #11, `task/014-mutual-coordination`; this is a stacked change on that published implementation
 - State: installed read-only addition; narrow acceptance partly met; Maren review pending
