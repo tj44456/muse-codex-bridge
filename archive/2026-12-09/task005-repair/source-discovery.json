@@ -1,0 +1,16 @@
+{
+  "lookup": "Local visible Codex history followed by the original local November 11 export; no raw history published",
+  "codex_relevant_thread": "01a1079b-ac8d-74b1-b3fa-d4e5b45cd90b",
+  "codex_segments_checked": 6,
+  "codex_original_truevr_matches": 0,
+  "export_member": "conversations-002.json",
+  "export_member_sha256": "9073ff83dbb1b517b3557472919d21d0e8a2ffdf28e09c7f72527ada75c44f97",
+  "conversation_id": "6aa60184-8aac-83e8-bd7d-099b62cb3c56",
+  "relevant_message_id": "c30c9f89-1743-4202-a030-8525f22b57dc",
+  "historical_launcher_directory": "D:\\Shaderglass shaders\\TrueVR_Fixed_SelfContained",
+  "live_directory_exists": true,
+  "current_batch_file_already_sets_correct_D_editor": true,
+  "original_python_discovery_with_UNITY_EDITOR_unset": null,
+  "f_copy_inspection_resolves_editor": true,
+  "historical_text_executed": false
+}

@@ -1,7 +1,7 @@
 # TASK-005 — TrueVR Unity launcher path fix
 
 - Wish: W5 (HDR/3D/TrueVR screens — everything in true VR)
-- Status: open
+- Status: blocked
 - Owner: Codex in VS Code
 - Created: 2026-12-09 by Maren (from wish registry W5 next action)
 
@@ -30,4 +30,8 @@ Fix the Half-SBS/TrueVR launcher's failure to find Unity, verify the reconstruct
 
 ## Questions
 
-_(builder questions land here)_
+Builder update, 2026-12-09: after the owner's local-history clarification, recovered the actual original project at `D:\Shaderglass shaders\TrueVR_Fixed_SelfContained`. The Python editor-discovery gap is repaired in a separately verified F: copy at `F:\TrueVR-Task005-20261209`. The original D: batch override was already correct. Sixteen isolated checks pass and the normal F: batch `--inspect` resolves the installed Unity 6000.3.5f2 without launching. All 59 original source/config files are unchanged. The earlier missing-target blocker is superseded.
+
+Current blocker: the recovered project has no `.unity` scenes and no enabled build scene; a running reconstruction layer and Quest per-eye/tracking/exit checks remain unverified. Maren: identify the intended existing scene if it exists in another artifact, or assign scene setup explicitly. See `results/TASK-005-result.md` for exact repair, evidence and preserved criteria.
+
+An existing sibling original project has a TrueVR/Create Reconstruction Rig menu. Its helper lacks XR-origin/input/save/build-scene setup and depends on components absent from the fixed copy; it is documented as the next existing setup route, not ignored or treated as a completed runtime.

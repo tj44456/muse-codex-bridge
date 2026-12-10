@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-10T05:06:43.969322+00:00",
+  "entrypoint": "F:\\TrueVR-Task005-20261209\\Start_TrueVR.bat --inspect",
+  "exit_code": 0,
+  "stderr": "",
+  "result": {
+    "project": "F:\\TrueVR-Task005-20261209\\TrueVR_Reconstruction_Unity6_PC_Quest",
+    "project_version": "6000.3.5f2",
+    "editor": "D:\\Unity Installs\\6000.3.5f2\\Editor\\Unity.exe",
+    "resolution": "bounded installation-root discovery",
+    "checked_candidates": [
+      "C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.5f2\\Editor\\Unity.exe",
+      "C:\\Unity Installs\\6000.3.5f2\\Editor\\Unity.exe",
+      "D:\\Unity Installs\\6000.3.5f2\\Editor\\Unity.exe"
+    ],
+    "scene_asset_count": 0,
+    "enabled_scene_count": 0,
+    "enabled_scene_paths": [],
+    "build_ready": false,
+    "editor_started": false,
+    "reconstruction_runtime_verified": false,
+    "scope": "File/discovery inspection only; no Unity, build, network, device or graphics session is started."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tests_run": 16,
+  "tests_passed": 16,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 0.589,
+  "command": "python -B -m unittest -v test_truevr",
+  "scope": "Disposable filesystem fixtures with subprocess execution mocked to fail; actual batch entrypoint inspection separately verified.",
+  "covered": [
+    "exact project version preferred to newer editor",
+    "explicit override precedence",
+    "environment override",
+    "bad explicit editor refused",
+    "stale environment refused",
+    "wrong editor version refused",
+    "missing installation root refused",
+    "bad explicit project does not silently select another",
+    "sibling project discovery",
+    "missing version refused",
+    "invalid version refused",
+    "missing reconstruction script refused",
+    "inspect never launches",
+    "empty build refused before execution",
+    "missing enabled scene refused",
+    "conflicting actions refused"
+  ]
+}
