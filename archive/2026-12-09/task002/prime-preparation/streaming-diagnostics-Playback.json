@@ -1,0 +1,15 @@
+﻿{
+    "PackageVersion":  "2.22.0.0",
+    "AppProcessId":  45932,
+    "NativeWindow":  90902102,
+    "Steps":  [
+                  {
+                      "Mode":  "Playback",
+                      "StartedUtc":  "2026-12-10T05:00:04.8763558Z",
+                      "Passed":  true,
+                      "Closed":  true,
+                      "Report":  "playback-check-134413524092303817.txt"
+                  }
+              ],
+    "Scope":  "Public-page native diagnostic UI only; no commercial playback or physical HDR claim."
+}

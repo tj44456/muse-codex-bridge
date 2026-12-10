@@ -1,0 +1,96 @@
+TY UWP BROWSER 2.22.0.0 - PLAYBACK OBSERVATION
+Site origin: https://www.netflix.com
+Running WebView2 engine: 158.0.4370.61
+Locally available engine: 158.0.4370.61
+No newer installed engine was detected. This is not an online update check.
+Widevine startup repair: not applied; this runtime is outside the verified version pairs.
+Last main-page HTTP status: 200 (0 means unavailable)
+Last navigation error code: 0
+Private profile: no
+Tracking prevention: Balanced
+User agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0
+
+Netflix: publishes Windows HDR through Edge or its Windows app (Premium plan, HEVC, HDR display). Ty is not a verified Netflix client; whether an embedded WebView2 receives HDR is Netflix's decision.
+
+Observation interval: 4.36 seconds
+Video elements observed: 1
+
+VIDEO 1.00
+Element-reported dimensions: 1920.00 x 1080.00
+Paused: no; seeking: no; ended: no
+MediaKeys attached: yes (does not establish an accepted license)
+No HTML media error code reported; the service can have its own separate error.
+Video time and frame counter advanced during this interval.
+Timeline delta: 4.03 seconds
+Interval dropped frames: 0.00 / 91.00 (0.00%)
+
+Inaccessible frames: 0.00; scan limit reached: no
+Browser reports high display dynamic range: yes (display capability, not video HDR)
+
+HDR stream format: unknown from HTML video elements alone. See the separate runtime media details for reported video-track color information, when available. Bitrate, HDCP, DRM security level, account plan and title entitlement are not established here.
+Element dimensions describe the observed element; it may be a preview or advertisement. Confirm the intended movie is playing. Page-provided metrics are diagnostic evidence, not independent certification.
+
+DISPLAY FOR THIS WINDOW
+Reported screen size: 1920 x 1080 pixels
+Logical DPI: 120; display scale: 125%
+Windows color mode: HDR
+HDR available: Yes
+HDR10 metadata currently supported: Yes
+Reported peak luminance: 400.00 nits
+Reported full-frame luminance: 400.00 nits
+Reported minimum luminance: 0.2928 nits
+Windows SDR white level: 401.68 nits
+These are Windows reports, not measurements of the panel. HDR mode alone does not prove that the current movie is HDR. This UWP report does not identify the physical GPU/cable path, output bit depth, refresh timing, or HDCP status.
+
+BROWSER MEDIA DETAILS (passive runtime diagnostics)
+
+Runtime player 1
+Audio decoder: MediaFoundationAudioDecoder
+Audio decrypting demuxer: no
+Platform audio decoder: yes
+Platform video decoder: yes
+Renderer: RendererImpl
+Resolution: 1920 x 1080
+Video decoder: D3D11VideoDecoder
+Video decrypting demuxer: no
+Reported video track 1: codec h264; profile h264 high
+  Color primaries: BT709; transfer: BT709
+  Reported transfer classification: SDR transfer
+  Video bit depth: unknown (not exposed by this runtime property).
+
+Runtime player 2
+Renderer: RendererImpl
+Reported video track 1: codec h264; profile h264 high
+  Color primaries: BT709; transfer: BT709
+  Reported transfer classification: SDR transfer
+  Video bit depth: unknown (not exposed by this runtime property).
+
+Runtime player 3
+CDM attached: yes
+Renderer: MediaFoundationRenderer
+Resolution: 1920 x 1080
+Reported video track 1: codec h264; profile h264 high
+  Color primaries: BT709; transfer: BT709
+  Reported transfer classification: SDR transfer
+  Video bit depth: unknown (not exposed by this runtime property).
+
+Runtime player 4
+Audio decoder: MediaFoundationAudioDecoder
+Audio decrypting demuxer: no
+Platform audio decoder: yes
+Platform video decoder: yes
+Renderer: RendererImpl
+Resolution: 1280 x 720
+Video decoder: D3D11VideoDecoder
+Video decrypting demuxer: no
+Reported video track 1: codec h264; profile h264 high
+  Color primaries: BT709; transfer: BT709
+  Reported transfer classification: SDR transfer
+  Video bit depth: unknown (not exposed by this runtime property).
+
+These details can be absent or incomplete, especially for another frame. A requested key system or attached CDM does not establish a successful service license, HDCP, HDR delivery or the intended paid movie.
+Track configuration can be initial or cached metadata and may not refresh after an adaptive stream switch. Multiple tracks or runtime players cannot be matched here to the visible movie. PQ/HLG describes the reported transfer function, not current decoded frames, physical HDR output or successful playback.
+Private URLs, titles, cookies, license challenges, keys and free-form runtime messages are not included.
+
+PRIVACY AND SCOPE
+This check does not collect cookies, credentials, page text, media URLs, DRM challenges or content keys. It observes selected decoder properties and numeric media errors. It does not change playback or acquire a license. A CDM attached flag does not prove that a license was granted. Earlier errors, cross-origin frames and closed shadow roots can be unavailable.

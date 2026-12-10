@@ -1,0 +1,212 @@
+﻿[
+    {
+        "Path":  "AppxManifest.xml",
+        "SHA256":  "4015D181DBF42B8870FAAB74C8E3B3BD59036838F4FB8377520F0A303DBBA893",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Assets/Logo.png",
+        "SHA256":  "41161815D4F70817B27202DC0AB2885E6FCC9FA5ADB2355D17DC0131076F1548",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Assets/SmallLogo.png",
+        "SHA256":  "D03E17C9A637B68A35323C29456D1B5EC75B876F28D7DA235D126DCD17F5598D",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Assets/Splash.png",
+        "SHA256":  "E677A7DC8FBABA2CE8123F7010EECF64C5CD87190052B44CA9485B8F4BADBAF3",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Assets/StoreLogo.png",
+        "SHA256":  "717E5CCB2C73CB174006E74B39A150CFD2A31CE02439689FB64620CDDC8CA50A",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Assets/WideLogo.png",
+        "SHA256":  "FB4264FC6CE0FFF148C32B8F85E3DDC95EF977EA2452EDA6283D15A05D1F3CBF",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "ConverterTest.html",
+        "SHA256":  "3F4FB414D87BF08812EF6DC04CC98C65BAD5497D95231B07B6074E436D1C077A",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "DrmProbe.js",
+        "SHA256":  "AD9B95A9A1DFBD5237003B43022781E794C12F418F686D6D025BC38308E2D079",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "DRM-TEST-SOURCES.txt",
+        "SHA256":  "3E80DEDBC9FCC7788031408DBFB3AACA21B067B663291A808DB8940B58AA0DD5",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "GpuPageProbe.js",
+        "SHA256":  "1DE866081F05FA9E58E90B53D7C053F1DE7D519139382717E7EE40D89FF8D5BA",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "GpuProbe.js",
+        "SHA256":  "FFD36AE52CC7AE83B3C12CB484E06A792A8B21D458B708F91241FDACD39A8C57",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Microsoft.UI.Xaml.winmd",
+        "SHA256":  "F0537D83601C6CAD79ACB8B5D012AF5EF68E35591587C42EF8A09C7517D4BAE9",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Microsoft.Web.WebView2.Core.dll",
+        "SHA256":  "1F5C00CD7176068D37C00A0FEC5A6699DA81E2A4AC72BF251A970568F2E48CCC",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Microsoft.Web.WebView2.Core.winmd",
+        "SHA256":  "845CA7703B4B07B9DCCD3C846BB9BE1769BC5150E03094131473CB9F4D39C72D",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "PasswordFixture.html",
+        "SHA256":  "4FD6A14F786B766E55A03A33AAE771B58E4B82435D782D957D22285BBB354B0C",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "PasswordPage.js",
+        "SHA256":  "57D1CC4520B3AE702C49534D92B1A8FBF73C18F6393BDB9A5314342BC9F503AB",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "PlaybackProbe.js",
+        "SHA256":  "C10C5DAF20A44E9ECC9753EA500ECF577D6A54D8C146657687D4D68561A80247",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "RtxVideoSample.html",
+        "SHA256":  "301D19FEA013220E5EE11559796E3F7588CC1D4303DCD077EBDBDF0671213B07",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "RtxVideoSample.js",
+        "SHA256":  "EE413DACB2D7D926E988D59CC8D6265244C309E7A000C8FBBAD53E74C9913E8A",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "SharedMedia.css",
+        "SHA256":  "4543BA02B1DC593FEBCD14A8D77D44C3BC0DA9D999198D79CA7AA605A22F48A4",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "SharedMedia.html",
+        "SHA256":  "2245A72793D3668A22FC7DF6BE541A466C296F053DEAD67232363C66F834BE23",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "SharedMedia.js",
+        "SHA256":  "6162BA9D5337D7D2F1A581980B9249086D96966999A568B1418CF8EE5DE9EE97",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "SiteRepairTest.html",
+        "SHA256":  "6F84BE8B1B0E19CFED0FF17F31543EF5F398863BBCE5A0C33FC53E9E8DB81E06",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "SiteRepairWorker.js",
+        "SHA256":  "38C97507E4F389B3BF785493DE6F7F8120CEAD22881C8ECB50676452F3AF8DCA",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Start.html",
+        "SHA256":  "D02FE4C1A9FA76F82E1C50DE3BEBA83A6672633E01841C1420ABA2D35CD1F419",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Streaming.html",
+        "SHA256":  "693E422A281828932DDBB04F3DEE3844C087C46528E73A9EDD7E15A1EE519818",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "TabActivityProbe.js",
+        "SHA256":  "611A238620B4329ADF527D9F2A86DFD38C62362CA0D988562AF0F2B8D09DE437",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Test-HDR10.mp4",
+        "SHA256":  "51772802C2FDB0A4E0C87CF2FC1D6E194A228556EA44101E35E5FC8B0E669774",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Test-HDR10-PlayReady.mp4",
+        "SHA256":  "C401DEF6BA7D2B0591813D4E0E0516573FEB570602DAEBA17D2D553AE14B5B20",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "Test-SDR.mp4",
+        "SHA256":  "4FFE79DFD0B1AFFF2D8433898E7685E8F878C825BEDBEAA74EA58C5CC7150BD7",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "ThirdPartyNotices/WebView2-LICENSE.txt",
+        "SHA256":  "0AF8F1B807512AAE39C2AC1AA4D0CAE65CABECB6FD554B8439A5162A0D6ECA55",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "ThirdPartyNotices/WebView2-NOTICE.txt",
+        "SHA256":  "106423785C5B7EBA0A8E61D1837F2132E9C828E20AD530F565D981C1DF60DD90",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "ThirdPartyNotices/WinUI-LICENSE.txt",
+        "SHA256":  "394500B97C5F2F7CBB18FD9AA3A9BCC4E11F48B6423AA1E48F3E9C1BBE4A9FEA",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "TyConverter.exe",
+        "SHA256":  "70B020C660A3A04F4B83191A62C82B1C3109CECDE071B3823814C162C7123D5D",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "TyLauncher.exe",
+        "SHA256":  "5944A7461D17A333DD5E0392A241D36616B1C7616917A91A89C945E3ED80A2BC",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "TySharedMedia.js",
+        "SHA256":  "C8FE39FAA2526A7FC0597C2D7FB5B6CA25A9956C2D97DCE1DBAFB791CA44985D",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "TyUwpBrowser.exe",
+        "SHA256":  "72F0ACC56E3F8EA847AE562D50A8AC2D092FC17DBD1FFBCC58E3304AF455B056",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "VrMovies.html",
+        "SHA256":  "BD84018C00CEC6F739F9FFBE68F5290F14F77F912759EE37B4EA37903E6BBE28",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "VrMovies.js",
+        "SHA256":  "6CA66D8E185AB9F7BB3E736CB5250964BF62C3D248B1CEA18013CCF2CCF3F803",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "WebPlaybackTest.html",
+        "SHA256":  "6FAADA9B30707D482AB688165AC52DBE3EEC7214EC2E36BF0A4B6B23DE461374",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "WebTest-HDR10-PlayReady.mp4",
+        "SHA256":  "A33276CF861ABAA999A68B05EBDF0FAC77816071D0B2B26E636368FE5BBCEC3D",
+        "MatchesReceipt":  true
+    },
+    {
+        "Path":  "build-receipt.json",
+        "SHA256":  "1DDA6634D9C87B6D0E73D40CE830A321E3C082F6C152DED8996BAB96E7F081AF",
+        "MatchesReceipt":  true
+    }
+]

@@ -1,0 +1,10 @@
+{
+  "date_utc": "2026-12-10T04:51:00Z",
+  "time_precision": "approximate minute; use display observations for exact sample times",
+  "attempt": "Second native playback check with repeated output probes",
+  "playback_check_started": false,
+  "failure": "No native-validated Ty window found.",
+  "output_samples": 10,
+  "concurrent_playback_not_proven": true,
+  "scope": "Output sampling succeeded, but cannot substitute for a simultaneous observable playback sample. Do not label this a movie playback failure."
+}

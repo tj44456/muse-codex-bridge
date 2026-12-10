@@ -1,0 +1,18 @@
+﻿[
+    {
+        "StartedUtc":  "2026-12-10T04:59:26.9592628Z",
+        "FinishedUtc":  "2026-12-10T04:59:28.1636222Z",
+        "ExitCode":  0,
+        "Stdout":  "output-00.txt",
+        "Stderr":  "",
+        "SHA256":  "5BE8D5F86EEB64BF4555AFE6AE9EF9441CD6064870BFD0E5660228895197A3CE"
+    },
+    {
+        "StartedUtc":  "2026-12-10T04:59:29.8704170Z",
+        "FinishedUtc":  "2026-12-10T04:59:30.2816882Z",
+        "ExitCode":  0,
+        "Stdout":  "output-01.txt",
+        "Stderr":  "",
+        "SHA256":  "5BE8D5F86EEB64BF4555AFE6AE9EF9441CD6064870BFD0E5660228895197A3CE"
+    }
+]

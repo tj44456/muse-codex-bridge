@@ -1,0 +1,11 @@
+﻿Read-only display probe; no HDCP/session or delivered-video claim
+Adapter: NVIDIA GeForce RTX 3080
+ Output: \\.\DISPLAY5; attached=1; resolution=1920x1080; refresh=60; bitsPerColor=10; colorSpace=12; HDR_PQ2020=1; maxNits=400; fullFrameNits=400
+Adapter: Intel(R) Iris(R) Xe Graphics
+Adapter: NVIDIA GeForce RTX 3080
+Adapter: NVIDIA GeForce RTX 3080
+Adapter: NVIDIA GeForce RTX 3080
+Adapter: Microsoft Basic Render Driver
+Active display paths: 1
+ Target: VG271U; outputTechnology=5; advancedColorQuery=0; advancedSupported=1; advancedEnabled=1; wideColorEnforced=0; bitsPerChannel=10
+

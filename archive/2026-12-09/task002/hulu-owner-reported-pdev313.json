@@ -1,0 +1,21 @@
+{
+  "recordedUtc": "2026-12-10 05:28:11 UTC",
+  "service": "Hulu",
+  "errorCode": "P-DEV313",
+  "evidenceClass": "owner-reported; not machine-captured",
+  "sequence": "Owner first reported advertisements, then this playback error. No successful intended-movie sample was confirmed.",
+  "uniqueSupportId": "Retained only in local private evidence with O/0 transcription uncertainty; omitted here.",
+  "guardedFollowup": {
+    "result": "Selected tab did not match Hulu; diagnostic refused before invocation.",
+    "diagnosticInvoked": false,
+    "outputDirectoryCreated": false
+  },
+  "cause": "Unproven. Ad playback and the error code do not establish a specific DRM, codec or network cause.",
+  "nextComparison": "Owner asked to try the same included title in regular Edge; result pending.",
+  "officialGuidance": {
+    "url": "https://help.hulu.com/article/hulu-buffering-issues",
+    "supports": "Trying another supported browser for playback problems.",
+    "limitation": "No verified official P-DEV313-specific definition located. Official page body was not directly readable in this tool; the indexed official result supplied the browser-comparison guidance."
+  },
+  "changes": "Evidence and report update only; no app rebuild, settings/cache/account changes, restart, purchase or playback retry."
+}
