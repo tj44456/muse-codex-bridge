@@ -1,0 +1,30 @@
+{
+  "installed_cli_passed": true,
+  "resource_preview_status": "available",
+  "supported_selections": 38,
+  "policy_revision": 10,
+  "configured_ram_mib": 637050000000,
+  "expected_changed_files": [
+    "exchange_cli.py",
+    "exchange_app.py"
+  ],
+  "other_baseline_files_unchanged": true,
+  "board_policy_and_receipts_unchanged": true,
+  "guest_observation": {
+    "status": "observed",
+    "distribution": "ExecutionKiosk-Ubuntu",
+    "running_observed": true,
+    "snapshot": {
+      "total_mib": 31917,
+      "available_mib": 30638,
+      "logical_cpus": 8,
+      "sampled_at": 1796909135.3236873,
+      "source": "linux_proc_meminfo"
+    },
+    "explicit_start_requested": false,
+    "caveat": "Running-state observation and telemetry are not transactional. Concurrent shutdown may allow WSL to start the guest during the probe; no explicit start or restart is requested.",
+    "reason": "Read-only guest memory and logical CPU sample"
+  },
+  "training_started": false,
+  "inference_started": false
+}

@@ -1,0 +1,156 @@
+{
+  "schema": "vm-execution-map-audit/v1",
+  "sampled_utc": "2026-12-10T13:20:03.0336681Z",
+  "read_only_checks": true,
+  "inference_sent": false,
+  "model_weights_changed": false,
+  "vm_configuration_changed": false,
+  "saved_resource_policy": {
+    "context_tokens": 8192,
+    "cpu_threads": 4,
+    "max_new_tokens": 1024,
+    "memory_limit_mib": 637050000000,
+    "mode": "portable",
+    "reserve_mib": 8192,
+    "revision": 10,
+    "training_rows": 2,
+    "training_sequence_tokens": 512,
+    "training_steps": 2,
+    "version": 1,
+    "automatic_workload_limits": true
+  },
+  "policy_meaning": "Configured ceiling does not allocate or add RAM. plan() takes minimum of ceiling, measured available minus reserve and measured total minus reserve, rounds down to 256 MiB, then applies actual model/runtime capability.",
+  "viewer": {
+    "agents": [
+      "openclaw",
+      "omega"
+    ],
+    "engines": [
+      "math_first",
+      "local_ai",
+      "symbolic_math",
+      "brain_learning",
+      "gemma_local",
+      "gemma_abliterated"
+    ],
+    "learning_profiles": [
+      "default",
+      "male",
+      "female"
+    ],
+    "combinations": 36,
+    "ordinary_local_ai": "OpenClaw gateway and Omega generation are routed through Ubuntu; local Qwen inference stays in Windows LM Studio via fixed loopback relay. Windows broker, UI, durable journals and owner controls remain Windows.",
+    "math_first": "Finite supported arithmetic uses symbolic Ubuntu route; unsupported free-form request uses configured local Qwen route under existing controls.",
+    "symbolic_math": "Closed finite parser and broker on Windows; actual supported calculation dispatched to Ubuntu; no language-model fallback.",
+    "brain_learning": "Experimental neuronal skill selector runs compact_brain_model.py in Ubuntu; accepted finite calculations have receipts; not a biological brain.",
+    "gemma": "Both fixed 270M variants run CPU llama.cpp through Ubuntu gemma_runtime.py. Q8_0 artifacts and separate adapter stores are on F:; variants are fixed owner-defined identities.",
+    "typed_science": "Typed calculator requests use Ubuntu scientific_workflow under each selection; that proves the tool route, not all model inference combinations.",
+    "profile_meaning": "Default/male/female select separate learning-memory banks, not proof of biological sex differences or separate full model weights."
+  },
+  "webui": {
+    "model_choices": [
+      "qwen3-4b-instruct-2507",
+      "ai-training-helper-local"
+    ],
+    "host": "Windows OpenWebUI",
+    "provider": "fixed local 127.0.0.1:18793 adapter",
+    "model_inference": "existing Windows LM Studio Qwen",
+    "shared_calculation": "fixed local helper invokes Ubuntu typed calculator and retains exact tool-call evidence"
+  },
+  "training": {
+    "controls": "Shared Training, Master, resource admission, job/uncertainty gates and owner schedule retained.",
+    "support_brain_neural": "Finite compact support and brain/neural learners invoke fixed Ubuntu helpers; Windows scheduling and durable attempts remain Windows.",
+    "qwen": "Finite scheduled Qwen LoRA in Ubuntu; controlled Windows LM Studio unload/restore/export/held-out acceptance; source model remains D: and no path changed by this audit.",
+    "gemma": "Finite CPU LoRA in Ubuntu, distinct variant adapters shared by OpenClaw/Omega, checked rows and bounded held-out acceptance; no hosted model weights can be modified by this route.",
+    "independent_tasks": "A coordination calculator receipt is not evidence that training ran or that every model improved."
+  },
+  "external": {
+    "dot_chatgpt": "Prepared handoff only; no authenticated direct board route",
+    "muse_maren": "Prepared handoff only through this board; no authenticated direct board route",
+    "merlin": "Separate F: QEMU browser desktop exists; hosted inference stays with provider; new board prepares packets only",
+    "owner_ai_components": "Owner label is not authentication or evidence of any otherwise unidentified software or entity"
+  },
+  "limitations": [
+    "Read-only runtime observation and source audit; no new normal model request or training performed.",
+    "Shared resource policy is admission logic, not a universal process RAM cap; guest and host have separate finite headroom.",
+    "WSL mounts host drives and must not be treated as isolation for hostile code.",
+    "Separate VM desktop avoids sharing input focus, but CPU, RAM, GPU, disk and network resources can still contend.",
+    "Huge configured ceiling does not increase provider context, model architecture, physical RAM, GPU memory or Merlin guest allocation.",
+    "New mutual board currently has local CLI/UI/API entry, not a registered model-callable coordination tool in all normal clients."
+  ],
+  "host": {
+    "model": "NUC11PAHi5",
+    "physical_bytes": 68341293056,
+    "visible_memory_kib": 66739544,
+    "available_memory_kib": 36613860,
+    "logical_cpus": 8
+  },
+  "ubuntu": {
+    "distribution": "ExecutionKiosk-Ubuntu",
+    "already_running": true,
+    "guest_measurement": {
+      "meminfo_kib": {
+        "MemTotal": 32683628,
+        "MemAvailable": 31381552,
+        "SwapTotal": 8388608,
+        "SwapFree": 8388608
+      },
+      "logical_cpus": 8
+    },
+    "wslconfig_present": false,
+    "untrusted_code_sandbox": false
+  },
+  "merlin": [
+    {
+      "memory_mib": "3072",
+      "vcpus": "2",
+      "disk_on_f": true
+    }
+  ],
+  "source_checksums": [
+    {
+      "file": "resource_policy.py",
+      "sha256": "153816fc3f8d7262613fc840978fbb2ab42e68f602fa29e435473a4c37d6a117"
+    },
+    {
+      "file": "model_capabilities.py",
+      "sha256": "8944e02c1140c7578371f4991323d305a52f06755fbe2072147c45e1ddd58010"
+    },
+    {
+      "file": "transport.py",
+      "sha256": "03cf240a32476a3fd1ab2df5f11e8f5ac8f6b691d3f182debfd1543181ce2475"
+    },
+    {
+      "file": "adapters.py",
+      "sha256": "10e32f6264a40f8e963eb97a5b162f8e4f9a0f586cba0b1b2c637068e3872b1d"
+    },
+    {
+      "file": "gemma_companion.py",
+      "sha256": "2e72a2d193b877c9a1dc2c94eaedcbdf17a54ac719e22f71ed1d1e3d90b4f8f4"
+    },
+    {
+      "file": "gemma_training.py",
+      "sha256": "213c13f39d7f496f78019482a19a470dacb3cab8188d2086a67f0570b6eea888"
+    },
+    {
+      "file": "chat_training.py",
+      "sha256": "bfb10e0085c36dc72b78f6838944bca28885bfbc227061d98d8d9dae872c673c"
+    },
+    {
+      "file": "brain_training.py",
+      "sha256": "efd759a9dcb38125427d285121d32f24538904226b784af658f42b6dfa2e3044"
+    },
+    {
+      "file": "training.py",
+      "sha256": "e8498765353a7ce6ee19030499b8d2786e52a7d9404fc66d2060df38c5da4be2"
+    },
+    {
+      "file": "gemma_profiles.py",
+      "sha256": "3929c127fb157f48d9218dd4a5b8ad948f0511aa40d34625368c0e83ca8064b1"
+    },
+    {
+      "file": "UBUNTU-GUIDE.txt",
+      "sha256": "36884b9b3ec29c1eac2e28f66cbf9f929b76b45460fdca313ec03d39c8c389c4"
+    }
+  ]
+}

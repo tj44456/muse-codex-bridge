@@ -20,6 +20,9 @@ def read_json(path):
 
 
 def run(args):
+    if args.command == 'resources':
+        from vm_view import read_vm_resources
+        return read_vm_resources()
     from exchange_core import default_policy
     board, routes = components(args.home)
     if args.command == 'initialize':
@@ -55,7 +58,7 @@ def parser():
     value = argparse.ArgumentParser(description=__doc__)
     value.add_argument('--home', type=Path, default=HOME)
     sub = value.add_subparsers(dest='command', required=True)
-    for name in ('initialize', 'catalog', 'status', 'pause', 'resume', 'revoke', 'tick'):
+    for name in ('initialize', 'catalog', 'status', 'pause', 'resume', 'revoke', 'tick', 'resources'):
         sub.add_parser(name)
     listing = sub.add_parser('list')
     listing.add_argument('--participant')

@@ -31,7 +31,8 @@ class Window:
             'Source documents stay unchanged.', wraplength=920).pack(fill='x', pady=7)
         buttons = ttk.Frame(pane); buttons.pack(fill='x')
         for label, action in [('Refresh', self.refresh), ('Pause new work', lambda: self.action('pause')),
-                ('Resume', lambda: self.action('resume')), ('Inspect and process', self.tick)]:
+                ('Resume', lambda: self.action('resume')), ('Inspect and process', self.tick),
+                ('VM and model resources', self.resources)]:
             ttk.Button(buttons, text=label, command=action).pack(side='left', padx=3)
         form = ttk.LabelFrame(pane, text='Submit a prepared task', padding=6); form.pack(fill='x', pady=8)
         for row, (label, variable) in enumerate([('Sender label', self.sender), ('Task ID', self.task),
@@ -72,6 +73,10 @@ class Window:
                 {k:row[k] for k in ('id','task_id','sender','recipient','parent_id','state')}
                 for row in rows],'routes':self.routes.catalog()}
         self.background(read)
+
+    def resources(self):
+        from vm_view import read_vm_resources
+        self.background(lambda:read_vm_resources(compact=True))
 
     def action(self,name):
         # Pause is admitted even while a slow receipt inspection is running.

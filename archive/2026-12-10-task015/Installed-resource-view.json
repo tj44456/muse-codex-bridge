@@ -1,0 +1,22 @@
+{
+  "time_utc": "2026-12-10T13:25:11.419613+00:00",
+  "status": "installed",
+  "scope": "Read-only resource UI/CLI extension only; no gateway restart or queue mutation.",
+  "files": [
+    {
+      "path": "F:\\logic-theorist\\execution-kiosk-agents\\mutual-coordination-20261210\\vm_view.py",
+      "before_sha256": null,
+      "after_sha256": "11f7c4b3e90cb0e7bee0b98e3eca467042eb5b9b6e40e0aea5096b9d3a39d271"
+    },
+    {
+      "path": "F:\\logic-theorist\\execution-kiosk-agents\\mutual-coordination-20261210\\exchange_cli.py",
+      "before_sha256": "d152fbffebba28bbab7d38d4e17f0b4722beb3aeaaf00086bf8e64febdd6d879",
+      "after_sha256": "78b1a895c738d055dc2cd736cb7e6c4affd1fa0c3f11e66d6d6640fa4a7c7474"
+    },
+    {
+      "path": "F:\\logic-theorist\\execution-kiosk-agents\\mutual-coordination-20261210\\exchange_app.py",
+      "before_sha256": "c816365399194ab0f6ff66210144a324ea4ae2f0cc82014481b4f0596e1516c7",
+      "after_sha256": "449652e62fab4cde92219d6bd7adb73c677fca1b4c73c2634da2b67cf3d4ae5f"
+    }
+  ]
+}

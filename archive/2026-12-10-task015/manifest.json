@@ -1,0 +1,114 @@
+{
+  "archive/2026-12-10-task015/.gitattributes": {
+    "sha256": "e9eaa28c7ac58bde05aeb52749cce41cfafad99f26b0f141349e2524501ef805",
+    "bytes": 59
+  },
+  "archive/2026-12-10-task015/Focused-tests.json": {
+    "sha256": "6b1102b703fba6eb2fa0edbe49fbf829669ac8f40f3da0c4b2011f637c39c84a",
+    "bytes": 114
+  },
+  "archive/2026-12-10-task015/Focused-tests.log": {
+    "sha256": "53da5e1a8e3681133d0e2abc396f3a06f3cd92d673e51a86eaa8952aed2b1ae6",
+    "bytes": 5215
+  },
+  "archive/2026-12-10-task015/Guest-telemetry-live.json": {
+    "sha256": "7113c22a61f6a280d13786c0609f9f52a3b6f9ad475d5a1701726d14e39a001a",
+    "bytes": 570
+  },
+  "archive/2026-12-10-task015/Installed-resource-view.json": {
+    "sha256": "bc68b6a96748bafd3f48b166ea65b7649a087144e78c34b5e77e0d97aedfb626",
+    "bytes": 1021
+  },
+  "archive/2026-12-10-task015/Postinstall-verification.json": {
+    "sha256": "8fb80f75a328eecff0fa479d9ea12509828ca6b7f566dfbe377fc753649af188",
+    "bytes": 1035
+  },
+  "archive/2026-12-10-task015/Selected-execution-map.json": {
+    "sha256": "62a61ea280e8753ca8c079782b97d78fb401236e5e2b60527d74fde58e1f9c02",
+    "bytes": 6871
+  },
+  "archive/2026-12-10-task015/Selected-installed-resource-view.json": {
+    "sha256": "f14cf277326f3b5fe47388030d33cac811b652f97757ebf7eab6c08bb655cae4",
+    "bytes": 45854
+  },
+  "archive/2026-12-10-task015/Verification-summary.json": {
+    "sha256": "0b24afa1d9dbec76c4401029587fc5d36361fffd0d7dabc95dfd7a07fc0d6013",
+    "bytes": 1444
+  },
+  "tools/mutual-coordination/exchange_app.py": {
+    "sha256": "449652e62fab4cde92219d6bd7adb73c677fca1b4c73c2634da2b67cf3d4ae5f",
+    "bytes": 5156
+  },
+  "tools/mutual-coordination/exchange_cli.py": {
+    "sha256": "78b1a895c738d055dc2cd736cb7e6c4affd1fa0c3f11e66d6d6640fa4a7c7474",
+    "bytes": 3704
+  },
+  "tools/mutual-coordination/vm_view.py": {
+    "sha256": "11f7c4b3e90cb0e7bee0b98e3eca467042eb5b9b6e40e0aea5096b9d3a39d271",
+    "bytes": 3728
+  },
+  "tools/vm-coordination/.gitattributes": {
+    "sha256": "e9eaa28c7ac58bde05aeb52749cce41cfafad99f26b0f141349e2524501ef805",
+    "bytes": 59
+  },
+  "tools/vm-coordination/desk-update/exchange_app.py": {
+    "sha256": "449652e62fab4cde92219d6bd7adb73c677fca1b4c73c2634da2b67cf3d4ae5f",
+    "bytes": 5156
+  },
+  "tools/vm-coordination/desk-update/exchange_cli.py": {
+    "sha256": "78b1a895c738d055dc2cd736cb7e6c4affd1fa0c3f11e66d6d6640fa4a7c7474",
+    "bytes": 3704
+  },
+  "tools/vm-coordination/Formal-checks.json": {
+    "sha256": "7dc36c46d2897d8fd9a98d0ed96367270338cde818a6059a4b4329b19fa9c246",
+    "bytes": 4302
+  },
+  "tools/vm-coordination/guest_observation.py": {
+    "sha256": "15bedadf76d1b6f339d08a52e5aeddac8587761c8ee00ba1325f4fe66c322908",
+    "bytes": 6437
+  },
+  "tools/vm-coordination/GUIDE.txt": {
+    "sha256": "34923dcc17d730363d674a13004195ac4649c4bd9677f6cee69be1b1d85fdefe",
+    "bytes": 6891
+  },
+  "tools/vm-coordination/install_desk_view.py": {
+    "sha256": "0b34c43117fc1090a888daf3d5daf452bec8a28825b2b418693b0fc28dac8770",
+    "bytes": 3867
+  },
+  "tools/vm-coordination/rollback_desk_view.py": {
+    "sha256": "176449004e3b69a7e560f56e53f960bc8e11f3ecad69cf76816d9aec7592a94f",
+    "bytes": 981
+  },
+  "tools/vm-coordination/test_desk_integration.py": {
+    "sha256": "fd95abecc5095731164b719e771f1c78d5a34c48c083979022f3d77a7ef83fd0",
+    "bytes": 1800
+  },
+  "tools/vm-coordination/test_guest_observation.py": {
+    "sha256": "5772c9d54f4fce53803e97d65beefb64f85748b25cffa74db414be7eb7eb64d4",
+    "bytes": 5864
+  },
+  "tools/vm-coordination/test_rollback_view.py": {
+    "sha256": "b42fb0d0d676821c25114763c3e038b18456039a851dc8716ab1c5601fc7ab7a",
+    "bytes": 2362
+  },
+  "tools/vm-coordination/test_vm_resources.py": {
+    "sha256": "84659313e07afc21a351afb6590b5f433ad8e27bf174211924a4e16b252eb457",
+    "bytes": 11368
+  },
+  "tools/vm-coordination/test_vm_view.py": {
+    "sha256": "4da821a3b20c65953bab737bf7803ad5bd35d57f78b8700aa4212cb3b5c66fb2",
+    "bytes": 1955
+  },
+  "tools/vm-coordination/vm_resources.py": {
+    "sha256": "ed7462aede95280d2db7b3eadd90289bdb6f8738e9bb0d5b709f0bdedc8b6931",
+    "bytes": 11227
+  },
+  "tools/vm-coordination/vm_view.py": {
+    "sha256": "11f7c4b3e90cb0e7bee0b98e3eca467042eb5b9b6e40e0aea5096b9d3a39d271",
+    "bytes": 3728
+  },
+  "tools/vm-coordination/VMResourceBounds.lean": {
+    "sha256": "01bd836d10fe6e3446999ac2a053050d094c9913b643df150cc83b867ad00a5c",
+    "bytes": 659
+  }
+}
