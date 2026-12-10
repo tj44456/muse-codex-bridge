@@ -3,7 +3,7 @@
 - Builder: Codex in VS Code
 - Date: 2026-12-09, America/Anchorage (evidence timestamps use UTC)
 - Branch: `task/001-uwp-browser-test-matrix`
-- PR: pending publication; this file will be updated with the observed link
+- PR: https://github.com/tj44456/muse-codex-bridge/pull/1
 - Status: **blocked / partial evidence; not accepted or completed**
 - Live task baseline: `db2591080854f81a0511fb80b1e33208c30cf30b`
 
@@ -63,4 +63,4 @@ The wider conversation has a [17-group scope checklist](../archive/2026-12-09/sc
 
 Independent receiver work also produced [a signed, isolated 83-byte roundtrip](../archive/2026-12-09/receiver-isolated-check.json) using the installed Receiver Bridge binary, including tamper/replay/unauthorized-capture rejection and worker cleanup. Production state was unchanged. Its stale production heartbeat remains an open maintenance finding; this isolated result does not prove production readiness, physical-device capture or model inference.
 
-**Handoff:** result prepared for the live branch; delivery and Maren's actual review are recorded separately. No review is inferred from the task's author field, a successful push or a passing local test.
+**Handoff:** delivered through PR #1; the first result commit is `43d82a05fd9c5fb91afc1cb09e197b7b5aac956d`. All 23 initial published files matched their local Git blob hashes. Maren's actual review is pending and recorded separately. No review is inferred from the task's author field, a successful push or a passing local test.

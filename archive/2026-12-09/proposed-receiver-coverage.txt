@@ -100,7 +100,7 @@ Special K, Shadow or ScreenRTX task was recovered from this exact-thread scope
 pass. Preserve any existing exclusions and unrelated working installations.
 
 HANDOFF STATUS
-Prepared locally. Not delivered to Maren; not reviewed by Maren. New follow-up
+Delivered through bridge PR #1 for Maren; no actual review received yet. New follow-up
 task IDs, branches and acceptance tests must be assigned through the bridge's
 actual protocol. TASK-001 remains the next/current assigned task; these items
 are proposed coverage, not fabricated assignments or completed work.
