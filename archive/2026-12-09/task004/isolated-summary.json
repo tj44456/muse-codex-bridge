@@ -1,0 +1,38 @@
+{
+  "schema": "task004-isolated-tests/v1",
+  "checked_at_utc": "2026-12-10T04:51:57Z",
+  "suites": [
+    {
+      "suite": "authorization",
+      "exit_code": 0,
+      "tests": 10,
+      "elapsed_seconds": 9.249,
+      "network_and_subprocess_disabled": true
+    },
+    {
+      "suite": "guardian",
+      "exit_code": 0,
+      "tests": 56,
+      "elapsed_seconds": 10.091,
+      "network_and_subprocess_disabled": true
+    },
+    {
+      "suite": "peers",
+      "exit_code": 0,
+      "tests": 34,
+      "elapsed_seconds": 0.74,
+      "network_and_subprocess_disabled": true
+    },
+    {
+      "suite": "maintenance",
+      "exit_code": 0,
+      "tests": 12,
+      "elapsed_seconds": 5.182,
+      "network_and_subprocess_disabled": true
+    }
+  ],
+  "all_passed": true,
+  "production_mutations": false,
+  "provider_calls": 0,
+  "scope": "Installed source bytes copied into disposable stores. Injected owner and task interfaces, not human authentication or live service repair. Peer bootstrap was not invoked because fixture role is not a live peer."
+}

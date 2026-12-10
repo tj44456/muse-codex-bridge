@@ -1,0 +1,16 @@
+TASK004_TEST_COUNT=10
+test_all_four_fixed_routes_and_thirteen_operations (test_authorization.Authorization.test_all_four_fixed_routes_and_thirteen_operations) ... ok
+test_crash_keeps_evidence_after_reopen_and_never_retries (test_authorization.Authorization.test_crash_keeps_evidence_after_reopen_and_never_retries) ... ok
+test_document_or_model_fake_approval_never_dispatches (test_authorization.Authorization.test_document_or_model_fake_approval_never_dispatches) ... ok
+test_duplicate_race_has_exactly_one_dispatch (test_authorization.Authorization.test_duplicate_race_has_exactly_one_dispatch) ... ok
+test_exact_authorized_operation_one_effect_and_receipt (test_authorization.Authorization.test_exact_authorized_operation_one_effect_and_receipt) ... ok
+test_operation_not_in_owner_goal_refused (test_authorization.Authorization.test_operation_not_in_owner_goal_refused) ... ok
+test_owner_pause_resource_gate_and_revision_preserved (test_authorization.Authorization.test_owner_pause_resource_gate_and_revision_preserved) ... ok
+test_paid_unknown_route_and_wrong_surface_refused (test_authorization.Authorization.test_paid_unknown_route_and_wrong_surface_refused) ... ok
+test_pause_during_calculation_withholds_result_and_retains_receipt (test_authorization.Authorization.test_pause_during_calculation_withholds_result_and_retains_receipt) ... ok
+test_source_tamper_is_rejected_then_exact_restore_works (test_authorization.Authorization.test_source_tamper_is_rejected_then_exact_restore_works) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 12.528s
+
+OK

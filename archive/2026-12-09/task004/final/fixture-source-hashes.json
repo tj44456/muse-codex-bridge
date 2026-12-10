@@ -1,0 +1,162 @@
+[
+  {
+    "group": "controller",
+    "file": "checkpoint_math.py",
+    "sha256": "bba942dab3fad49e73aefdc10a2090645d298cce73c350e30b473bde8958bf7b"
+  },
+  {
+    "group": "controller",
+    "file": "control_layer.py",
+    "sha256": "7c662b33d918ec1c6505b201ea1be9af3367a5ef686a8c0259ed712b4d15f685"
+  },
+  {
+    "group": "controller",
+    "file": "learning_acceptance.py",
+    "sha256": "4c5e352f038ce8063c63ca538a774eabdb2c5328aa3d8fb10d50cb22fd83cbbc"
+  },
+  {
+    "group": "controller",
+    "file": "learning_calculations.py",
+    "sha256": "cf5fd7b53f70847d7111a140eb7b5303e3d4504898470f09ac51373726920723"
+  },
+  {
+    "group": "controller",
+    "file": "owner_gate.py",
+    "sha256": "f0ae6e3d06a158a26e6058cad62b6c41249f5b5568110c8f43dc9e2aa245b235"
+  },
+  {
+    "group": "controller",
+    "file": "pure_pins.py",
+    "sha256": "b2701b59d699f7849a54825adfaace36288fbd3b217c013ed5985790dd64737a"
+  },
+  {
+    "group": "controller",
+    "file": "quantum_calculations.py",
+    "sha256": "e1388e2a62cc4b2d2919d6a429822cf9f02397b6bb2ffd7e5e29805d87e36cac"
+  },
+  {
+    "group": "controller",
+    "file": "quantum_verified_api.py",
+    "sha256": "4a82140040ad7652aac8a21e7cceac58289e4cb73ccdc4ee8ed8d0bf6292a79b"
+  },
+  {
+    "group": "controller",
+    "file": "runtime.py",
+    "sha256": "f8aa13478c459b52a3414336b0dfdbf37a9ef2b80d5bfc72775b785fb31ff979"
+  },
+  {
+    "group": "controller",
+    "file": "science_worker.py",
+    "sha256": "ee74569a75d59d8564b36026931371d1cbc6f41cf6d3bacb94f28acd553294d0"
+  },
+  {
+    "group": "controller",
+    "file": "science_workflow.py",
+    "sha256": "705a24cafc019dd1c74cfdf968ad3b954828bc9cfc56deccb5a1daf47bd969e2"
+  },
+  {
+    "group": "controller",
+    "file": "scientific_pieces.py",
+    "sha256": "6988dd582fd88ed2fc45ac4c05401fe715de64e77ff72c06697f8d7d7547d509"
+  },
+  {
+    "group": "controller",
+    "file": "shared_verification.py",
+    "sha256": "a7e8cf16ef665c2ef6c1bb2efb01fbd2a4e8dd4ce87501d1dad71b837e7cc40d"
+  },
+  {
+    "group": "controller",
+    "file": "shared_verification_dispatch.py",
+    "sha256": "62dd548cf3f88bc32b9a718553d3f5a416551494bd7e49ed661a6d8d5db5d659"
+  },
+  {
+    "group": "controller",
+    "file": "standalone_worker.py",
+    "sha256": "33f83eb2a80485ba9d3d4b18a244f04367e68a3cc532518128604f91c38b3ca8"
+  },
+  {
+    "group": "controller",
+    "file": "supplement_calculations.py",
+    "sha256": "85a97992d9ff868aa3ac955768f9e29e7f44dab7b00a48a550d05fcdd206f058"
+  },
+  {
+    "group": "controller",
+    "file": "test_authorization.py",
+    "sha256": "848ce27049501d91943f2d55d5dd6a70809e187778d5240a7e7d79ad625f9cb9"
+  },
+  {
+    "group": "guardian-fixture",
+    "file": "guardian.py",
+    "sha256": "1198a09f45fa77c4fc0ae4bdd831f3109a3e1b0d56fa9443c31edb735f072c96"
+  },
+  {
+    "group": "guardian-fixture",
+    "file": "policy.py",
+    "sha256": "0a1e7012d65bdd427570744b676c8ac0016bced406287e09af0fe7c983786916"
+  },
+  {
+    "group": "guardian-fixture",
+    "file": "guardian_store.py",
+    "sha256": "67b80d9997590998b659c90b83ccbf684ec66c274be6d9bcca0da6afbb4fca15"
+  },
+  {
+    "group": "guardian-fixture",
+    "file": "local_adapter.py",
+    "sha256": "078c191e581bbc372a0b305277aea1d168f7c6aa31b020244115f2ea0a392f24"
+  },
+  {
+    "group": "guardian-fixture",
+    "file": "test_guardian.py",
+    "sha256": "4bbffda9f441c9653d0d923fcbe5ae34e85a4af2d47ede96b8df36b864282248"
+  },
+  {
+    "group": "guardian-fixture",
+    "file": "test_policy.py",
+    "sha256": "0aebd54c57264a9f89477b9bba700792abee1cf24c9962859de97e669877bdc0"
+  },
+  {
+    "group": "guardian-fixture",
+    "file": "test_local_adapter.py",
+    "sha256": "bc16a4cd407f3026fa3bfc463b27d5858aa805c620dfe223ba1dae4abac3e23d"
+  },
+  {
+    "group": "peer-fixture",
+    "file": "watch.py",
+    "sha256": "173daae3d89d5e63c35fbca9da7e3848ed79753212785058454c6a4ec3102aa3"
+  },
+  {
+    "group": "peer-fixture",
+    "file": "peer_policy.py",
+    "sha256": "c82a8195b68637a440ae190255ef4f6ba62ce84fd0d52bdec28a01dfda82e95f"
+  },
+  {
+    "group": "peer-fixture",
+    "file": "guardian_store.py",
+    "sha256": "67b80d9997590998b659c90b83ccbf684ec66c274be6d9bcca0da6afbb4fca15"
+  },
+  {
+    "group": "peer-fixture",
+    "file": "test_watch.py",
+    "sha256": "928bdf9f7266b7f78028299fec83d592aee0512871304afbdc4a39b203ffc4f2"
+  },
+  {
+    "group": "maintenance-fixture",
+    "file": "maintenance_install.py",
+    "sha256": "ef25e1854be9332b84dc2362355ed8702ac55c7b01cd26da405f5528caa876d1"
+  },
+  {
+    "group": "maintenance-fixture",
+    "file": "test_maintenance_install.py",
+    "sha256": "3760eb505a1eb39fffcf5244e1bf49a5b87550741f01865b702fa122cc0b31b1"
+  },
+  {
+    "group": "publication-fixture",
+    "file": "publish.py",
+    "sha256": "f3fcb3d6835587db559b5a66552d1ac647cd516d1ed5b81e8d0d4c06741017a3"
+  },
+  {
+    "group": "publication-fixture",
+    "file": "test_publication_rollback.py",
+    "sha256": "bee773c105fdb94a9bcaafa45ec03883d193c408ae2dd50821beda5afc46c02b"
+  }
+]

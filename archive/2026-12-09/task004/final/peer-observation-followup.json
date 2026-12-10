@@ -1,0 +1,28 @@
+{
+  "earlier_sequence": 1147,
+  "earlier_decisions": {
+    "guardian": {
+      "action": "none",
+      "reason": "target_report_recent"
+    },
+    "peer_a": {
+      "action": "blocked",
+      "reason": "observation_unavailable"
+    }
+  },
+  "later_sequence": 1148,
+  "later_targets": {
+    "guardian": {
+      "action": "none",
+      "reason": "target_report_recent",
+      "error_type": null
+    },
+    "peer_a": {
+      "action": "none",
+      "reason": "target_report_recent",
+      "error_type": null
+    }
+  },
+  "intervention_performed": false,
+  "underlying_timeout_cause_proven": false
+}

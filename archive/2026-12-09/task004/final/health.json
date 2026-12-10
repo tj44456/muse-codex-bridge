@@ -1,0 +1,332 @@
+{
+  "schema": "task004-readonly-health/v1",
+  "checked_at_utc": "2026-12-10T04:54:20Z",
+  "duration_seconds": 5.895,
+  "source_and_task_verification": {
+    "verified_files": 19,
+    "guardian_sources": 11,
+    "tasks_bound": 3,
+    "provider_calls": 0
+  },
+  "maintenance_holds_present": false,
+  "reports": [
+    {
+      "role": "guardian",
+      "status": "checked",
+      "sequence": 1184,
+      "report_age_seconds": 17.601,
+      "report_sha256": "83809217c7de6b56d24af1fc70a0534b9e6bee930cdf0ad6ae59826c4fb79f59",
+      "provider_calls": 0,
+      "replayed_jobs": 0,
+      "actions": 0,
+      "components": {
+        "eight_calculators": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false
+        },
+        "execution_kiosk": {
+          "health": "healthy",
+          "action": "blocked",
+          "reason": "uncertain_work_preserved",
+          "repair_supported": false,
+          "uncertain_work": true
+        },
+        "execution_kiosk_extension": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false,
+          "observation_scope": "registration_only"
+        },
+        "ffmpeg_control_extension": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false,
+          "observation_scope": "registration_only"
+        },
+        "iteration_checkpoints": {
+          "health": "unhealthy",
+          "action": "blocked",
+          "reason": "absence_not_proven",
+          "repair_supported": false,
+          "uncertain_work": false,
+          "observation_scope": "partial_checkpoint_metadata_not_full_disaster_recovery"
+        },
+        "kiosk_gateway": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false,
+          "observation_scope": "registration_only"
+        },
+        "learning_workers": {
+          "health": "healthy",
+          "action": "blocked",
+          "reason": "uncertain_work_preserved",
+          "repair_supported": false,
+          "uncertain_work": true
+        },
+        "memory_kiosk": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false,
+          "observation_scope": "registration_only"
+        },
+        "merlin_vm": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false
+        },
+        "merlin_worker": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false
+        },
+        "omega_viewer": {
+          "health": "unknown",
+          "action": "blocked",
+          "reason": "uncertain_work_preserved",
+          "repair_supported": false,
+          "uncertain_work": true
+        },
+        "open_webui_supervisor": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": true,
+          "uncertain_work": false
+        },
+        "openclaw_gateway": {
+          "health": "healthy",
+          "action": "blocked",
+          "reason": "uncertain_work_preserved",
+          "repair_supported": false,
+          "uncertain_work": true
+        },
+        "openclaw_wishes_extension": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false,
+          "observation_scope": "registration_only"
+        },
+        "receiver_bridge": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false,
+          "observation_scope": "registration_only"
+        },
+        "receiver_coder": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false,
+          "observation_scope": "registration_only"
+        },
+        "receiver_observer": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false,
+          "observation_scope": "registration_only"
+        },
+        "state_command_kiosk": {
+          "health": "healthy",
+          "action": "none",
+          "reason": "healthy",
+          "repair_supported": false,
+          "uncertain_work": false,
+          "observation_scope": "registration_only"
+        },
+        "training_helper": {
+          "health": "healthy",
+          "action": "blocked",
+          "reason": "uncertain_work_preserved",
+          "repair_supported": false,
+          "uncertain_work": true
+        },
+        "ubuntu_runtime": {
+          "health": "unknown",
+          "action": "blocked",
+          "reason": "uncertain_work_preserved",
+          "repair_supported": false,
+          "uncertain_work": true
+        }
+      },
+      "merlin_reported_queue": {
+        "state_counts": {
+          "approved": 0,
+          "awaiting_response": 0,
+          "cancelled_before_send": 0,
+          "claimed": 0,
+          "completed": 2,
+          "drafted": 0,
+          "inspection_required": 9,
+          "send_intent": 0
+        },
+        "total_jobs": 11,
+        "unknown_jobs": 7,
+        "unresolved_jobs": 0,
+        "set_aside_unknown_jobs": 7,
+        "inference_tested": false
+      },
+      "learning_worker_reported_lanes": {
+        "automation": {
+          "heartbeat_recent": true,
+          "instances": 1,
+          "last_status": "supervisor_checked",
+          "running": true
+        },
+        "training": {
+          "heartbeat_recent": true,
+          "instances": 1,
+          "last_status": "healthy",
+          "running": true
+        }
+      }
+    },
+    {
+      "role": "peer_a",
+      "status": "checked",
+      "sequence": 1147,
+      "report_age_seconds": 241.817,
+      "report_sha256": "60e4ad34866d631cd92fedd73565a9c80e583aa3518575371168b81311ef1d04",
+      "provider_calls": 0,
+      "replayed_jobs": 0,
+      "actions": 0,
+      "targets": {
+        "guardian": {
+          "action": "none",
+          "reason": "target_report_recent",
+          "error_type": null
+        },
+        "peer_b": {
+          "action": "none",
+          "reason": "target_report_recent",
+          "error_type": null
+        }
+      }
+    },
+    {
+      "role": "peer_b",
+      "status": "checked",
+      "sequence": 1148,
+      "report_age_seconds": 117.13,
+      "report_sha256": "0a036395fe9e80751dbb9bd5cdc85a1ff176f33aa6a88a6405863db53263805e",
+      "provider_calls": 0,
+      "replayed_jobs": 0,
+      "actions": 0,
+      "targets": {
+        "guardian": {
+          "action": "none",
+          "reason": "target_report_recent",
+          "error_type": null
+        },
+        "peer_a": {
+          "action": "none",
+          "reason": "target_report_recent",
+          "error_type": null
+        }
+      }
+    }
+  ],
+  "peer_repair_ledger": {
+    "guardian": {
+      "pending": false,
+      "attempt_count": 0,
+      "failure_count": 0
+    },
+    "peer_a": {
+      "pending": false,
+      "attempt_count": 0,
+      "failure_count": 0
+    },
+    "peer_b": {
+      "pending": false,
+      "attempt_count": 0,
+      "failure_count": 0
+    }
+  },
+  "local_queues": {
+    "local_control": {
+      "integrity": "ok",
+      "states": {
+        "completed": 110
+      },
+      "readonly_connection": true
+    },
+    "eight_calculator_worker": {
+      "integrity": "ok",
+      "states": {
+        "completed": 12
+      },
+      "readonly_connection": true
+    },
+    "quantum_worker": {
+      "integrity": "ok",
+      "states": {
+        "completed": 1
+      },
+      "readonly_connection": true
+    },
+    "learning_worker": {
+      "integrity": "ok",
+      "states": {
+        "completed": 2
+      },
+      "readonly_connection": true
+    }
+  },
+  "drive_d": {
+    "volume": {
+      "DriveLetter": "D",
+      "HealthStatus": "Warning",
+      "OperationalStatus": "Full Repair Needed"
+    },
+    "dirty_query_exit_code": 0,
+    "dirty_query": "Volume - D: is Dirty",
+    "repair_attempted": false
+  },
+  "incomplete_checkpoint": {
+    "status": "inspection_required",
+    "reason": "incomplete_set_retained",
+    "pending_present": true,
+    "last_failure_type": "TimeoutError",
+    "published_record_count": 2,
+    "last_attempt_duration_seconds": 1800.094,
+    "automatic_restore": false,
+    "metadata_hashes": {
+      "multipart-streaming-slow-state.json": "014ce7f60382218d07d1a9e3df57527d383b321ec236d44f61efb3c5963e881a",
+      "multipart-streaming-slow-last-run.json": "c1dc9cc9568d9e23fb51c58c4dd3858759641fec76241ba6e8c73a7667b69ef3"
+    },
+    "archive_contents_read": false
+  },
+  "protected_metadata_unchanged_during_inspection": {
+    "AssistantGuardian/control.json": true,
+    "AssistantGuardianPeers/control.json": true,
+    "IterationRecovery/multipart-streaming-slow-state.json": true,
+    "IterationRecovery/multipart-streaming-slow-last-run.json": true
+  },
+  "production_mutations": false,
+  "provider_calls": 0,
+  "job_replay": false,
+  "limits": "Latest Guardian/peer observations plus direct local queue counts. Not an inventory of every gateway/tool job; not current model inference or physical device verification."
+}

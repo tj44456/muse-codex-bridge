@@ -1,0 +1,40 @@
+TASK004_TEST_COUNT=34
+test_changed_boundary_task_state_prevents_intent (test_watch.MonitorTests.test_changed_boundary_task_state_prevents_intent) ... ok
+test_changed_owner_before_boundary_prevents_intent (test_watch.MonitorTests.test_changed_owner_before_boundary_prevents_intent) ... ok
+test_clock_rollback_against_own_report_stops_without_start (test_watch.MonitorTests.test_clock_rollback_against_own_report_stops_without_start) ... ok
+test_clock_rollback_against_shared_ledger_stops_without_start (test_watch.MonitorTests.test_clock_rollback_against_shared_ledger_stops_without_start) ... ok
+test_clock_rollback_during_boundary_recheck_never_dispatches (test_watch.MonitorTests.test_clock_rollback_during_boundary_recheck_never_dispatches) ... ok
+test_failed_intent_publication_never_dispatches (test_watch.MonitorTests.test_failed_intent_publication_never_dispatches) ... ok
+test_fresh_targets_consult_actual_policy_without_start (test_watch.MonitorTests.test_fresh_targets_consult_actual_policy_without_start) ... ok
+test_future_completion_cannot_reconcile (test_watch.MonitorTests.test_future_completion_cannot_reconcile) ... ok
+test_future_observation_cannot_clear_pending_completion (test_watch.MonitorTests.test_future_observation_cannot_clear_pending_completion) ... ok
+test_interruption_after_intent_retains_no_retry_reservation (test_watch.MonitorTests.test_interruption_after_intent_retains_no_retry_reservation) ... ok
+test_maintenance_hold_does_not_start (test_watch.MonitorTests.test_maintenance_hold_does_not_start) ... ok
+test_malformed_future_attempt_preserves_all_ledger_bytes (test_watch.MonitorTests.test_malformed_future_attempt_preserves_all_ledger_bytes) ... ok
+test_malformed_lane_binding_preserves_all_ledger_bytes (test_watch.MonitorTests.test_malformed_lane_binding_preserves_all_ledger_bytes) ... ok
+test_malformed_lane_history_preserves_all_ledger_bytes (test_watch.MonitorTests.test_malformed_lane_history_preserves_all_ledger_bytes) ... ok
+test_malformed_lane_missing_field_preserves_all_ledger_bytes (test_watch.MonitorTests.test_malformed_lane_missing_field_preserves_all_ledger_bytes) ... ok
+test_malformed_lane_pending_type_preserves_all_ledger_bytes (test_watch.MonitorTests.test_malformed_lane_pending_type_preserves_all_ledger_bytes) ... ok
+test_malformed_pending_without_attempt_preserves_all_ledger_bytes (test_watch.MonitorTests.test_malformed_pending_without_attempt_preserves_all_ledger_bytes) ... ok
+test_new_report_with_changed_pins_cannot_reconcile (test_watch.MonitorTests.test_new_report_with_changed_pins_cannot_reconcile) ... ok
+test_newer_completed_target_report_reconciles_pending (test_watch.MonitorTests.test_newer_completed_target_report_reconciles_pending) ... ok
+test_off_after_intent_preserves_reservation_without_dispatch (test_watch.MonitorTests.test_off_after_intent_preserves_reservation_without_dispatch) ... ok
+test_off_does_not_open_repair_ledger_or_start (test_watch.MonitorTests.test_off_does_not_open_repair_ledger_or_start) ... ok
+test_owner_change_during_reconciliation_keeps_pending (test_watch.MonitorTests.test_owner_change_during_reconciliation_keeps_pending) ... ok
+test_peer_can_only_start_other_fixed_peer (test_watch.MonitorTests.test_peer_can_only_start_other_fixed_peer) ... ok
+test_pending_target_work_is_not_restarted (test_watch.MonitorTests.test_pending_target_work_is_not_restarted) ... ok
+test_reentry_does_not_touch_job_content_or_add_provider_actions (test_watch.MonitorTests.test_reentry_does_not_touch_job_content_or_add_provider_actions) ... ok
+test_running_task_is_not_restarted (test_watch.MonitorTests.test_running_task_is_not_restarted) ... ok
+test_same_sequence_cannot_reconcile (test_watch.MonitorTests.test_same_sequence_cannot_reconcile) ... ok
+test_shared_lock_reentry_cannot_start_a_duplicate (test_watch.MonitorTests.test_shared_lock_reentry_cannot_start_a_duplicate) ... ok
+test_source_failure_stops_before_ledger (test_watch.MonitorTests.test_source_failure_stops_before_ledger) ... ok
+test_stale_guardian_gets_one_fixed_start_after_durable_intent (test_watch.MonitorTests.test_stale_guardian_gets_one_fixed_start_after_durable_intent) ... ok
+test_stale_observation_cannot_clear_pending_completion (test_watch.MonitorTests.test_stale_observation_cannot_clear_pending_completion) ... ok
+test_stale_report_without_positive_absence_is_blocked (test_watch.MonitorTests.test_stale_report_without_positive_absence_is_blocked) ... ok
+test_two_peers_share_three_attempt_daily_budget (test_watch.MonitorTests.test_two_peers_share_three_attempt_daily_budget) ... ok
+test_unknown_dispatch_is_durable_and_never_retried (test_watch.MonitorTests.test_unknown_dispatch_is_durable_and_never_retried) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.044s
+
+OK

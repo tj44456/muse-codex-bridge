@@ -1,0 +1,10 @@
+TASK004_TEST_COUNT=4
+test_checked_update_and_source_only_rollback_preserve_acl_and_jobs (test_publication_rollback.PublicationRollback.test_checked_update_and_source_only_rollback_preserve_acl_and_jobs) ... ok
+test_interruption_before_replace_preserves_original_and_temp_evidence (test_publication_rollback.PublicationRollback.test_interruption_before_replace_preserves_original_and_temp_evidence) ... ok
+test_race_after_temporary_copy_does_not_overwrite_owner_change (test_publication_rollback.PublicationRollback.test_race_after_temporary_copy_does_not_overwrite_owner_change) ... ok
+test_unreviewed_source_and_stale_destination_are_rejected (test_publication_rollback.PublicationRollback.test_unreviewed_source_and_stale_destination_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.409s
+
+OK
