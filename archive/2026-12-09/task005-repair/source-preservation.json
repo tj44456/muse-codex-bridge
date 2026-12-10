@@ -1,0 +1,485 @@
+{
+  "source": "D:\\Shaderglass shaders\\TrueVR_Fixed_SelfContained",
+  "f_copy": "F:\\TrueVR-Task005-20261209",
+  "files_checked": 59,
+  "all_original_files_unchanged": true,
+  "all_backup_files_match": true,
+  "changed_f_copy_files": [
+    "truevr.py",
+    "Start_TrueVR.bat"
+  ],
+  "files": [
+    {
+      "path": "truevr.py",
+      "sha256": "c39dadea4b8937f0e6ef45682fbf5b98879476df7b31e7788ce735f1da7a38ea",
+      "bytes": 2752,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "6d63dd37d90121996e1fe0533bad5d32046fd53a99db2b71b18599ae0868bf97"
+    },
+    {
+      "path": "Start_TrueVR.bat",
+      "sha256": "1ab848f331486f6624873a21347a80b1886584b80acff50e3a9981ff41b68828",
+      "bytes": 174,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "6ed07b5530882dddadebd7c8e46d79258a320174b9017dcf8cd4613310d239ac"
+    },
+    {
+      "path": "README.txt",
+      "sha256": "0fbd67e948971ed58aee0d1a2ac17d61a821cc818bd4287188a8daf6296bc586",
+      "bytes": 800,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "0fbd67e948971ed58aee0d1a2ac17d61a821cc818bd4287188a8daf6296bc586"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/TrueVR.meta",
+      "sha256": "2eaa766257750b211c405bd6e60972193a152cc5ef5638d5ae98ae079d3ea5a4",
+      "bytes": 172,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "2eaa766257750b211c405bd6e60972193a152cc5ef5638d5ae98ae079d3ea5a4"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/DefaultVolumeProfile.asset",
+      "sha256": "70e9ed4656132bf185009cb47db521fdeece0b1f4d464a73cb9d0bd04fe3bda5",
+      "bytes": 497,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "70e9ed4656132bf185009cb47db521fdeece0b1f4d464a73cb9d0bd04fe3bda5"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/DefaultVolumeProfile.asset.meta",
+      "sha256": "2df1bf3cfd8a8711932195518ce5dcf531d17eb05cfaae84206f1444f0707535",
+      "bytes": 189,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "2df1bf3cfd8a8711932195518ce5dcf531d17eb05cfaae84206f1444f0707535"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/UniversalRenderPipelineGlobalSettings.asset.meta",
+      "sha256": "1f3907c69c83f8f0b3a95a79203d41d85a6cfc8bdf240bb111d0e8f65f8e2371",
+      "bytes": 189,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "1f3907c69c83f8f0b3a95a79203d41d85a6cfc8bdf240bb111d0e8f65f8e2371"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/UniversalRenderPipelineGlobalSettings.asset",
+      "sha256": "22bf1ba275a9feaa5834043dc4f68eaf20415639401dc7d27e8dba58470646c4",
+      "bytes": 22340,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "22bf1ba275a9feaa5834043dc4f68eaf20415639401dc7d27e8dba58470646c4"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XRI.meta",
+      "sha256": "39cc9e64910d09266f5803f303c4503dfc7ddca5d80c0c6d7ee5f0d768e5df73",
+      "bytes": 172,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "39cc9e64910d09266f5803f303c4503dfc7ddca5d80c0c6d7ee5f0d768e5df73"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XR.meta",
+      "sha256": "24fb29c949887d497fe320ed9503d915037c9155a2086c4a22f691a876921ef4",
+      "bytes": 172,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "24fb29c949887d497fe320ed9503d915037c9155a2086c4a22f691a876921ef4"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/TrueVR/Editor.meta",
+      "sha256": "1da7c832161f402a4ffc85c5ef9d6d0bacc8ceedb446dda01fff00ac7105cdd1",
+      "bytes": 172,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "1da7c832161f402a4ffc85c5ef9d6d0bacc8ceedb446dda01fff00ac7105cdd1"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/TrueVR/Scripts.meta",
+      "sha256": "b1f0a1925de72d606182f2d38d25372451c18eb262c8bfac76f0b344c26134cf",
+      "bytes": 172,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "b1f0a1925de72d606182f2d38d25372451c18eb262c8bfac76f0b344c26134cf"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XRI/Settings.meta",
+      "sha256": "02e9630234034ddb71bdbe2e37dd6af9ca7aef3a639cc7ac43cc72525ae2a63e",
+      "bytes": 172,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "02e9630234034ddb71bdbe2e37dd6af9ca7aef3a639cc7ac43cc72525ae2a63e"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XR/Settings.meta",
+      "sha256": "2d1db2c82a8dd7a8d314f9e96207d7387a367ebc72b35733fbd84140f4346609",
+      "bytes": 172,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "2d1db2c82a8dd7a8d314f9e96207d7387a367ebc72b35733fbd84140f4346609"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XR/Loaders.meta",
+      "sha256": "f0b7846262d9e502ef276a559ea4b346006b62f3423b07dac4d65066d00b7c45",
+      "bytes": 172,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "f0b7846262d9e502ef276a559ea4b346006b62f3423b07dac4d65066d00b7c45"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XR/Settings/OpenXR Package Settings.asset.meta",
+      "sha256": "daceac5e00aaea066479d50cbc0426f1853e4daf8155a7aa08599689f9534b35",
+      "bytes": 189,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "daceac5e00aaea066479d50cbc0426f1853e4daf8155a7aa08599689f9534b35"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XR/Settings/OpenXR Package Settings.asset",
+      "sha256": "9ee9a01065e491d7a799ab56f24a691c1d306c51b7003949cc4adca584fed407",
+      "bytes": 36605,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "9ee9a01065e491d7a799ab56f24a691c1d306c51b7003949cc4adca584fed407"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XR/Loaders/OpenXRLoader.asset",
+      "sha256": "3dade780ddfc9ef1e12c3275788df48569ad586f9310d96cd91105e1c5739a7a",
+      "bytes": 452,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "3dade780ddfc9ef1e12c3275788df48569ad586f9310d96cd91105e1c5739a7a"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XR/Loaders/OpenXRLoader.asset.meta",
+      "sha256": "e1cf572812821aeeadaba182e291a060bf095325670137df5f051ee4ab2ff3d0",
+      "bytes": 189,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "e1cf572812821aeeadaba182e291a060bf095325670137df5f051ee4ab2ff3d0"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XRI/Settings/Resources.meta",
+      "sha256": "c2547c571efcb86ae8f1db5910afb12d5aba59b7285478a4943cadcf0084e18f",
+      "bytes": 172,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "c2547c571efcb86ae8f1db5910afb12d5aba59b7285478a4943cadcf0084e18f"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XRI/Settings/XRInteractionEditorSettings.asset",
+      "sha256": "476c223ec4af4a61805c100afb7436fee514d610affe4682328e13ab2e9989b2",
+      "bytes": 552,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "476c223ec4af4a61805c100afb7436fee514d610affe4682328e13ab2e9989b2"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XRI/Settings/XRInteractionEditorSettings.asset.meta",
+      "sha256": "05e3ee57401ee32550e9eb5a7305ca295455c756f5f551218464e5e50ae175ce",
+      "bytes": 189,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "05e3ee57401ee32550e9eb5a7305ca295455c756f5f551218464e5e50ae175ce"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XRI/Settings/Resources/InteractionLayerSettings.asset",
+      "sha256": "d816024d94d3969237a90ec80d77de13341bf0ddb75527649922a391745000a6",
+      "bytes": 685,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "d816024d94d3969237a90ec80d77de13341bf0ddb75527649922a391745000a6"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XRI/Settings/Resources/InteractionLayerSettings.asset.meta",
+      "sha256": "921919dbb5526cbcdd01e3af5c74674b22a2e98ce4c526d88157cbf7af2d262f",
+      "bytes": 189,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "921919dbb5526cbcdd01e3af5c74674b22a2e98ce4c526d88157cbf7af2d262f"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XRI/Settings/Resources/XRDeviceSimulatorSettings.asset",
+      "sha256": "2bcf4032dccdb60972e9a9f19b35b47f0979f7f25fab94f56dbbb3ff767218a8",
+      "bytes": 664,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "2bcf4032dccdb60972e9a9f19b35b47f0979f7f25fab94f56dbbb3ff767218a8"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/XRI/Settings/Resources/XRDeviceSimulatorSettings.asset.meta",
+      "sha256": "4c31a194a48f94bd40c10267362adf001058e4f8f814ee4909406d89d0207e47",
+      "bytes": 189,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "4c31a194a48f94bd40c10267362adf001058e4f8f814ee4909406d89d0207e47"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/TrueVR/Scripts/StereoDepthReconstructor.cs",
+      "sha256": "99eb16f5fa19190334d5a7b55f7d36c67b04f16d5f05192c3896b040c4b24c06",
+      "bytes": 1331,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "99eb16f5fa19190334d5a7b55f7d36c67b04f16d5f05192c3896b040c4b24c06"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/TrueVR/Scripts/AutoFocusConvergence.cs",
+      "sha256": "782cb812b0bfe2f405e2959e31447283a153b60b8833e13570880b72c264b881",
+      "bytes": 600,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "782cb812b0bfe2f405e2959e31447283a153b60b8833e13570880b72c264b881"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/TrueVR/Scripts/PlanarMirror.cs",
+      "sha256": "77801694d9345199e353ef211ed2f529f9c0bc78b11cf4707a2f39e9995d8359",
+      "bytes": 1048,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "77801694d9345199e353ef211ed2f529f9c0bc78b11cf4707a2f39e9995d8359"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/TrueVR/Scripts/StereoDepthReconstructor.cs.meta",
+      "sha256": "ad04e78d2d1b13d781c80b29da179a9e20a01f55a2982f9668681f0d71c00219",
+      "bytes": 59,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "ad04e78d2d1b13d781c80b29da179a9e20a01f55a2982f9668681f0d71c00219"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/TrueVR/Scripts/PlanarMirror.cs.meta",
+      "sha256": "b593e35968e0727b6bc69c010eabfd5a883c932481febdbf411b6e9779053aec",
+      "bytes": 59,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "b593e35968e0727b6bc69c010eabfd5a883c932481febdbf411b6e9779053aec"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/TrueVR/Scripts/AutoFocusConvergence.cs.meta",
+      "sha256": "a56bb796d4fe6a7b066cf6185a92a04d594d9bf126d88e5a657590ee1cbf8bf4",
+      "bytes": 59,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "a56bb796d4fe6a7b066cf6185a92a04d594d9bf126d88e5a657590ee1cbf8bf4"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/TrueVR/Editor/TrueVRBuildAutomation.cs",
+      "sha256": "f5543b4b796fa5c9d251b553c74750369f1a74d2b178b51e713c70a3a3b6efc3",
+      "bytes": 1288,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "f5543b4b796fa5c9d251b553c74750369f1a74d2b178b51e713c70a3a3b6efc3"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Assets/TrueVR/Editor/TrueVRBuildAutomation.cs.meta",
+      "sha256": "c4a9f655386353d20733ea30a76db34a7d9f13778ab6d2385188415c882668ee",
+      "bytes": 59,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "c4a9f655386353d20733ea30a76db34a7d9f13778ab6d2385188415c882668ee"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Packages/manifest.json",
+      "sha256": "7e72f8cd314682cc3b768e81556d146baac94ed0be31e192fd81eee80c1d16bf",
+      "bytes": 394,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "7e72f8cd314682cc3b768e81556d146baac94ed0be31e192fd81eee80c1d16bf"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/Packages/packages-lock.json",
+      "sha256": "82d7932b9cd7732c2a68ec17a5d4bdce1b766a3e016a6a8d84d250e76ae57afb",
+      "bytes": 8551,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "82d7932b9cd7732c2a68ec17a5d4bdce1b766a3e016a6a8d84d250e76ae57afb"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/ProjectVersion.txt",
+      "sha256": "9a4ede3e010664f2ae56de34837a483463dded928dfd0d8cfdad13bd59ca2472",
+      "bytes": 83,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "9a4ede3e010664f2ae56de34837a483463dded928dfd0d8cfdad13bd59ca2472"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/TagManager.asset",
+      "sha256": "da4b5eefc927f8b91bcf9e56a186d2b852f49d9cbe91d466638d26c79d6a83ce",
+      "bytes": 411,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "da4b5eefc927f8b91bcf9e56a186d2b852f49d9cbe91d466638d26c79d6a83ce"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/AudioManager.asset",
+      "sha256": "9543c41dbfc7d3951217c4dd9481ed026eb8e529b85ecf4463969a0fea747729",
+      "bytes": 523,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "9543c41dbfc7d3951217c4dd9481ed026eb8e529b85ecf4463969a0fea747729"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/TimeManager.asset",
+      "sha256": "3396f52fdc16d445024e01d7a2d99db6f0a37569d1d73c0302e9ffb857d90287",
+      "bytes": 305,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "3396f52fdc16d445024e01d7a2d99db6f0a37569d1d73c0302e9ffb857d90287"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/DynamicsManager.asset",
+      "sha256": "3d0ff5d691bdd369472d64bf741e10ea99f2094c2cd62406551c1f1b9b97eb5e",
+      "bytes": 1518,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "3d0ff5d691bdd369472d64bf741e10ea99f2094c2cd62406551c1f1b9b97eb5e"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/QualitySettings.asset",
+      "sha256": "f1f893b1be47ad2442f58338dd7c860dc1986bb317e2f5bb31084454ffabbf4c",
+      "bytes": 9802,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "f1f893b1be47ad2442f58338dd7c860dc1986bb317e2f5bb31084454ffabbf4c"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/EditorSettings.asset",
+      "sha256": "4a87c54b3541c7bd242aad68c3fc28661083db1117ec56149694ee592156415e",
+      "bytes": 1603,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "4a87c54b3541c7bd242aad68c3fc28661083db1117ec56149694ee592156415e"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/NavMeshAreas.asset",
+      "sha256": "7ebbf8f53b8033104e1878b95ca07a28d0954092d81c220f14196a42f651e658",
+      "bytes": 1361,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "7ebbf8f53b8033104e1878b95ca07a28d0954092d81c220f14196a42f651e658"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/Physics2DSettings.asset",
+      "sha256": "1cfc0c8fbceec604fd7cd2a06c04ff05dddee6335b75c92b0f5715ad80ba9490",
+      "bytes": 1862,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "1cfc0c8fbceec604fd7cd2a06c04ff05dddee6335b75c92b0f5715ad80ba9490"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/UnityConnectSettings.asset",
+      "sha256": "11251dae0356b6f43dd2c67bb511f6b7ecda4e5de425186bba3297e6f3dc1c6f",
+      "bytes": 1063,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "11251dae0356b6f43dd2c67bb511f6b7ecda4e5de425186bba3297e6f3dc1c6f"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/ClusterInputManager.asset",
+      "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623",
+      "bytes": 114,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/PresetManager.asset",
+      "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c",
+      "bytes": 146,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/VFXManager.asset",
+      "sha256": "2973a6af930e142f62cde00076beda8a3cc3a66d9bfcde7a58ba7d4be2251c26",
+      "bytes": 525,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "2973a6af930e142f62cde00076beda8a3cc3a66d9bfcde7a58ba7d4be2251c26"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/VersionControlSettings.asset",
+      "sha256": "e199cdfa6a8f2bf33cfd47e549198f13e3eb2a5099e908fdb4e0f14d939ccc6b",
+      "bytes": 172,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "e199cdfa6a8f2bf33cfd47e549198f13e3eb2a5099e908fdb4e0f14d939ccc6b"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/MemorySettings.asset",
+      "sha256": "1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd",
+      "bytes": 1192,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/MultiplayerManager.asset",
+      "sha256": "ce4075d7a7dd8ac7ffe55de2427692c63f90dae398208bd80cec0f27cbe09f4b",
+      "bytes": 232,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "ce4075d7a7dd8ac7ffe55de2427692c63f90dae398208bd80cec0f27cbe09f4b"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/InputManager.asset",
+      "sha256": "60c83ae48e29a782141f99032eb38e803d18475124ff5224fbd1fd81b233f051",
+      "bytes": 9754,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "60c83ae48e29a782141f99032eb38e803d18475124ff5224fbd1fd81b233f051"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/GraphicsSettings.asset",
+      "sha256": "37eea52fe83f32b593fc033059104a2245ace751a0647905d182e0530cd922a8",
+      "bytes": 2559,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "37eea52fe83f32b593fc033059104a2245ace751a0647905d182e0530cd922a8"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/EditorBuildSettings.asset",
+      "sha256": "44e4fc70b97e9684e644633bdfa61ec98e152834254352ba25a629aa00530623",
+      "bytes": 290,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "44e4fc70b97e9684e644633bdfa61ec98e152834254352ba25a629aa00530623"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/PackageManagerSettings.asset",
+      "sha256": "8be41e45c06858641b2cf13366f448ed76e294618241377d97b12dc48633d011",
+      "bytes": 1132,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "8be41e45c06858641b2cf13366f448ed76e294618241377d97b12dc48633d011"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/ProjectSettings.asset",
+      "sha256": "0089a271f70a20bbcb9e2ce829da7884850add9431ef6b4834a024d485b04722",
+      "bytes": 22304,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "0089a271f70a20bbcb9e2ce829da7884850add9431ef6b4834a024d485b04722"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/ShaderGraphSettings.asset",
+      "sha256": "6fead5a816c4eed70f224d5472340ecf1ea0b4de4f87d5926bb17fa10ffb3dc9",
+      "bytes": 633,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "6fead5a816c4eed70f224d5472340ecf1ea0b4de4f87d5926bb17fa10ffb3dc9"
+    },
+    {
+      "path": "TrueVR_Reconstruction_Unity6_PC_Quest/ProjectSettings/Packages/com.unity.dedicated-server/MultiplayerRolesSettings.asset",
+      "sha256": "66f5310616983159b47ac6b1dfa249b1ea29385b1cecf077e5d596132fc5f0d8",
+      "bytes": 540,
+      "original_unchanged": true,
+      "backup_unchanged": true,
+      "f_copy_sha256": "66f5310616983159b47ac6b1dfa249b1ea29385b1cecf077e5d596132fc5f0d8"
+    }
+  ]
+}

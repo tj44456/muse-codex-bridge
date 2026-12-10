@@ -1,0 +1,38 @@
+{
+  "scope": "Read-only inspection of existing original setup route; not executed or merged into the fixed copy",
+  "original_project": "D:\\Shaderglass shaders\\TrueVR_Reconstruction_Unity6_PC_Quest",
+  "project_version": "6000.0.0f1",
+  "menu": "TrueVR/Create Reconstruction Rig",
+  "method": "TrueVR.EditorTools.TrueVRSceneBuilder.Build",
+  "helper_creates_objects_in_current_scene": true,
+  "helper_creates_xr_origin": false,
+  "helper_assigns_source_or_depth_input": false,
+  "helper_saves_or_enables_scene": false,
+  "helper_invokes_reconstruction_build": false,
+  "current_fixed_copy_contains_this_helper": false,
+  "manual_remaining_requirements": [
+    "Reconcile original helper/component dependencies with the fixed project",
+    "Configure OpenXR/XR Origin and camera",
+    "Provide actual media/depth inputs",
+    "Invoke reconstruction and save/enable intended scene",
+    "Verify compilation, runtime and headset behavior"
+  ],
+  "files": [
+    {
+      "path": "README_TRUEVR.txt",
+      "sha256": "5feff6a78a45297efc2e29589539eb041eddd8fdaeee9a8d0d3ac690120c0436"
+    },
+    {
+      "path": "Assets/TrueVR/Editor/TrueVRSceneBuilder.cs",
+      "sha256": "f2a705f8bbce1d76b82359317fb7e4cae7f578a3f52edc28863a0dfd97851ac8"
+    },
+    {
+      "path": "Assets/TrueVR/Scripts/TrueVRCore.cs",
+      "sha256": "898ee76037106f71f5a5e35c20f87033b786a36509ebc2c0cc8b8b3a46a1e841"
+    },
+    {
+      "path": "ProjectSettings/ProjectVersion.txt",
+      "sha256": "c52c316dbc4632a3b8c10f21f3557e95af22ec2ed5f9b3caba0315a6e3e11972"
+    }
+  ]
+}

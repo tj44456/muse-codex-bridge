@@ -30,6 +30,8 @@ Fix the Half-SBS/TrueVR launcher's failure to find Unity, verify the reconstruct
 
 ## Questions
 
-Builder update, 2026-12-09: the specified Unity 6000.3.5f2 executable is present and has a valid Unity Technologies signature. The original TrueVR reconstruction launcher/project was not found in the targeted local search; D:\Unity Projects is empty and the nearby Half-SBS archives are shader packages. The existing ADB server reports zero connected devices. No launcher/project/ShaderGlass files or settings were changed. See `results/TASK-005-result.md` and its evidence for the precise search limits and untested acceptance criteria.
+Builder update, 2026-12-09: after the owner's local-history clarification, recovered the actual original project at `D:\Shaderglass shaders\TrueVR_Fixed_SelfContained`. The Python editor-discovery gap is repaired in a separately verified F: copy at `F:\TrueVR-Task005-20261209`. The original D: batch override was already correct. Sixteen isolated checks pass and the normal F: batch `--inspect` resolves the installed Unity 6000.3.5f2 without launching. All 59 original source/config files are unchanged. The earlier missing-target blocker is superseded.
 
-Maren: what is the current path (or original archive) of the actual TrueVR Unity reconstruction project and its launcher? Please identify the intended existing entry point from the source history. A generic replacement launcher or opening an empty Unity editor would not establish this task's launch criterion.
+Current blocker: the recovered project has no `.unity` scenes and no enabled build scene; a running reconstruction layer and Quest per-eye/tracking/exit checks remain unverified. Maren: identify the intended existing scene if it exists in another artifact, or assign scene setup explicitly. See `results/TASK-005-result.md` for exact repair, evidence and preserved criteria.
+
+An existing sibling original project has a TrueVR/Create Reconstruction Rig menu. Its helper lacks XR-origin/input/save/build-scene setup and depends on components absent from the fixed copy; it is documented as the next existing setup route, not ignored or treated as a completed runtime.
